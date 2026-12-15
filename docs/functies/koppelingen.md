@@ -1,0 +1,80 @@
+---
+sidebar_position: 3
+title: "Koppelingen"
+description: "Bronnen die de assistent kan raadplegen: de kennisbank, OpenBesluitvorming, TOPdesk, CBS StatLine, PDOK, officiële bekendmakingen en het Omgevingsloket."
+---
+
+# Koppelingen
+
+Een taalmodel weet veel, maar niet wat er in de stukken van de eigen organisatie staat of wat het CBS vorige maand publiceerde. Met een koppeling zoekt de assistent het op in de bron en noemt hij die bron in het antwoord.
+
+Elke koppeling is een hulpmiddel van de assistent. De beheerder zet haar aan of uit. De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [overzicht](./overzicht#wat-betekenen-de-statussen).
+
+## Bronnen van de eigen organisatie
+
+### Kennisbank
+
+*Status: Beschikbaar, optioneel. Staat standaard uit.*
+
+De beheerder publiceert documenten in een centrale bibliotheek. De assistent zoekt daarin, leest de relevante passages en verwijst naar het document. Alle aangemelde gebruikers kunnen de kennisbank raadplegen; er zijn geen rechten per document. Publiceer dus alleen wat iedereen in de organisatie mag lezen.
+
+![Bronnen uit de kennisbank als kaartjes onder het antwoord](/img/functies/kennisbank-bronnen-in-antwoord.png)
+
+De kaartjes en het leespaneel staan beschreven bij [klikbare bronnen](./in-de-chat#klikbare-bronnen-uit-de-kennisbank). Technische uitleg: [documentbibliotheek](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/document-library.md).
+
+### TOPdesk
+
+*Status: Beschikbaar, optioneel.*
+
+De assistent doorzoekt kennisitems uit TOPdesk. De toegang wordt bij elke vraag gecontroleerd. Zonder die controle geeft de assistent geen kennisitems terug.
+
+Technische uitleg: [TOPdesk-kennisitems](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/topdesk-knowledge-items.md).
+
+## Bronnen van de overheid
+
+### OpenBesluitvorming
+
+*Status: Beschikbaar.*
+
+De assistent doorzoekt raads- en Statenstukken: vergaderstukken, moties en amendementen. Een aparte dienst verwerkt de volledige documenten en bijlagen. Vragen naar aantallen, zoals het aantal moties per jaar, beantwoordt de assistent uit een aparte telling en niet uit een zoekresultaat.
+
+Technische uitleg: [OpenBesluitvorming](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/openbesluitvorming-ingestion.md).
+
+### CBS StatLine
+
+*Status: In review. Staat standaard uit.*
+
+De assistent zoekt officiële cijfers op in StatLine, de open databank van het Centraal Bureau voor de Statistiek. Een medewerker vraagt bijvoorbeeld hoeveel inwoners een gemeente heeft of hoe de woningprijzen in de provincie zich ontwikkelen. De assistent zoekt de passende tabel, haalt alleen de gevraagde cijfers op en noemt de tabel als bron.
+
+StatLine heeft ruim 6.000 tabellen. De assistent werkt daarom in stappen: tabel zoeken, opbouw bekijken, codes zoeken en dan een kleine selectie cijfers ophalen. De cijfers kunnen daarna door naar een [grafiek](./in-de-chat#grafieken-en-kerncijfers) of een [Excel-werkmap](./in-de-chat#word-powerpoint-en-excel-laten-maken).
+
+### PDOK
+
+*Status: In review.*
+
+De assistent zoekt adressen, postcodes, gemeenten, wijken, buurten, waterschappen en kadastrale percelen op in de Locatieserver van PDOK, een openbare dienst van het Kadaster. Zo beantwoordt hij een vraag als "in welke gemeente, wijk en buurt ligt dit adres?" met gegevens uit de basisregistraties in plaats van uit het geheugen van het taalmodel.
+
+### Officiële bekendmakingen
+
+*Status: In review.*
+
+De assistent zoekt in de officiële bekendmakingen van de overheid: Gemeenteblad, Provinciaal blad, Waterschapsblad, Staatscourant, Staatsblad, Tractatenblad en de parlementaire stukken. Dat zijn gepubliceerde besluiten, vergunningen en regelingen. Voor de besluitvorming zelf, zoals vergaderstukken en moties, is er OpenBesluitvorming.
+
+### Omgevingsloket (DSO)
+
+*Status: In review. Staat standaard uit.*
+
+De assistent zoekt omgevingsdocumenten op in het Omgevingsloket: omgevingsvisies, omgevingsverordeningen en omgevingsplannen, op naam, bestuurslaag of adres. Het antwoord bevat de titel, de organisatie, de status en een link naar de officiële publicatie. De organisatie heeft hiervoor een gratis API-sleutel van het DSO nodig.
+
+## Eigen bronnen aansluiten
+
+Een nieuwe bron komt erbij als hulpmiddel van de assistent. Dat kan op twee manieren:
+
+- **Als n8n-workflow.** De assistent is een n8n-agent; een nieuw hulpmiddel is een workflow die de agent mag aanroepen. Zie [bijdragen aan agents en workflows](https://github.com/GovChat-NL/GovChat-NL/blob/dev/agents/CONTRIBUTING.md).
+- **Via het MCP-register.** Externe kennisbronnen die het Model Context Protocol spreken, sluit je aan via een register dat de beheerder beheert. Dit wordt nu in de praktijk beproefd.
+
+## Waar let je op als beheerder?
+
+- **Uitgaand verkeer.** Een koppeling met een bron buiten de organisatie vraagt een verbinding naar die bron. Koppelingen die dat nodig hebben, staan standaard uit of zijn uit te zetten.
+- **Wat gaat er naar de bron?** Alleen de zoekvraag die de assistent opstelt. Bedenk dat daar woorden uit het gesprek in kunnen staan.
+- **Externe inhoud is gegevens.** Wat een bron teruggeeft, behandelt de assistent als gegevens en niet als opdracht.

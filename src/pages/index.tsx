@@ -115,10 +115,10 @@ const FeatureList: FeatureItem[] = [
     link: '/docs/ai-geletterdheid',
   },
   {
-    title: 'Live transcriptie',
+    title: 'Apps voor één taak',
     Icon: IconGrid,
-    description: 'Neem vergaderingen en gesprekken op met live transcriptie, slimme chunking en sessiehistorie per gebruiker.',
-    link: '/docs/apps/live-transcriptie',
+    description: 'Versimpelaar, Transcriptie, Vertaler en Anonimiseren: eigen apps naast de chat, elk met controle door de gebruiker.',
+    link: '/docs/apps/overzicht',
   },
   {
     title: 'Documentatie',
@@ -131,6 +131,65 @@ const FeatureList: FeatureItem[] = [
     Icon: IconGrid,
     description: 'Start de standaard LibreChat-stack met Docker Compose en automatisch geïmporteerde n8n-workflows.',
     link: '/docs/handleidingen/librechat-pre-release',
+  },
+];
+
+type ShowcaseItem = {
+  title: string;
+  description: string;
+  image: string;
+  alt: string;
+  link: string;
+};
+
+const showcase: ShowcaseItem[] = [
+  {
+    title: 'Cijfers in beeld',
+    description:
+      'De assistent tekent een grafiek of een blok met kerncijfers, met tabel en download erbij.',
+    image: '/img/functies/grafiek-kerncijfers.png',
+    alt: 'Kerncijfers en een ringdiagram in de chat',
+    link: '/docs/functies/in-de-chat#grafieken-en-kerncijfers',
+  },
+  {
+    title: 'Documenten in de huisstijl',
+    description:
+      'Laat een Word-document, presentatie of werkmap maken, in het sjabloon van de organisatie.',
+    image: '/img/functies/office-word.png',
+    alt: 'Voorbeeld van een Word-document in de chat',
+    link: '/docs/functies/in-de-chat#word-powerpoint-en-excel-laten-maken',
+  },
+  {
+    title: 'Vergaderingen notuleren',
+    description:
+      'Neem een vergadering op, lees de tekst mee en laat notulen en een actielijst maken.',
+    image: '/img/functies/transcriptie-notulen.png',
+    alt: 'Notulen in de app Transcriptie',
+    link: '/docs/apps/live-transcriptie',
+  },
+  {
+    title: 'Vertalen met controle',
+    description:
+      'Vertaal een tekst of document. De app controleert getallen en beschermde woorden.',
+    image: '/img/functies/vertaler.png',
+    alt: 'Een vertaling met aandachtspunten',
+    link: '/docs/apps/vertaler',
+  },
+  {
+    title: 'Antwoorden met bron',
+    description:
+      'Open een aangehaald document naast het gesprek, met de passage gemarkeerd.',
+    image: '/img/functies/kennisbank-bron.png',
+    alt: 'Het leespaneel met de aangehaalde passage',
+    link: '/docs/functies/in-de-chat#klikbare-bronnen-uit-de-kennisbank',
+  },
+  {
+    title: 'Lakken voor de Woo',
+    description:
+      'De app stelt voor wat gelakt moet worden; de behandelaar beslist per passage. In review.',
+    image: '/img/functies/anonimiseren-beoordelen.png',
+    alt: 'Voorstellen beoordelen in de app Anonimiseren',
+    link: '/docs/apps/anonimiseren',
   },
 ];
 
@@ -275,6 +334,72 @@ function WhySection() {
 }
 
 /* -----------------------------------------------------------------------
+   Section 3b — Wat je ermee doet
+   ----------------------------------------------------------------------- */
+
+function ShowcaseCard({item}: {item: ShowcaseItem}) {
+  const image = useBaseUrl(item.image);
+  return (
+    <Link to={item.link} className={styles.showcaseCard}>
+      <div className={styles.showcaseImageWrapper}>
+        <img
+          src={image}
+          alt={item.alt}
+          className={styles.showcaseImage}
+          loading="lazy"
+        />
+      </div>
+      <div className={styles.showcaseText}>
+        <Heading as="h3" className={styles.showcaseTitle}>
+          {item.title}
+        </Heading>
+        <p className={styles.showcaseDescription}>{item.description}</p>
+      </div>
+    </Link>
+  );
+}
+
+function ShowcaseSection() {
+  const {ref, isInView} = useInView({threshold: 0.05});
+  return (
+    <section className={styles.showcaseSection} ref={ref}>
+      <div className="container">
+        <div
+          className={clsx(
+            styles.whySectionHeader,
+            styles.fadeInUp,
+            isInView && styles.visible,
+          )}>
+          <Heading as="h2" className={styles.sectionTitle}>
+            Wat je ermee doet
+          </Heading>
+          <p className={styles.sectionSubtitle}>
+            Meer dan een chatvenster: de assistent gebruikt hulpmiddelen en
+            bronnen, en voor een afgebakende taak is er een eigen app.
+          </p>
+        </div>
+        <div
+          className={clsx(
+            styles.showcaseGrid,
+            styles.fadeInUp,
+            isInView && styles.visible,
+          )}
+          style={{transitionDelay: '150ms'}}>
+          {showcase.map((item) => (
+            <ShowcaseCard key={item.title} item={item} />
+          ))}
+        </div>
+        <p className={styles.showcaseMore}>
+          <Link to="/docs/functies/overzicht">Bekijk alle functies</Link>
+          {' · '}
+          <Link to="/docs/visie/roadmap">Bekijk de roadmap</Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* -----------------------------------------------------------------------
    Section 4 — Demo video met context
    ----------------------------------------------------------------------- */
 
@@ -409,6 +534,7 @@ export default function Home(): ReactNode {
       <HomepageHero />
       <main>
         <WhySection />
+        <ShowcaseSection />
         <DemoSection />
         <LegoConceptSection />
       </main>

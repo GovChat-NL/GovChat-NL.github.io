@@ -1,0 +1,88 @@
+---
+sidebar_position: 4
+title: "Beheer"
+description: "Hoe beheerders GovChat-NL instellen: omgevingsvariabelen, het beheerpaneel, mededelingen en de statuspagina."
+---
+
+# Beheer
+
+GovChat-NL draait in de eigen omgeving van de organisatie. Een beheerder bepaalt daar welke modellen, apps en bronnen gebruikers zien, en hoe lang gegevens bewaard blijven.
+
+De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [overzicht](./overzicht#wat-betekenen-de-statussen).
+
+## Twee plekken om iets in te stellen
+
+Bijna elke instelling staat op twee plekken:
+
+1. **Omgevingsvariabelen**, in het bestand `.env` op de server. Dit is de standaard van de installatie.
+2. **Het beheerpaneel** (GovChat Admin). Wat een beheerder daar opslaat, gaat vóór de omgevingsvariabele en werkt meestal direct, zonder herstart.
+
+De volgorde is dus altijd: **beheerpaneel → omgevingsvariabele → standaard van GovChat-NL**. Het paneel laat per instelling zien waar de huidige waarde vandaan komt, en met één knop valt een instelling terug op de waarde van de server.
+
+Adressen, sleutels en wachtwoorden staan alleen in `.env` en nooit in het paneel of in de repository.
+
+## Het beheerpaneel
+
+*Status: Beschikbaar. De nieuwe indeling hieronder is in review.*
+
+![Het overzicht van het beheerpaneel](/img/functies/beheer-overzicht.png)
+
+In de nieuwe indeling heeft elke pagina dezelfde zijbalk, in drie groepen:
+
+| Groep | Pagina | Wat stel je er in |
+| --- | --- | --- |
+| Assistent | Assistent en modellen | Naam in de chat, modelkeuze, masterprompt, limieten en de hulpmiddelen in de chat |
+| Assistent | Apps | De apps in het appmenu |
+| Assistent | Handleiding | De handleiding en transparantieverklaring voor gebruikers |
+| Kennis en bronnen | Documenten | De kennisbank en de bronnen in de chat |
+| Kennis en bronnen | Overheidscrawler | Toegestane bronnen, interval en handmatige runs |
+| Kennis en bronnen | Ingesthistorie | Overzicht van de nachtelijke verwerking |
+| Kennis en bronnen | Beleidskompas | Stappen, documenten, versies en publicatie |
+| Toepassingen | Transcriptie | Bewaartermijn, live opnemen en sjablonen |
+| Toepassingen | Vertaler | Talen, standaardkeuzes en bewaartermijn |
+| Toepassingen | Office-documenten | Word, PowerPoint en Excel, met sjablonen |
+
+Het paneel is alleen bereikbaar voor beheerders. Het is geen onderdeel van de chat en heeft een eigen aanmelding.
+
+## Mededelingen aan gebruikers
+
+*Status: In review.*
+
+Een beheerder toont een korte mededeling aan alle gebruikers, bijvoorbeeld bij gepland onderhoud of een storing. De mededeling staat als smalle balk boven de chat, het startscherm, de apps en de inlogpagina. Er zijn drie soorten: mededeling, let op en storing.
+
+![Een mededeling over onderhoud boven de chat](/img/functies/mededeling.png)
+
+## Statuspagina
+
+*Status: In review.*
+
+De statuspagina laat zien of de onderdelen waar GovChat-NL op draait bereikbaar zijn: de chat, de taalmodellen, de workflows, de documentverwerking en de kennisbank. Het is de eerste plek om te kijken als een gebruiker meldt dat iets niet werkt.
+
+![De statuspagina met alle onderdelen in orde](/img/functies/statuspagina.png)
+
+## Huisstijl en teksten
+
+*Status: Beschikbaar.*
+
+- **Naam, logo en huisstijl.** De naam van de assistent en de logo's zijn instelbaar, en er zijn drie huisstijlopties. Zie [branding](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/BRANDING.md).
+- **Handleiding.** Gebruikers openen een ingebouwde handleiding. De beheerder past de tekst aan de eigen organisatie aan. Zie ook [AI-geletterdheid](../ai-geletterdheid).
+- **Waarschuwing onder de chat.** De tekst dat de assistent fouten kan maken is aan te passen.
+
+## Gegevens en bewaartermijnen
+
+Elke app bewaart het werk van een gebruiker alleen voor die gebruiker, en verwijdert het na een instelbare termijn. De beheerder ziet de inhoud niet in het paneel. De standaardtermijnen:
+
+| App | Standaard bewaartermijn |
+| --- | --- |
+| Transcriptie | 30 dagen. Audio wordt niet bewaard. |
+| Vertaler | 30 dagen, hooguit 50 vertalingen per gebruiker |
+| Anonimiseren | 14 dagen |
+
+Tekst die naar een taalmodel gaat, loopt via LiteLLM naar de aanbieder die de organisatie zelf heeft gekozen. De afspraken met die aanbieder over logboeken en bewaartermijnen regelt de organisatie zelf.
+
+## Installeren en bijwerken
+
+- [Snelle start](../handleidingen/librechat-pre-release): de stack starten met Docker Compose.
+- [Omgevingsvariabelen](../handleidingen/librechat-omgevingsvariabelen): de configuratiereferentie.
+- [Deployment](../handleidingen/deployment/overzicht): overwegingen voor productie.
+- [SSO-configuratie](../handleidingen/sso-configuratie): aanmelden met Microsoft Entra ID.

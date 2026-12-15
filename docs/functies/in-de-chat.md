@@ -1,0 +1,118 @@
+---
+sidebar_position: 2
+title: "In de chat"
+description: "Wat de assistent in de chat kan: modelkeuze, grafieken, procesdiagrammen, Office-documenten en klikbare bronnen."
+---
+
+# In de chat
+
+De chat is het hart van GovChat-NL. Gebruikers praten met één assistent. Die kiest zelf welke hulpmiddelen hij nodig heeft, en de gebruiker ziet in de chat welk hulpmiddel er draait. Een beheerder zet elk hulpmiddel aan of uit.
+
+De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [overzicht](./overzicht#wat-betekenen-de-statussen).
+
+## Een model kiezen
+
+*Status: Ontwikkelversie.*
+
+Gebruikers kiezen tussen drie modellen: **Luna** (snel en zuinig), **Terra** (gebalanceerd) en **Sol** (het krachtigst, iets trager). Ze praten steeds met dezelfde assistent; alleen het taalmodel erachter verschilt. De beheerder bepaalt welk model achter elke naam zit en kan de namen aanpassen.
+
+![De modelkiezer met Luna, Terra en Sol](/img/functies/modelkeuze.png)
+
+Technische uitleg: [modelkeuze](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md).
+
+## Grafieken en kerncijfers
+
+*Status: Ontwikkelversie.*
+
+De assistent brengt cijfers in beeld als staaf-, balk-, lijn-, vlak-, cirkel- of ringdiagram, of als een blok met kerncijfers. Onder de grafiek kan de gebruiker de cijfers als tabel bekijken en de grafiek downloaden als afbeelding of als cijferbestand.
+
+![Kerncijfers en een ringdiagram in de chat](/img/functies/grafiek-kerncijfers.png)
+
+De chat tekent de grafiek zelf, in de browser. Het taalmodel levert alleen het type, de teksten en de getallen. Er wordt geen code van het model uitgevoerd en er gaan geen cijfers naar een externe dienst.
+
+Technische uitleg: [grafieken in de chat](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/grafieken-in-de-chat.md).
+
+## Procesdiagrammen en beslisbomen
+
+*Status: Ontwikkelversie.*
+
+Beschrijf een proces of procedure, en de assistent tekent het als stroomschema of beslisboom. De gebruiker kan de stappen als lijst bekijken, het diagram als tekst kopiëren en het downloaden als afbeelding.
+
+![Een procesdiagram in de chat](/img/functies/procesdiagram.png)
+
+Ook hier levert het model alleen de stappen en de pijlen. De browser rekent de indeling uit en tekent het diagram.
+
+Technische uitleg: [procesdiagrammen in de chat](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/procesdiagrammen-in-de-chat.md).
+
+## Word, PowerPoint en Excel laten maken
+
+*Status: Ontwikkelversie.*
+
+Op verzoek maakt de assistent een Word-document, een PowerPoint-presentatie of een Excel-werkmap. Het bestand verschijnt als kaart in het gesprek, met een voorbeeld van de inhoud en een downloadknop.
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+<Tabs>
+  <TabItem value="word" label="Word" default>
+    ![Voorbeeld van een Word-document in de chat](/img/functies/office-word.png)
+  </TabItem>
+  <TabItem value="powerpoint" label="PowerPoint">
+    ![Voorbeeld van een presentatie in de chat](/img/functies/office-powerpoint.png)
+  </TabItem>
+  <TabItem value="excel" label="Excel">
+    ![Voorbeeld van een werkmap in de chat](/img/functies/office-excel.png)
+  </TabItem>
+</Tabs>
+
+- **Huisstijl.** Beheerders voegen eigen sjablonen toe en bepalen per bestandstype of een sjabloon optioneel of verplicht is.
+- **Presentaties.** Elke kop in de tekst begint een nieuwe dia. Een lange lijst loopt door op een vervolgdia.
+- **Werkmappen.** Elke tabel wordt een werkblad. Getallen, bedragen, percentages en datums worden echte waarden, zodat je ermee kunt rekenen en sorteren.
+
+Technische uitleg: [Office-documenten laten maken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/office-documenten.md).
+
+## Klikbare bronnen uit de kennisbank
+
+*Status: Ontwikkelversie.*
+
+Haalt de assistent een document uit de kennisbank van de organisatie aan, dan staat die bron als kaartje in het antwoord. Een klik opent een leespaneel naast het gesprek, met het PDF-bestand en de aangehaalde passage gemarkeerd. Zo controleert de gebruiker in één klik of het antwoord klopt met de bron.
+
+![Het leespaneel met de aangehaalde passage](/img/functies/kennisbank-bron.png)
+
+Technische uitleg: [klikbare bronnen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/kennisbank-bronnen-in-chat.md).
+
+## Documenten als bijlage
+
+*Status: Beschikbaar.*
+
+Een gebruiker voegt een PDF of een ander document toe aan een bericht en stelt er vragen over. De tekst wordt binnen de eigen omgeving uitgelezen en als begrensde context aan de assistent gegeven.
+
+Technische uitleg: [documenten in de chat](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/chat-document-context.md).
+
+## Kleine hulpmiddelen
+
+*Status: Beschikbaar.*
+
+De assistent heeft een rekenmachine, het nieuws van NOS en L1 per categorie, feestdagen, en rekenen met datums en tijdzones. Elk hulpmiddel is apart aan of uit te zetten.
+
+Technische uitleg: [hulpmiddelen van de assistent](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-utility-tools.md).
+
+## Spraak
+
+*Status: Ontwikkelversie.*
+
+Met de microfoonknop dicteert de gebruiker een bericht. De herkenning staat standaard op Nederlands; de beheerder kan een andere standaardtaal kiezen. Voor het opnemen van een hele vergadering is er de app [Transcriptie](../apps/live-transcriptie).
+
+## Tools combineren in één bericht
+
+*Status: In review.*
+
+De assistent kan in één bericht meerdere hulpmiddelen na elkaar gebruiken, waarbij de uitkomst van het ene de invoer is van het volgende. Een gebruiker vraagt bijvoorbeeld om cijfers uit een bron, een grafiek daarvan en een Word-document met de uitkomst. De beheerder stelt in hoeveel stappen de assistent per bericht mag zetten.
+
+Daarbij hoort een tweede verbetering die in review staat: een hulpmiddel dat cijfers ophaalt, bewaart de volledige tabel tijdelijk op de server. De grafiek of de werkmap leest de cijfers daar rechtstreeks uit, zodat het taalmodel ze niet hoeft over te typen.
+
+## Wat de assistent bewust niet doet
+
+- Hij voert geen code van het taalmodel uit. Grafieken, diagrammen en bestanden worden gebouwd door code uit de repository, op basis van gegevens die eerst worden gecontroleerd.
+- Hij behandelt de inhoud van documenten en bronnen als gegevens en niet als opdracht.
+- Onder de chatinvoer staat een waarschuwing dat de assistent fouten kan maken. De beheerder kan die tekst aanpassen.

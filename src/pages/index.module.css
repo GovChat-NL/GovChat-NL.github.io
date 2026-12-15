@@ -473,3 +473,85 @@
     padding: 3.5rem 0;
   }
 }
+
+/* -----------------------------------------------------------------------
+   Wat je ermee doet
+   ----------------------------------------------------------------------- */
+
+.showcaseSection {
+  padding: 5rem 0;
+  background: var(--section-alt-bg);
+}
+
+.showcaseGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.showcaseCard {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--ifm-toc-border-color);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--ifm-background-color);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.showcaseCard:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 4px 20px rgba(21, 66, 115, 0.08);
+  color: inherit;
+  text-decoration: none;
+}
+
+.showcaseImageWrapper {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-bottom: 1px solid var(--ifm-toc-border-color);
+  background: var(--ifm-color-emphasis-100);
+}
+
+.showcaseImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.showcaseText {
+  padding: 1.25rem 1.5rem 1.5rem;
+}
+
+.showcaseTitle {
+  font-size: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.showcaseDescription {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.showcaseMore {
+  margin: 2.5rem 0 0;
+  font-weight: 600;
+}
+
+@media (max-width: 996px) {
+  .showcaseGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .showcaseGrid {
+    grid-template-columns: 1fr;
+  }
+}

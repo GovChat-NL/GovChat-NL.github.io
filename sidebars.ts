@@ -15,6 +15,27 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
+      label: 'Functies',
+      items: [
+        'functies/overzicht',
+        'functies/in-de-chat',
+        'functies/koppelingen',
+        'functies/beheer',
+      ],
+    },
+    {
+      type: 'category',
+      label: 'Apps',
+      items: [
+        'apps/overzicht',
+        'apps/versimpelaar',
+        'apps/live-transcriptie',
+        'apps/vertaler',
+        'apps/anonimiseren',
+      ],
+    },
+    {
+      type: 'category',
       label: 'Architectuur',
       items: [
         'architectuur/componenten',
@@ -59,15 +80,6 @@ const sidebars: SidebarsConfig = {
         'implementaties/provincie-limburg',
         'implementaties/gemeente-meierijstad',
         'implementaties/gemeente-nijmegen',
-      ],
-    },
-    {
-      type: 'category',
-      label: 'GovChat Overlay',
-      items: [
-        'apps/overzicht',
-        'apps/versimpelaar',
-        'apps/live-transcriptie',
       ],
     },
     'ai-geletterdheid',
