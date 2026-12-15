@@ -1,0 +1,289 @@
+.roadmap {
+  --rm-rand: var(--ifm-color-emphasis-200);
+  --rm-vlak: var(--ifm-background-surface-color);
+  margin-top: 1.5rem;
+}
+
+.balk {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--rm-rand);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.filter:hover {
+  border-color: var(--ifm-color-primary);
+}
+
+.filter:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.filterActief {
+  background: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  color: #ffffff;
+}
+
+[data-theme='dark'] .filterActief {
+  color: #10203a;
+}
+
+.filterAantal {
+  font-size: 0.78rem;
+  font-weight: 500;
+  opacity: 0.75;
+  font-variant-numeric: tabular-nums;
+}
+
+.bijgewerkt {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ifm-color-content-secondary);
+}
+
+.horizon {
+  margin-top: 2.25rem;
+}
+
+.horizonKop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.horizonKop h2 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.horizonKop p {
+  margin: 0;
+  color: var(--ifm-color-content-secondary);
+}
+
+.kolommen {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.kolommenEnkel {
+  grid-template-columns: minmax(0, 44rem);
+}
+
+.kolom {
+  border: 1px solid var(--rm-rand);
+  border-radius: 10px;
+  background: var(--rm-vlak);
+  overflow: hidden;
+}
+
+.kolomKop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0.65rem 1rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ifm-color-content-secondary);
+  border-bottom: 1px solid var(--rm-rand);
+}
+
+.kolomAantal {
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+
+.lijst {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.7rem 1rem;
+  font-size: 0.92rem;
+  line-height: 1.4;
+}
+
+.item + .item {
+  border-top: 1px solid var(--rm-rand);
+}
+
+.titel strong {
+  display: block;
+  font-weight: 600;
+  color: var(--ifm-heading-color);
+}
+
+.titelRest {
+  display: block;
+  color: var(--ifm-color-content-secondary);
+}
+
+.titelRest::first-letter {
+  text-transform: uppercase;
+}
+
+.titelLink {
+  color: inherit;
+}
+
+.status {
+  flex: none;
+  display: inline-block;
+  margin-top: 0.1rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  background: var(--rm-status-vlak);
+  color: var(--rm-status-tekst);
+}
+
+.status_gereed {
+  --rm-status-vlak: #dcf3e3;
+  --rm-status-tekst: #14532d;
+}
+
+.status_lopend {
+  --rm-status-vlak: #dbe9f8;
+  --rm-status-tekst: #154273;
+}
+
+.status_bouw {
+  --rm-status-vlak: #fdecc8;
+  --rm-status-tekst: #7a4a00;
+}
+
+.status_gepland {
+  --rm-status-vlak: #e3e7f5;
+  --rm-status-tekst: #2f3a6b;
+}
+
+.status_verkenning {
+  --rm-status-vlak: #ece2f7;
+  --rm-status-tekst: #4b2a7a;
+}
+
+.status_idee {
+  --rm-status-vlak: #ececec;
+  --rm-status-tekst: #444444;
+}
+
+.status_hold {
+  --rm-status-vlak: #f9dede;
+  --rm-status-tekst: #7a1f1f;
+}
+
+[data-theme='dark'] .status_gereed {
+  --rm-status-vlak: #173d27;
+  --rm-status-tekst: #a8e6bd;
+}
+
+[data-theme='dark'] .status_lopend {
+  --rm-status-vlak: #1b3558;
+  --rm-status-tekst: #b6d6f7;
+}
+
+[data-theme='dark'] .status_bouw {
+  --rm-status-vlak: #4a3610;
+  --rm-status-tekst: #f7d58f;
+}
+
+[data-theme='dark'] .status_gepland {
+  --rm-status-vlak: #2c3154;
+  --rm-status-tekst: #c5cdf5;
+}
+
+[data-theme='dark'] .status_verkenning {
+  --rm-status-vlak: #3a2a55;
+  --rm-status-tekst: #dcc7f5;
+}
+
+[data-theme='dark'] .status_idee {
+  --rm-status-vlak: #34344a;
+  --rm-status-tekst: #d0d0e0;
+}
+
+[data-theme='dark'] .status_hold {
+  --rm-status-vlak: #4d2323;
+  --rm-status-tekst: #f5bcbc;
+}
+
+.legenda {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rm-rand);
+}
+
+.legenda h2 {
+  font-size: 1.25rem;
+}
+
+.legenda dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 0.5rem 1.5rem;
+  margin: 0;
+}
+
+.legendaRij {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.legendaRij dt {
+  flex: none;
+  min-width: 7.5rem;
+}
+
+.legendaRij dd {
+  margin: 0;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 600px) {
+  .bijgewerkt {
+    width: 100%;
+  }
+}
