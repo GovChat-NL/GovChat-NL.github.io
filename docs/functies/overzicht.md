@@ -16,11 +16,13 @@ Bij elke functie staat hoe ver ze is.
 
 | Status | Betekenis |
 | --- | --- |
-| **Beschikbaar** | Staat in de `main`-branch van de [hoofdrepository](https://github.com/GovChat-NL/GovChat-NL). |
-| **Ontwikkelversie** | Staat in de `dev`-branch en gaat met de volgende release mee naar `main`. |
-| **In review** | Is gebouwd en staat als pull request klaar. De werking kan nog veranderen. |
+| **Beschikbaar** | Zit in de huidige versie. Je kunt het nu installeren. (Voor ontwikkelaars: het staat in de `main`-branch van de [hoofdrepository](https://github.com/GovChat-NL/GovChat-NL).) |
+| **Ontwikkelversie** | Is gebouwd en getest, en komt met de volgende release in de huidige versie. Daar staat nog geen datum voor. (Het staat in de `dev`-branch.) |
+| **In review** | Is gebouwd en wordt nagekeken. De werking kan nog veranderen. |
 
-Deze pagina is bijgewerkt op 15 december 2026. De [roadmap](../visie/roadmap) laat zien wat er daarna komt.
+Staat er *optioneel* bij, dan staat de functie standaard uit en zet de beheerder haar aan.
+
+Deze pagina is bijgewerkt op 15 december 2026. De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
 
 ## In de chat
 
@@ -35,7 +37,8 @@ De assistent beantwoordt vragen en kan daarbij hulpmiddelen inzetten. Lees meer 
 | Klikbare bronnen | Een aangehaald document openen naast het gesprek | Ontwikkelversie |
 | Documenten als bijlage | Vragen stellen over een geüploade PDF of een ander document | Beschikbaar |
 | Kleine hulpmiddelen | Rekenen, nieuws, feestdagen, datum en tijd | Beschikbaar |
-| Tools combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | In review |
+| Spraak | Een bericht inspreken in plaats van typen | Ontwikkelversie |
+| Hulpmiddelen combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | In review |
 
 ## Apps
 
@@ -47,8 +50,8 @@ Een app is een eigen pagina naast de chat, voor één taak. Lees meer op [Apps](
 | [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen, uitschrijven en notuleren | Ontwikkelversie |
 | [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen | Ontwikkelversie |
 | [Anonimiseren](../apps/anonimiseren) | Een PDF lakken, bijvoorbeeld voor een Woo-verzoek | In review |
-| Beleidskompas | Stap voor stap een beleidsafweging maken | Ontwikkelversie, stap 1 is uitgewerkt |
-| Afbeeldingen maken | Een illustratie laten maken, binnen de kaders van de organisatie | Beschikbaar, optioneel |
+| Beleidskompas | Stap voor stap een beleidsafweging maken | Beschikbaar; stap 1 is uitgewerkt, de andere stappen zijn in ontwikkeling |
+| Afbeeldingen maken | Een illustratie laten maken | Beschikbaar, optioneel |
 
 ## Koppelingen
 
@@ -70,7 +73,9 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 
 | Functie | Wat de beheerder ermee doet | Status |
 | --- | --- | --- |
-| Beheerpaneel | Assistent, apps, bronnen en bewaartermijnen instellen | Beschikbaar |
+| Beheerpaneel | Assistent, apps, handleiding en bronnen instellen | Beschikbaar |
+| Apps instellen in het beheerpaneel | Bewaartermijnen en keuzes van Transcriptie, Vertaler en Office-documenten | Ontwikkelversie |
+| Huisstijl en teksten | Naam, logo, handleiding en de waarschuwing onder de chat aanpassen | Beschikbaar |
 | Nieuwe indeling van het beheerpaneel | Alle pagina's in één stijl, met één navigatie | In review |
 | Mededelingen | Een bericht tonen boven de chat en de apps | In review |
 | Statuspagina | Zien of alle onderdelen bereikbaar zijn | In review |

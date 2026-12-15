@@ -22,6 +22,7 @@ Op **13 oktober 2026** is besloten LibreChat de standaard GovChat-NL-stack te ma
 
 ## Wat kun je ermee?
 
+- [Voor wie beslist](functies/voor-beslissers) — wat je nodig hebt, waar de kosten zitten en waar gegevens heen gaan
 - [Wat kan GovChat-NL?](functies/overzicht) — alle functies op een rij, met per functie de status
 - [In de chat](functies/in-de-chat) — modelkeuze, grafieken, procesdiagrammen, Office-documenten en klikbare bronnen
 - [Apps](apps/overzicht) — Versimpelaar, Transcriptie, Vertaler en Anonimiseren

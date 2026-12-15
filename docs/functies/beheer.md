@@ -17,38 +17,42 @@ Bijna elke instelling staat op twee plekken:
 1. **Omgevingsvariabelen**, in het bestand `.env` op de server. Dit is de standaard van de installatie.
 2. **Het beheerpaneel** (GovChat Admin). Wat een beheerder daar opslaat, gaat vóór de omgevingsvariabele en werkt meestal direct, zonder herstart.
 
-De volgorde is dus altijd: **beheerpaneel → omgevingsvariabele → standaard van GovChat-NL**. Het paneel laat per instelling zien waar de huidige waarde vandaan komt, en met één knop valt een instelling terug op de waarde van de server.
+De volgorde is: eerst het beheerpaneel, dan de omgevingsvariabele, dan de standaard van GovChat-NL. Het paneel laat per instelling zien waar de huidige waarde vandaan komt, en met één knop valt een instelling terug op de waarde van de server.
 
-Adressen, sleutels en wachtwoorden staan alleen in `.env` en nooit in het paneel of in de repository.
+Adressen en sleutels van de taalmodellen en de achterliggende diensten staan alleen in `.env`, en nooit in de repository. Eén uitzondering: bij een app in het appmenu vult de beheerder in het paneel zelf het adres in, en zo nodig een token.
 
 ## Het beheerpaneel
 
-*Status: Beschikbaar. De nieuwe indeling hieronder is in review.*
+*Status: Beschikbaar. De nieuwe indeling is in review.*
+
+In het beheerpaneel stelt de beheerder de assistent, de apps in het appmenu, de handleiding en de kennisbank in. In de ontwikkelversie komen daar pagina's bij voor Transcriptie, Vertaler en Office-documenten.
+
+### Nieuwe indeling (in review)
 
 ![Het overzicht van het beheerpaneel](/img/functies/beheer-overzicht.png)
 
-In de nieuwe indeling heeft elke pagina dezelfde zijbalk, in drie groepen:
+In de nieuwe indeling begint het paneel met een overzicht met de status per onderdeel. Elke pagina heeft dezelfde zijbalk, in drie groepen:
 
 | Groep | Pagina | Wat stel je er in |
 | --- | --- | --- |
-| Assistent | Assistent en modellen | Naam in de chat, modelkeuze, masterprompt, limieten en de hulpmiddelen in de chat |
+| Assistent | Assistent en modellen | Naam in de chat, modelkeuze, de vaste instructie voor de assistent, limieten en de hulpmiddelen in de chat |
 | Assistent | Apps | De apps in het appmenu |
 | Assistent | Handleiding | De handleiding en transparantieverklaring voor gebruikers |
 | Kennis en bronnen | Documenten | De kennisbank en de bronnen in de chat |
-| Kennis en bronnen | Overheidscrawler | Toegestane bronnen, interval en handmatige runs |
-| Kennis en bronnen | Ingesthistorie | Overzicht van de nachtelijke verwerking |
+| Kennis en bronnen | Overheidscrawler | Welke openbare overheidswebsites automatisch worden ingelezen, hoe vaak, en handmatig starten |
+| Kennis en bronnen | Ingesthistorie | Overzicht van wat er 's nachts aan bronnen is verwerkt |
 | Kennis en bronnen | Beleidskompas | Stappen, documenten, versies en publicatie |
 | Toepassingen | Transcriptie | Bewaartermijn, live opnemen en sjablonen |
 | Toepassingen | Vertaler | Talen, standaardkeuzes en bewaartermijn |
 | Toepassingen | Office-documenten | Word, PowerPoint en Excel, met sjablonen |
 
-Het paneel is alleen bereikbaar voor beheerders. Het is geen onderdeel van de chat en heeft een eigen aanmelding.
+Het paneel is alleen bereikbaar voor beheerders. Het is geen onderdeel van de chat en heeft een eigen aanmelding met één beheerderswachtwoord.
 
 ## Mededelingen aan gebruikers
 
 *Status: In review.*
 
-Een beheerder toont een korte mededeling aan alle gebruikers, bijvoorbeeld bij gepland onderhoud of een storing. De mededeling staat als smalle balk boven de chat, het startscherm, de apps en de inlogpagina. Er zijn drie soorten: mededeling, let op en storing.
+Een beheerder toont een korte mededeling aan alle gebruikers, bijvoorbeeld bij gepland onderhoud of een storing. De mededeling staat als smalle balk boven de chat, het appmenu, de apps en de inlogpagina. Er zijn drie soorten: mededeling, let op en storing.
 
 ![Een mededeling over onderhoud boven de chat](/img/functies/mededeling.png)
 
@@ -70,11 +74,11 @@ De statuspagina laat zien of de onderdelen waar GovChat-NL op draait bereikbaar 
 
 ## Gegevens en bewaartermijnen
 
-Elke app bewaart het werk van een gebruiker alleen voor die gebruiker, en verwijdert het na een instelbare termijn. De beheerder ziet de inhoud niet in het paneel. De standaardtermijnen:
+Elke app bewaart het werk standaard alleen voor de gebruiker zelf, en verwijdert het na een instelbare termijn. In Transcriptie kan de gebruiker een transcriptie alleen-lezen delen. De beheerder ziet de inhoud niet in het paneel. Wie de server beheert, kan technisch wel bij de opslag; regel dat in de eigen autorisaties. De standaardtermijnen:
 
 | App | Standaard bewaartermijn |
 | --- | --- |
-| Transcriptie | 30 dagen. Audio wordt niet bewaard. |
+| Transcriptie | 30 dagen. Audio wordt niet blijvend bewaard. |
 | Vertaler | 30 dagen, hooguit 50 vertalingen per gebruiker |
 | Anonimiseren | 14 dagen |
 

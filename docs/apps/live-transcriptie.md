@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "Transcriptie"
-description: "De app Transcriptie neemt een vergadering op, schrijft haar uit en maakt er notulen, een actielijst of een samenvatting van."
+description: "De app Transcriptie neemt een vergadering op, schrijft die uit en maakt er notulen, een actielijst of een samenvatting van."
 ---
 
 # Transcriptie
@@ -38,7 +38,8 @@ Tijdens de opname markeert de gebruiker met één klik een besluit, een actiepun
 
 ## Privacy
 
-- **Audio wordt niet bewaard.** Alleen de tekst blijft staan.
+- **Audio wordt niet blijvend bewaard.** Een fragment wordt verwijderd zodra het is uitgeschreven, en een mislukt fragment uiterlijk na 24 uur. Alleen de tekst blijft staan.
+- **Waar de opname heen gaat.** De opname gaat voor het uitschrijven naar het spraakmodel dat de organisatie heeft ingesteld. Draait dat model bij een externe aanbieder, dan verlaat het geluid de eigen omgeving.
 - Transcripties worden standaard na 30 dagen verwijderd. De beheerder stelt de termijn in.
 - Een transcriptie is alleen zichtbaar voor de gebruiker zelf, tenzij die haar deelt.
 - Elke uitwerking krijgt de vermelding dat ze met AI is gemaakt en dat de inhoud gecontroleerd moet worden.
@@ -49,4 +50,4 @@ Vertel de deelnemers dat de vergadering wordt opgenomen en uitgeschreven, en vol
 
 ## Voor beheerders
 
-De app gebruikt een spraakmodel en een taalmodel via LiteLLM. De beheerder stelt de modellen, de bewaartermijn, de limieten per dag en de sjablonen in. De volledige uitleg staat in de repository: [transcriptie](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/transcriptie.md) en [capaciteit](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/transcriptie-capaciteit.md).
+De app gebruikt een spraakmodel en een taalmodel via LiteLLM. De beheerder stelt de modellen, de bewaartermijn, de maximale uploadgrootte en opnameduur en de sjablonen in. Per gebruiker geldt een vaste daglimiet van 12 uur audio en 300 uitwerkingen. De volledige uitleg staat in de repository: [transcriptie](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/transcriptie.md) en [capaciteit](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/transcriptie-capaciteit.md).

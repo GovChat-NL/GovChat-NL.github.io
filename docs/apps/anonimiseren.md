@@ -18,7 +18,7 @@ Met Anonimiseren lakt een medewerker een document, bijvoorbeeld voor openbaarmak
 
 - **De mens beslist.** De app stelt voor, de gebruiker beslist per passage. Zolang er voorstellen openstaan, maakt de app geen gelakte PDF.
 - **Gelakt is echt weg.** De tekst onder een balk staat niet meer in het bestand. Er wordt geen zwart vlak over bestaande tekst gelegd.
-- **De gegevens blijven binnen de eigen omgeving.** De herkenning draait in een eigen container zonder verbinding naar buiten. Er gaat alleen tekst naar een taalmodel als de beheerder dat bewust aanzet.
+- **De gegevens blijven binnen de eigen omgeving.** De herkenning draait in een eigen container zonder verbinding naar buiten. Standaard gaat er geen tekst naar een taalmodel. De beheerder kan een taalmodel laten meelezen als extra controle; dan gaat de tekst van het document per pagina naar het model dat de organisatie heeft ingesteld.
 
 ## Zo werkt het
 
@@ -31,7 +31,7 @@ Met Anonimiseren lakt een medewerker een document, bijvoorbeeld voor openbaarmak
 
 <img src="/img/functies/anonimiseren-gelakt.png" alt="Een gelakte pagina met de weigergrond in elke balk" width="460" />
 
-In elke balk staat de weigergrond uit artikel 5.1 of 5.2 van de Woo. De app kiest een grond als voorstel. Of de grond terecht is, blijft een juridische afweging van de behandelaar.
+Standaard staat in elke balk de weigergrond, meestal uit artikel 5.1 of 5.2 van de Woo. De beheerder kan dat uitzetten. De app kiest een grond als voorstel. Of de grond terecht is, blijft een juridische afweging van de behandelaar.
 
 ## Wat de app niet ziet
 
@@ -45,10 +45,10 @@ Namen die openbaar blijven, zoals die van bestuurders, zet de beheerder op een l
 
 ## Privacy
 
-- De herkenning gebruikt regels en Nederlandse namenlijsten, en geen taalmodel.
+- De herkenning gebruikt standaard regels en Nederlandse namenlijsten, en geen taalmodel.
 - Het ongelakte document staat alleen in de eigen omgeving en wordt standaard na 14 dagen verwijderd, of eerder als de gebruiker dat doet.
 - Alleen de gebruiker zelf ziet zijn documenten. In de logboeken staat geen inhoud.
-- Na het lakken leest de app het resultaat terug en controleert ze of er geen teken onder een balk staat. Slaagt die controle niet, dan krijgt de gebruiker geen bestand.
+- Na het lakken controleert de app of er geen tekst meer onder een balk staat. Slaagt die controle niet, dan krijgt de gebruiker geen bestand.
 
 ## Voor beheerders
 

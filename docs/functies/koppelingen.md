@@ -8,7 +8,7 @@ description: "Bronnen die de assistent kan raadplegen: de kennisbank, OpenBeslui
 
 Een taalmodel weet veel, maar niet wat er in de stukken van de eigen organisatie staat of wat het CBS vorige maand publiceerde. Met een koppeling zoekt de assistent het op in de bron en noemt hij die bron in het antwoord.
 
-Elke koppeling is een hulpmiddel van de assistent. De beheerder zet haar aan of uit. De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [overzicht](./overzicht#wat-betekenen-de-statussen).
+Elke koppeling is een hulpmiddel van de assistent. Bij elke koppeling staat of ze standaard aan of uit staat. De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [overzicht](./overzicht#wat-betekenen-de-statussen).
 
 ## Bronnen van de eigen organisatie
 
@@ -50,13 +50,13 @@ StatLine heeft ruim 6.000 tabellen. De assistent werkt daarom in stappen: tabel 
 
 ### PDOK
 
-*Status: In review.*
+*Status: In review. Staat standaard aan; de beheerder kan haar uitzetten.*
 
 De assistent zoekt adressen, postcodes, gemeenten, wijken, buurten, waterschappen en kadastrale percelen op in de Locatieserver van PDOK, een openbare dienst van het Kadaster. Zo beantwoordt hij een vraag als "in welke gemeente, wijk en buurt ligt dit adres?" met gegevens uit de basisregistraties in plaats van uit het geheugen van het taalmodel.
 
 ### Officiële bekendmakingen
 
-*Status: In review.*
+*Status: In review. Staat standaard aan; de beheerder kan haar uitzetten.*
 
 De assistent zoekt in de officiële bekendmakingen van de overheid: Gemeenteblad, Provinciaal blad, Waterschapsblad, Staatscourant, Staatsblad, Tractatenblad en de parlementaire stukken. Dat zijn gepubliceerde besluiten, vergunningen en regelingen. Voor de besluitvorming zelf, zoals vergaderstukken en moties, is er OpenBesluitvorming.
 
@@ -71,7 +71,7 @@ De assistent zoekt omgevingsdocumenten op in het Omgevingsloket: omgevingsvisies
 Een nieuwe bron komt erbij als hulpmiddel van de assistent. Dat kan op twee manieren:
 
 - **Als n8n-workflow.** De assistent is een n8n-agent; een nieuw hulpmiddel is een workflow die de agent mag aanroepen. Zie [bijdragen aan agents en workflows](https://github.com/GovChat-NL/GovChat-NL/blob/dev/agents/CONTRIBUTING.md).
-- **Via het MCP-register.** Externe kennisbronnen die het Model Context Protocol spreken, sluit je aan via een register dat de beheerder beheert. Dit wordt nu in de praktijk beproefd.
+- **Via het MCP-register.** Externe kennisbronnen die het Model Context Protocol spreken, legt de beheerder vast in een lokaal register. Dat register is standaard leeg.
 
 ## Waar let je op als beheerder?
 

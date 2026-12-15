@@ -21,6 +21,7 @@ const sidebars: SidebarsConfig = {
         'functies/in-de-chat',
         'functies/koppelingen',
         'functies/beheer',
+        'functies/voor-beslissers',
       ],
     },
     {

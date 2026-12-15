@@ -6,7 +6,7 @@ description: "Wat de assistent in de chat kan: modelkeuze, grafieken, procesdiag
 
 # In de chat
 
-De chat is het hart van GovChat-NL. Gebruikers praten met één assistent. Die kiest zelf welke hulpmiddelen hij nodig heeft, en de gebruiker ziet in de chat welk hulpmiddel er draait. Een beheerder zet elk hulpmiddel aan of uit.
+De chat is het hart van GovChat-NL. Gebruikers praten met één assistent. Die kiest zelf welke hulpmiddelen hij nodig heeft, en de gebruiker ziet in de chat welk hulpmiddel er draait. Een beheerder zet de hulpmiddelen aan of uit.
 
 De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [overzicht](./overzicht#wat-betekenen-de-statussen).
 
@@ -85,7 +85,7 @@ Technische uitleg: [klikbare bronnen](https://github.com/GovChat-NL/GovChat-NL/b
 
 *Status: Beschikbaar.*
 
-Een gebruiker voegt een PDF of een ander document toe aan een bericht en stelt er vragen over. De tekst wordt binnen de eigen omgeving uitgelezen en als begrensde context aan de assistent gegeven.
+Een gebruiker voegt een PDF of een ander document toe aan een bericht en stelt er vragen over. De tekst wordt binnen de eigen omgeving uitgelezen. De assistent krijgt die tekst erbij, tot een maximale lengte.
 
 Technische uitleg: [documenten in de chat](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/chat-document-context.md).
 
@@ -103,7 +103,7 @@ Technische uitleg: [hulpmiddelen van de assistent](https://github.com/GovChat-NL
 
 Met de microfoonknop dicteert de gebruiker een bericht. De herkenning staat standaard op Nederlands; de beheerder kan een andere standaardtaal kiezen. Voor het opnemen van een hele vergadering is er de app [Transcriptie](../apps/live-transcriptie).
 
-## Tools combineren in één bericht
+## Hulpmiddelen combineren in één bericht
 
 *Status: In review.*
 

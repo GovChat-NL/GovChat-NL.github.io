@@ -555,3 +555,19 @@
     grid-template-columns: 1fr;
   }
 }
+
+.showcaseStatus {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #10203a;
+  background: #e3ebf7;
+}
+
+[data-theme='dark'] .showcaseStatus {
+  color: #e3ebf7;
+  background: #24365a;
+}

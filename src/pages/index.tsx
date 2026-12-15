@@ -140,6 +140,7 @@ type ShowcaseItem = {
   image: string;
   alt: string;
   link: string;
+  status: string;
 };
 
 const showcase: ShowcaseItem[] = [
@@ -150,6 +151,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/grafiek-kerncijfers.png',
     alt: 'Kerncijfers en een ringdiagram in de chat',
     link: '/docs/functies/in-de-chat#grafieken-en-kerncijfers',
+    status: 'Ontwikkelversie',
   },
   {
     title: 'Documenten in de huisstijl',
@@ -158,6 +160,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/office-word.png',
     alt: 'Voorbeeld van een Word-document in de chat',
     link: '/docs/functies/in-de-chat#word-powerpoint-en-excel-laten-maken',
+    status: 'Ontwikkelversie',
   },
   {
     title: 'Vergaderingen notuleren',
@@ -166,6 +169,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/transcriptie-notulen.png',
     alt: 'Notulen in de app Transcriptie',
     link: '/docs/apps/live-transcriptie',
+    status: 'Ontwikkelversie',
   },
   {
     title: 'Vertalen met controle',
@@ -174,6 +178,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/vertaler.png',
     alt: 'Een vertaling met aandachtspunten',
     link: '/docs/apps/vertaler',
+    status: 'Ontwikkelversie',
   },
   {
     title: 'Antwoorden met bron',
@@ -182,14 +187,16 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/kennisbank-bron.png',
     alt: 'Het leespaneel met de aangehaalde passage',
     link: '/docs/functies/in-de-chat#klikbare-bronnen-uit-de-kennisbank',
+    status: 'Ontwikkelversie',
   },
   {
     title: 'Lakken voor de Woo',
     description:
-      'De app stelt voor wat gelakt moet worden; de behandelaar beslist per passage. In review.',
+      'De app stelt voor wat gelakt moet worden; de behandelaar beslist per passage.',
     image: '/img/functies/anonimiseren-beoordelen.png',
     alt: 'Voorstellen beoordelen in de app Anonimiseren',
     link: '/docs/apps/anonimiseren',
+    status: 'In review',
   },
 ];
 
@@ -350,6 +357,7 @@ function ShowcaseCard({item}: {item: ShowcaseItem}) {
         />
       </div>
       <div className={styles.showcaseText}>
+        <span className={styles.showcaseStatus}>{item.status}</span>
         <Heading as="h3" className={styles.showcaseTitle}>
           {item.title}
         </Heading>
@@ -375,7 +383,9 @@ function ShowcaseSection() {
           </Heading>
           <p className={styles.sectionSubtitle}>
             Meer dan een chatvenster: de assistent gebruikt hulpmiddelen en
-            bronnen, en voor een afgebakende taak is er een eigen app.
+            bronnen, en voor een afgebakende taak is er een eigen app. Een deel
+            hiervan zit in de ontwikkelversie en komt met de volgende release;
+            bij elke functie staat de status.
           </p>
         </div>
         <div
@@ -391,6 +401,8 @@ function ShowcaseSection() {
         </div>
         <p className={styles.showcaseMore}>
           <Link to="/docs/functies/overzicht">Bekijk alle functies</Link>
+          {' · '}
+          <Link to="/docs/functies/voor-beslissers">Voor wie beslist</Link>
           {' · '}
           <Link to="/docs/visie/roadmap">Bekijk de roadmap</Link>
         </p>
