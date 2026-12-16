@@ -1,0 +1,20 @@
+---
+title: "Alle omgevingsvariabelen"
+sidebar_position: 4
+description: "Doorzoekbaar overzicht van alle omgevingsvariabelen van GovChat-NL, met de standaardwaarde, de uitleg en het scherm in het beheerpaneel dat de variabele overschrijft."
+---
+
+import Omgevingsvariabelen from '@site/src/components/Omgevingsvariabelen';
+
+# Alle omgevingsvariabelen
+
+Dit overzicht komt rechtstreeks uit de voorbeeldbestanden in de hoofdrepository: [`.env.example`](https://github.com/GovChat-NL/GovChat-NL/blob/dev/.env.example) en de voorbeelden voor de [kennisbank](https://github.com/GovChat-NL/GovChat-NL/blob/dev/.env.document-library.example), [uploads via Tika](https://github.com/GovChat-NL/GovChat-NL/blob/dev/.env.tika-upload.example) en [projecten](https://github.com/GovChat-NL/GovChat-NL/blob/dev/.env.projects.example). De uitleg is het commentaar uit die bestanden. De website ververst het overzicht bij elke publicatie, dus het loopt niet achter.
+
+- **Standaard** is de waarde in het voorbeeld. *Leeg* betekent meestal dat de ingebouwde standaard geldt; staat die erbij, dan zie je hem.
+- **Ook in het beheerpaneel** noemt het scherm van GovChat Admin dat de variabele overschrijft. Daar opgeslagen waarden gaan voor `.env`; zie [instellingen](./instellingen).
+- **Alleen `.env`** betekent dat de instelling niet in het paneel staat. Voor een geheim is dat altijd zo.
+- **Optioneel** staat in het voorbeeld als commentaar en doet niets tot je hem invult.
+
+De zichtbaarheid van losse instellingen in LibreChat (`GOVCHAT_SETTINGS_*`) staat apart in de [lijst voor v0.8.8](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/settings-visibility-catalog.md) en de [lijst voor v0.8.9](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/settings-visibility-catalog-v0.8.9.md).
+
+<Omgevingsvariabelen />

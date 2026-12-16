@@ -54,7 +54,7 @@ Services communiceren op interne Docker-netwerken. Publiceer alleen de poorten d
 ## Verder lezen
 
 - [Snelle start en deployment](../handleidingen/librechat-pre-release)
-- [Omgevingsvariabelen](../handleidingen/librechat-omgevingsvariabelen)
+- [Omgevingsvariabelen](../beheer/omgevingsvariabelen)
 - [Live tool-calling](./live-tool-calling)
 - [n8n bridge-broncode](https://github.com/GovChat-NL/n8n-openai-bridge)
 - [GovChat-NL hoofdrepository](https://github.com/GovChat-NL/GovChat-NL)

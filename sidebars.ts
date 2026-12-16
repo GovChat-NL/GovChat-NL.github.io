@@ -40,6 +40,18 @@ const sidebars: SidebarsConfig = {
     },
     {
       type: 'category',
+      label: 'Beheer',
+      items: [
+        'beheer/hoe-het-werkt',
+        'beheer/instellingen',
+        'beheer/beheerpaneel',
+        'beheer/omgevingsvariabelen',
+        'beheer/deployment',
+        'beheer/bijwerken',
+      ],
+    },
+    {
+      type: 'category',
       label: 'Architectuur',
       items: [
         'architectuur/componenten',
@@ -56,7 +68,6 @@ const sidebars: SidebarsConfig = {
       label: 'Handleidingen',
       items: [
         'handleidingen/librechat-pre-release',
-        'handleidingen/librechat-omgevingsvariabelen',
         {
           type: 'category',
           label: 'Deployment (LibreChat)',

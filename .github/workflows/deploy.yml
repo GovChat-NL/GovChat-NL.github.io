@@ -46,6 +46,18 @@ jobs:
             git checkout -- src/data/roadmap.json
           fi
 
+      # De beheerdocumentatie komt uit .env.example en docs/beheerpaneel-instellingen.json
+      # van de hoofdrepository. Lukt het ophalen niet, dan blijft de momentopname staan.
+      - name: Ververs beheerdocumentatie uit de hoofdrepository
+        continue-on-error: true
+        env:
+          GOVCHAT_REF: ${{ vars.GOVCHAT_REF || 'dev' }}
+        run: |
+          if ! npm run --silent beheer:sync; then
+            echo "::warning::De beheerdocumentatie is niet ververst; de website toont de momentopname uit de repository."
+            git checkout -- src/data/beheer.json docs/beheer/beheerpaneel.md
+          fi
+
       - name: Bouw website
         run: npm run build
 

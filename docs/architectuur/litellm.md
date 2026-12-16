@@ -147,5 +147,5 @@ docker compose restart litellm
 
 - [Componenten & Stack](componenten) — Alle componenten op een rij
 - [Infrastructuur](infrastructuur) — Docker stack en deployment
-- [Omgevingsvariabelen](../handleidingen/librechat-omgevingsvariabelen) — Alle configureerbare variabelen
+- [Omgevingsvariabelen](../beheer/omgevingsvariabelen) — Alle configureerbare variabelen
 - [LiteLLM documentatie](https://docs.litellm.ai/) — Officieel LiteLLM documentatie
