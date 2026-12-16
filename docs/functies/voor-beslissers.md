@@ -16,7 +16,7 @@ GovChat-NL is een AI-chatomgeving die een overheidsorganisatie zelf beheert. Med
 
 Sinds oktober 2026 is LibreChat de basis van GovChat-NL. De versie daarvoor draaide op OpenWebUI. De [praktijkverhalen](../implementaties/provincie-limburg) op deze website gaan grotendeels over die eerdere versie.
 
-De nieuwe basis is in opbouw. Een deel van de functies zit in de huidige versie, een deel in de ontwikkelversie en een deel wordt nog nagekeken. Bij elke functie staat daarom een [status](./overzicht#wat-betekenen-de-statussen). De [roadmap](../visie/roadmap) laat zien wat er daarna komt.
+De meeste functies zitten in de huidige versie; een deel wordt nog nagekeken. Bij elke functie staat daarom een [status](./overzicht#wat-betekenen-de-statussen). De [roadmap](../visie/roadmap) laat zien wat er daarna komt.
 
 ## Wat heb je nodig?
 

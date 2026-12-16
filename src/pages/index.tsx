@@ -152,7 +152,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/grafiek-kerncijfers.png',
     alt: 'Kerncijfers en een ringdiagram in de chat',
     link: '/docs/functies/in-de-chat#grafieken-en-kerncijfers',
-    status: 'Ontwikkelversie',
+    status: 'Beschikbaar',
   },
   {
     title: 'Documenten in de huisstijl',
@@ -161,7 +161,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/office-word.png',
     alt: 'Voorbeeld van een Word-document in de chat',
     link: '/docs/functies/in-de-chat#word-powerpoint-en-excel-laten-maken',
-    status: 'Ontwikkelversie',
+    status: 'Beschikbaar',
   },
   {
     title: 'Vergaderingen notuleren',
@@ -170,7 +170,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/transcriptie-notulen.png',
     alt: 'Notulen in de app Transcriptie',
     link: '/docs/apps/live-transcriptie',
-    status: 'Ontwikkelversie',
+    status: 'Beschikbaar',
   },
   {
     title: 'Vertalen met controle',
@@ -179,7 +179,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/vertaler.png',
     alt: 'Een vertaling met aandachtspunten',
     link: '/docs/apps/vertaler',
-    status: 'Ontwikkelversie',
+    status: 'Beschikbaar',
   },
   {
     title: 'Antwoorden met bron',
@@ -188,7 +188,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/kennisbank-bron.png',
     alt: 'Het leespaneel met de aangehaalde passage',
     link: '/docs/functies/in-de-chat#klikbare-bronnen-uit-de-kennisbank',
-    status: 'Ontwikkelversie',
+    status: 'Beschikbaar',
   },
   {
     title: 'Lakken voor de Woo',
@@ -197,7 +197,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/anonimiseren-beoordelen.png',
     alt: 'Voorstellen beoordelen in de app Anonimiseren',
     link: '/docs/apps/anonimiseren',
-    status: 'In review',
+    status: 'Beschikbaar',
   },
 ];
 
@@ -352,9 +352,8 @@ function ShowcaseSection() {
           </Heading>
           <p className={styles.sectionSubtitle}>
             Meer dan een chatvenster: de assistent gebruikt hulpmiddelen en
-            bronnen, en voor een afgebakende taak is er een eigen app. Een deel
-            hiervan zit in de ontwikkelversie en komt met de volgende release;
-            bij elke functie staat de status.
+            bronnen, en voor een afgebakende taak is er een eigen app. Bij elke
+            functie staat de status.
           </p>
         </div>
         <div

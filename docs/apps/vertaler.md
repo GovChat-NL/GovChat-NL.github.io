@@ -6,7 +6,7 @@ description: "De Vertaler vertaalt teksten en documenten en controleert getallen
 
 # Vertaler
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 De Vertaler vertaalt een tekst of een document. De bron en de vertaling staan naast elkaar, en de app controleert zelf of getallen en namen goed zijn overgekomen.
 

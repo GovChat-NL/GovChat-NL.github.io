@@ -6,7 +6,7 @@ description: "De app Transcriptie neemt een vergadering op, schrijft die uit en 
 
 # Transcriptie
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 De app Transcriptie zet een vergadering, interview of dictaat om in tekst. Daarna maakt ze er notulen, een actielijst, een besluitenlijst of een samenvatting van.
 
@@ -20,7 +20,7 @@ De app Transcriptie zet een vergadering, interview of dictaat om in tekst. Daarn
 
 ![Een live opname met de knoppen Besluit, Actiepunt en Belangrijk](/img/functies/transcriptie-live.png)
 
-**Voorlopige tekst in de browser (optioneel, ontwikkelversie).** De beheerder kan aanzetten dat de browser zelf al voorlopige tekst toont, totdat de server het stuk heeft uitgeschreven. Dat gebeurt alleen met spraakherkenning op het apparaat zelf, in Chrome of Edge vanaf versie 139. Er gaat geen geluid naar de cloud van een browsermaker. De voorlopige tekst wordt niet bewaard. Standaard staat dit uit.
+**Voorlopige tekst in de browser (optioneel).** De beheerder kan aanzetten dat de browser zelf al voorlopige tekst toont, totdat de server het stuk heeft uitgeschreven. Dat gebeurt alleen met spraakherkenning op het apparaat zelf, in Chrome of Edge vanaf versie 139. Er gaat geen geluid naar de cloud van een browsermaker. De voorlopige tekst wordt niet bewaard. Standaard staat dit uit.
 
 Tijdens de opname markeert de gebruiker met één klik een besluit, een actiepunt of een belangrijk moment. De uitwerkingen gebruiken die markeringen.
 
