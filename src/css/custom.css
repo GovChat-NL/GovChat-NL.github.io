@@ -311,3 +311,15 @@ svg[id^='mermaid'] {
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
+
+/* Menu-items niet over twee regels laten breken; tussen 997 en 1200 pixels iets compacter. */
+.navbar__item {
+  white-space: nowrap;
+}
+
+@media (min-width: 997px) and (max-width: 1200px) {
+  .navbar__item.navbar__link {
+    padding-left: 0.45rem;
+    padding-right: 0.45rem;
+  }
+}

@@ -1,0 +1,6 @@
+community:
+  label: Community
+  description: Nieuws over de community, bijeenkomsten en governance
+release:
+  label: Release
+  description: Releaseberichten bij een nieuwe versie van GovChat-NL
