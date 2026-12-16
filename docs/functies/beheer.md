@@ -23,11 +23,11 @@ Adressen en sleutels van de taalmodellen en de achterliggende diensten staan all
 
 ## Het beheerpaneel
 
-*Status: Beschikbaar. De nieuwe indeling is in review.*
+*Status: Beschikbaar.*
 
-In het beheerpaneel stelt de beheerder de assistent, de apps in het appmenu, de handleiding en de kennisbank in. In de ontwikkelversie komen daar pagina's bij voor Transcriptie, Vertaler en Office-documenten.
+In het beheerpaneel stelt de beheerder de assistent, de apps in het appmenu, de handleiding, de kennisbank en de apps Transcriptie, Vertaler en Office-documenten in.
 
-### Nieuwe indeling (in review)
+### Indeling
 
 ![Het overzicht van het beheerpaneel](/img/functies/beheer-overzicht.png)
 
@@ -50,7 +50,7 @@ Het paneel is alleen bereikbaar voor beheerders. Het is geen onderdeel van de ch
 
 ## Mededelingen aan gebruikers
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 Een beheerder toont een korte mededeling aan alle gebruikers, bijvoorbeeld bij gepland onderhoud of een storing. De mededeling staat als smalle balk boven de chat, het appmenu, de apps en de inlogpagina. Er zijn drie soorten: mededeling, let op en storing.
 
@@ -58,7 +58,7 @@ Een beheerder toont een korte mededeling aan alle gebruikers, bijvoorbeeld bij g
 
 ## Statuspagina
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 De statuspagina laat zien of de onderdelen waar GovChat-NL op draait bereikbaar zijn: de chat, de taalmodellen, de workflows, de documentverwerking en de kennisbank. Het is de eerste plek om te kijken als een gebruiker meldt dat iets niet werkt.
 
@@ -66,7 +66,7 @@ De statuspagina laat zien of de onderdelen waar GovChat-NL op draait bereikbaar 
 
 ## Wijzigingslogboek
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 Het beheerpaneel houdt een logboek bij van aanmeldingen, mislukte aanmeldingen en elke wijziging. Per regel staan het tijdstip, wat er gebeurde, of het gelukt is, een korte sessiecode en het IP-adres. De inhoud van een wijziging staat er niet in: geen prompts, teksten of wachtwoorden. Het logboek staat in het beheerpaneel onder **Logboek**, met een filter. Zie [wijzigingslogboek](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wijzigingslogboek.md).
 
@@ -74,7 +74,7 @@ Alle beheerders melden aan met hetzelfde wachtwoord. Het logboek laat dus zien w
 
 ## Instellingen vergelijken tussen servers
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 Heeft de organisatie een test- en een productieserver, dan wil je weten of de instellingen gelijk zijn. Een opdracht op de server maakt per onderdeel van het beheerpaneel een controlegetal, zonder geheimen en persoonsgegevens. Een tweede opdracht vergelijkt dat met de export van een andere server en laat zien welke onderdelen verschillen. Overzetten gebeurt nog met de hand. Zie [instellingen vergelijken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/instellingen-vergelijken.md).
 
@@ -104,5 +104,5 @@ Tekst die naar een taalmodel gaat, loopt via LiteLLM naar de aanbieder die de or
 - [Omgevingsvariabelen](../handleidingen/librechat-omgevingsvariabelen): de configuratiereferentie.
 - [Deployment](../handleidingen/deployment/overzicht): overwegingen voor productie.
 - [SSO-configuratie](../handleidingen/sso-configuratie): aanmelden met Microsoft Entra ID.
-- [Bijwerken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/bijwerken.md): een nieuwe versie uitrollen, stap voor stap. Handelingen die bij een nieuwe versie nodig zijn, staan als script in de map `migraties` en draaien met `make migraties` (ontwikkelversie).
-- [Serverspecifieke instellingen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/serverspecifieke-instellingen.md): eigen Compose-instellingen van een server staan op één vaste plek, zodat ze een update overleven (ontwikkelversie).
+- [Bijwerken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/bijwerken.md): een nieuwe versie uitrollen, stap voor stap. Handelingen die bij een nieuwe versie nodig zijn, staan als script in de map `migraties` en draaien met `make migraties`.
+- [Serverspecifieke instellingen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/serverspecifieke-instellingen.md): eigen Compose-instellingen van een server staan op één vaste plek, zodat ze een update overleven.

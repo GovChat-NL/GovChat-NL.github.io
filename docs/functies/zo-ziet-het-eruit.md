@@ -6,7 +6,7 @@ description: "Een rondleiding in beeld: inloggen, het startscherm, de chat, de m
 
 # Zo ziet het eruit
 
-Op deze pagina loop je in beeld door GovChat-NL, van inloggen tot het openen van een app. Alle schermafbeeldingen zijn gemaakt met de broncode van de ontwikkelversie en verzonnen voorbeeldgegevens. Er staan geen echte gebruikers, gesprekken of documenten in. Naam, logo en kleuren stelt elke organisatie zelf in.
+Op deze pagina loop je in beeld door GovChat-NL, van inloggen tot het openen van een app. Alle schermafbeeldingen zijn gemaakt met de broncode van de huidige versie en verzonnen voorbeeldgegevens. Er staan geen echte gebruikers, gesprekken of documenten in. Naam, logo en kleuren stelt elke organisatie zelf in.
 
 Wil je alles op een rij zien, met de status per onderdeel? Kijk dan bij [Alle tools en apps](./alle-tools-en-apps).
 
@@ -27,9 +27,9 @@ Medewerkers loggen in met hun eigen account van de organisatie, bijvoorbeeld via
 
 ## Het startscherm
 
-Na het inloggen kiest de medewerker waarmee hij wil werken: de chat of een van de apps. De beheerder bepaalt welke apps hier staan.
+Na het inloggen ziet de medewerker het startscherm. Hij typt meteen een vraag in het vraagveld, kiest een van de voorbeelden eronder, of opent een app. Werk dat hij eerder in een app deed, zoals een vertaling of een transcriptie, staat onder *Verder waar je was*. De beheerder bepaalt welke apps hier staan.
 
-![Het startscherm met de chat en de apps](/img/rondleiding/startscherm.png)
+![Het startscherm met het vraagveld, voorbeeldvragen en de apps](/img/rondleiding/startscherm.png)
 
 <details>
 <summary>Het startscherm in het donkere thema</summary>
@@ -38,7 +38,7 @@ Na het inloggen kiest de medewerker waarmee hij wil werken: de chat of een van d
 
 </details>
 
-**Status: Beschikbaar.** Per app instellen welke groepen hem zien, is een **ontwikkelversie**. Een nieuw startscherm met een vraagveld, recent werk en een compacter appmenu is **in review**.
+**Status: Beschikbaar.** De beheerder stelt per app in welke groepen hem zien.
 
 ## De chat
 
@@ -65,13 +65,13 @@ Bovenaan de chat kiest de medewerker een model: Luna is snel en zuinig, Terra is
 
 ![De modelkiezer met Luna, Terra en Sol](/img/rondleiding/chat-modelkeuze.png)
 
-**Status: Ontwikkelversie.**
+**Status: Beschikbaar.**
 
 ## Het appmenu
 
 Rechtsboven in de chat, en in elke app, staat de knop met de negen blokjes. Daarmee opent de medewerker het appmenu en springt hij naar een andere app of terug naar het startscherm.
 
-![Het appmenu boven de chat, met Start, Chat en de apps](/img/rondleiding/appmenu.png)
+![Het appmenu boven de Vertaler, met Start, Chat en de apps](/img/rondleiding/appmenu.png)
 
 **Status: Beschikbaar.** Lees meer over de apps op [Apps](../apps/overzicht).
 
@@ -81,7 +81,7 @@ Wie GovChat-NL voor het eerst opent, krijgt een korte rondleiding van tien stapp
 
 ![Stap 2 van de rondleiding wijst het invoerveld aan](/img/rondleiding/rondleiding.png)
 
-**Status: Ontwikkelversie.** De beheerder kan de teksten en controlevragen aanpassen in het beheerpaneel.
+**Status: Beschikbaar.** De beheerder kan de teksten en controlevragen aanpassen in het beheerpaneel.
 
 ## De apps
 

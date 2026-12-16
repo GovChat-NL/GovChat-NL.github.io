@@ -52,4 +52,4 @@ Naast het eigen scherm krijgt de Versimpelaar een MCP-server. MCP is een open st
 
 Het werk komt onder *Mijn teksten* van de gebruiker zelf, net als in het eigen scherm. Een agent kan niet bij het werk van een andere gebruiker. De beheerder zet de server aan met een eigen token in `VERSIMPELAAR_MCP_TOKEN` en drie regels in `librechat.yaml`. Zonder token staat de server uit.
 
-Status: **Ontwikkelversie**, optioneel.
+Status: **Beschikbaar**, optioneel.

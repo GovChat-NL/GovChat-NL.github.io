@@ -30,15 +30,15 @@ De assistent beantwoordt vragen en kan daarbij hulpmiddelen inzetten. Lees meer 
 
 | Functie | Wat de gebruiker ermee doet | Status |
 | --- | --- | --- |
-| Modelkeuze | Kiezen tussen drie modellen: snel, gebalanceerd of krachtig | Ontwikkelversie |
-| Grafieken en kerncijfers | Cijfers laten tekenen als grafiek, met tabel en download | Ontwikkelversie |
-| Procesdiagrammen en beslisbomen | Een beschreven proces laten tekenen | Ontwikkelversie |
-| Word, PowerPoint en Excel | Een bestand laten maken, in de eigen huisstijl | Ontwikkelversie |
-| Klikbare bronnen | Een aangehaald document openen naast het gesprek | Ontwikkelversie |
+| Modelkeuze | Kiezen tussen drie modellen: snel, gebalanceerd of krachtig | Beschikbaar |
+| Grafieken en kerncijfers | Cijfers laten tekenen als grafiek, met tabel en download | Beschikbaar |
+| Procesdiagrammen en beslisbomen | Een beschreven proces laten tekenen | Beschikbaar |
+| Word, PowerPoint en Excel | Een bestand laten maken, in de eigen huisstijl | Beschikbaar |
+| Klikbare bronnen | Een aangehaald document openen naast het gesprek | Beschikbaar |
 | Documenten als bijlage | Vragen stellen over een geüploade PDF of een ander document | Beschikbaar |
 | Kleine hulpmiddelen | Rekenen, nieuws, feestdagen, datum en tijd | Beschikbaar |
-| Spraak | Een bericht inspreken in plaats van typen | Ontwikkelversie |
-| Begrijpelijke statusregels | Zien wat de assistent doet, in een gewone zin zoals "Zoeken in TOPdesk naar …" | Ontwikkelversie |
+| Spraak | Een bericht inspreken in plaats van typen | Beschikbaar |
+| Begrijpelijke statusregels | Zien wat de assistent doet, in een gewone zin zoals "Zoeken in TOPdesk naar …" | Beschikbaar |
 | Hulpmiddelen combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | In review |
 
 ## Apps
@@ -48,9 +48,9 @@ Een app is een eigen pagina naast de chat, voor één taak. Lees meer op [Apps](
 | App | Wat de gebruiker ermee doet | Status |
 | --- | --- | --- |
 | [Versimpelaar](../apps/versimpelaar) | Een tekst herschrijven naar taalniveau B1 of B2 | Beschikbaar |
-| [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen, uitschrijven en notuleren | Ontwikkelversie |
-| [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen | Ontwikkelversie |
-| [Anonimiseren](../apps/anonimiseren) | Een PDF lakken, bijvoorbeeld voor een Woo-verzoek | In review |
+| [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen, uitschrijven en notuleren | Beschikbaar |
+| [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen | Beschikbaar |
+| [Anonimiseren](../apps/anonimiseren) | Een PDF, Word-document, e-mail of scan lakken, bijvoorbeeld voor een Woo-verzoek | Beschikbaar, optioneel |
 | [Beleidskompas](../apps/beleidskompas) | Stap voor stap een beleidsafweging maken | Beschikbaar; stap 1 is uitgewerkt, de andere stappen zijn in ontwikkeling |
 | Afbeeldingen maken | Een illustratie laten maken | Beschikbaar, optioneel |
 
@@ -75,10 +75,10 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Functie | Wat de beheerder ermee doet | Status |
 | --- | --- | --- |
 | Beheerpaneel | Assistent, apps, handleiding en bronnen instellen | Beschikbaar |
-| Apps instellen in het beheerpaneel | Bewaartermijnen en keuzes van Transcriptie, Vertaler en Office-documenten | Ontwikkelversie |
+| Apps instellen in het beheerpaneel | Bewaartermijnen en keuzes van Transcriptie, Vertaler en Office-documenten | Beschikbaar |
 | Huisstijl en teksten | Naam, logo, handleiding en de waarschuwing onder de chat aanpassen | Beschikbaar |
-| Nieuwe indeling van het beheerpaneel | Alle pagina's in één stijl, met één navigatie | In review |
-| Mededelingen | Een bericht tonen boven de chat en de apps | Ontwikkelversie |
-| Statuspagina | Zien of alle onderdelen bereikbaar zijn | Ontwikkelversie |
-| Wijzigingslogboek | Zien wanneer er is ingelogd en wat er is gewijzigd | Ontwikkelversie |
-| Instellingen vergelijken | Controleren of test en productie dezelfde instellingen hebben | Ontwikkelversie |
+| Nieuwe indeling van het beheerpaneel | Alle pagina's in één stijl, met één navigatie | Beschikbaar |
+| Mededelingen | Een bericht tonen boven de chat en de apps | Beschikbaar |
+| Statuspagina | Zien of alle onderdelen bereikbaar zijn | Beschikbaar |
+| Wijzigingslogboek | Zien wanneer er is ingelogd en wat er is gewijzigd | Beschikbaar |
+| Instellingen vergelijken | Controleren of test en productie dezelfde instellingen hebben | Beschikbaar |

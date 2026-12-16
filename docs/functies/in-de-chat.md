@@ -12,7 +12,7 @@ De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [o
 
 ## Een model kiezen
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 Gebruikers kiezen tussen drie modellen: **Luna** (snel en zuinig), **Terra** (gebalanceerd) en **Sol** (het krachtigst, iets trager). Ze praten steeds met dezelfde assistent; alleen het taalmodel erachter verschilt. De beheerder bepaalt welk model achter elke naam zit en kan de namen aanpassen.
 
@@ -22,7 +22,7 @@ Technische uitleg: [modelkeuze](https://github.com/GovChat-NL/GovChat-NL/blob/de
 
 ## Grafieken en kerncijfers
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 De assistent brengt cijfers in beeld als staaf-, balk-, lijn-, vlak-, cirkel- of ringdiagram, of als een blok met kerncijfers. Onder de grafiek kan de gebruiker de cijfers als tabel bekijken en de grafiek downloaden als afbeelding of als cijferbestand.
 
@@ -34,7 +34,7 @@ Technische uitleg: [grafieken in de chat](https://github.com/GovChat-NL/GovChat-
 
 ## Procesdiagrammen en beslisbomen
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 Beschrijf een proces of procedure, en de assistent tekent het als stroomschema of beslisboom. De gebruiker kan de stappen als lijst bekijken, het diagram als tekst kopiëren en het downloaden als afbeelding.
 
@@ -46,7 +46,7 @@ Technische uitleg: [procesdiagrammen in de chat](https://github.com/GovChat-NL/G
 
 ## Word, PowerPoint en Excel laten maken
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 Op verzoek maakt de assistent een Word-document, een PowerPoint-presentatie of een Excel-werkmap. Het bestand verschijnt als kaart in het gesprek, met een voorbeeld van de inhoud en een downloadknop.
 
@@ -73,7 +73,7 @@ Technische uitleg: [Office-documenten laten maken](https://github.com/GovChat-NL
 
 ## Klikbare bronnen uit de kennisbank
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 Haalt de assistent een document uit de kennisbank van de organisatie aan, dan staat die bron als kaartje in het antwoord. Een klik opent een leespaneel naast het gesprek, met het PDF-bestand en de aangehaalde passage gemarkeerd. Zo controleert de gebruiker in één klik of het antwoord klopt met de bron.
 
@@ -99,7 +99,7 @@ Technische uitleg: [hulpmiddelen van de assistent](https://github.com/GovChat-NL
 
 ## Spraak
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 Met de microfoonknop dicteert de gebruiker een bericht. De herkenning staat standaard op Nederlands; de beheerder kan een andere standaardtaal kiezen. Voor het opnemen van een hele vergadering is er de app [Transcriptie](../apps/live-transcriptie).
 

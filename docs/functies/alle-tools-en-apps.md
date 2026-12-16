@@ -10,11 +10,11 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 16 december 2026, 13.30 uur.
+Deze pagina is bijgewerkt op 16 december 2026, na de release van die dag.
 
 ## Tools in de chat
 
-Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraagt. De medewerker hoeft niets te kiezen: hij stelt zijn vraag in gewone taal. Terwijl de assistent een tool gebruikt, staat er een gewone zin in beeld, zoals *Zoeken in TOPdesk naar "printer werkt niet"*, in plaats van een technische naam (ontwikkelversie). De beheerder kan elke tool apart aan- of uitzetten.
+Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraagt. De medewerker hoeft niets te kiezen: hij stelt zijn vraag in gewone taal. Terwijl de assistent een tool gebruikt, staat er een gewone zin in beeld, zoals *Zoeken in TOPdesk naar "printer werkt niet"*, in plaats van een technische naam. De beheerder kan elke tool apart aan- of uitzetten.
 
 ### Rekenen, tijd en kalender
 
@@ -29,7 +29,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Tool | Wat de medewerker ermee doet | Status | Voorbeeld |
 | --- | --- | --- | --- |
 | Landelijk nieuws | De laatste berichten uit de officiële NOS-feeds opvragen, per rubriek | Beschikbaar | |
-| Regionaal nieuws | De laatste berichten van L1 (Limburg) opvragen | Ontwikkelversie | |
+| Regionaal nieuws | De laatste berichten van L1 (Limburg) opvragen | Beschikbaar | |
 | OpenBesluitvorming | Raads- en Statenstukken van gemeenten, provincies en waterschappen doorzoeken, en cijfers over die stukken opvragen | Beschikbaar | [Koppelingen](./koppelingen#openbesluitvorming) |
 | CBS StatLine | Officiële cijfers opzoeken en doorgeven aan een grafiek of Excel | In review | [Koppelingen](./koppelingen#cbs-statline) |
 | Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | In review | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
@@ -49,9 +49,9 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 
 | Tool | Wat de medewerker ermee doet | Status | Voorbeeld |
 | --- | --- | --- | --- |
-| Grafieken en kerncijfers | Cijfers laten tekenen als staaf-, lijn- of ringdiagram, met tabel en download | Ontwikkelversie | [Schermafbeelding](./in-de-chat#grafieken-en-kerncijfers) |
-| Procesdiagrammen | Een beschreven proces of beslisboom laten tekenen | Ontwikkelversie | [Schermafbeelding](./in-de-chat#procesdiagrammen-en-beslisbomen) |
-| Word, PowerPoint en Excel | Een bestand laten maken in de huisstijl van de organisatie | Ontwikkelversie | [Schermafbeelding](./in-de-chat#word-powerpoint-en-excel-laten-maken) |
+| Grafieken en kerncijfers | Cijfers laten tekenen als staaf-, lijn- of ringdiagram, met tabel en download | Beschikbaar | [Schermafbeelding](./in-de-chat#grafieken-en-kerncijfers) |
+| Procesdiagrammen | Een beschreven proces of beslisboom laten tekenen | Beschikbaar | [Schermafbeelding](./in-de-chat#procesdiagrammen-en-beslisbomen) |
+| Word, PowerPoint en Excel | Een bestand laten maken in de huisstijl van de organisatie | Beschikbaar | [Schermafbeelding](./in-de-chat#word-powerpoint-en-excel-laten-maken) |
 | Geüploade Office-bestanden aanpassen | Een eigen Word-, Excel- of PowerPoint-bestand laten bewerken | In review | |
 | Versimpelaar | Een tekst in de chat herschrijven naar B1 of B2 | Beschikbaar | [Versimpelaar](../apps/versimpelaar) |
 | Afbeeldingen maken | Een illustratie laten maken van een beschrijving | Beschikbaar, optioneel | |
@@ -62,7 +62,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | --- | --- | --- |
 | Tools combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | In review |
 | Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | In review |
-| Tekst meenemen | Een antwoord uit de chat meenemen naar de Versimpelaar of de Vertaler, of tekst uit een app naar de chat of een andere app | Ontwikkelversie |
+| Tekst meenemen | Een antwoord uit de chat meenemen naar de Versimpelaar of de Vertaler, of tekst uit een app naar de chat of een andere app | Beschikbaar |
 
 ## Apps
 
@@ -73,10 +73,10 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Versimpelaar](../apps/versimpelaar) | Een tekst of document herschrijven naar B1 of B2, met controle op woorden die moeten blijven staan | Beschikbaar |
 | [Beleidskompas](../apps/beleidskompas) | Een beleidsafweging in vier stappen, met bronnen | Beschikbaar; stap 1 is uitgewerkt |
 | Afbeeldingen maken | Een afbeelding laten maken in een eigen venster | Beschikbaar, optioneel |
-| [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen of uploaden, en notulen, actiepunten en besluiten laten maken. Optioneel toont de browser al voorlopige tekst tijdens het opnemen | Ontwikkelversie |
-| [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen en vaste woorden | Ontwikkelversie |
-| [Anonimiseren](../apps/anonimiseren) | Een document lakken voor openbaarmaking, bijvoorbeeld bij een Woo-verzoek | In review |
-| [Versimpelaar voor agents](../apps/versimpelaar#de-versimpelaar-in-andere-chats-en-agents) | De Versimpelaar gebruiken vanuit agents en andere chatprogramma's via MCP | Ontwikkelversie, optioneel |
+| [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen of uploaden, en notulen, actiepunten en besluiten laten maken. Optioneel toont de browser al voorlopige tekst tijdens het opnemen | Beschikbaar |
+| [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen en vaste woorden | Beschikbaar |
+| [Anonimiseren](../apps/anonimiseren) | Een PDF, Word-document, e-mail of scan lakken voor openbaarmaking, bijvoorbeeld bij een Woo-verzoek | Beschikbaar, optioneel |
+| [Versimpelaar voor agents](../apps/versimpelaar#de-versimpelaar-in-andere-chats-en-agents) | De Versimpelaar gebruiken vanuit agents en andere chatprogramma's via MCP | Beschikbaar, optioneel |
 
 ## Rondom de chat en de apps
 
@@ -85,10 +85,10 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Inloggen](./zo-ziet-het-eruit#inloggen) | Inloggen met het account van de organisatie | Beschikbaar |
 | [Startscherm](./zo-ziet-het-eruit#het-startscherm) | Kiezen tussen de chat en de apps | Beschikbaar |
 | [Appmenu](./zo-ziet-het-eruit#het-appmenu) | Vanuit elk scherm naar een andere app | Beschikbaar |
-| [Modelkeuze](./zo-ziet-het-eruit#een-model-kiezen) | Kiezen tussen een snel, gebalanceerd of krachtig model | Ontwikkelversie |
-| [Rondleiding](./zo-ziet-het-eruit#rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Ontwikkelversie |
-| Toegang per app | Per app bepalen welke groepen hem zien | Ontwikkelversie |
-| [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Ontwikkelversie |
-| [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Ontwikkelversie |
-| [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Ontwikkelversie |
-| [Instellingen vergelijken](./beheer#instellingen-vergelijken-tussen-servers) | Controleren of twee servers dezelfde instellingen hebben, bijvoorbeeld test en productie | Ontwikkelversie |
+| [Modelkeuze](./zo-ziet-het-eruit#een-model-kiezen) | Kiezen tussen een snel, gebalanceerd of krachtig model | Beschikbaar |
+| [Rondleiding](./zo-ziet-het-eruit#rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Beschikbaar |
+| Toegang per app | Per app bepalen welke groepen hem zien | Beschikbaar |
+| [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Beschikbaar |
+| [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Beschikbaar |
+| [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Beschikbaar |
+| [Instellingen vergelijken](./beheer#instellingen-vergelijken-tussen-servers) | Controleren of twee servers dezelfde instellingen hebben, bijvoorbeeld test en productie | Beschikbaar |
