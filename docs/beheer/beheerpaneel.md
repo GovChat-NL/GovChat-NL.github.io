@@ -363,6 +363,16 @@ Welke groepen bij de identiteitsprovider welke rol in GovChat Admin krijgen (vol
 
 Meer: [beheerders-en-rollen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/beheerders-en-rollen.md).
 
+### AVG-verzoeken
+
+Een medewerker opzoeken, zien wat GovChat-NL van die persoon bewaart, en een export maken voor inzage of alles verwijderen. Alleen met de rol Volledig beheer.
+
+![Het scherm AVG-verzoeken in GovChat Admin](/img/beheer/avg-verzoeken.png)
+
+*Alleen lezen.* Geen instelling maar een handeling. Verzoeken en uitkomsten staan tijdelijk in $\{GOVCHAT_DATA_ROOT\}/privacy en worden na een uur opgeruimd; elke export en verwijdering komt in het wijzigingslogboek.
+
+Meer: [avg-verzoeken.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/avg-verzoeken.md).
+
 ### Wijzigingslogboek
 
 Aanmeldingen, mislukte aanmeldingen en elke wijziging in het paneel, zonder de inhoud van prompts, teksten of wachtwoorden.
