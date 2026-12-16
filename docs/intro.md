@@ -36,7 +36,8 @@ Op **13 oktober 2026** is besloten LibreChat de standaard GovChat-NL-stack te ma
 
 - [Architectuur en componenten](architectuur/librechat) — services, gegevensstromen en grenzen
 - [Snelle start](handleidingen/librechat-pre-release) — start de standaard Compose-stack
-- [Omgevingsvariabelen](handleidingen/librechat-omgevingsvariabelen) — configuratiereferentie
+- [Beheer: hoe het werkt](beheer/hoe-het-werkt) — rollen, uitrol, toetsen en versies, met het [beheerpaneel scherm voor scherm](beheer/beheerpaneel)
+- [Omgevingsvariabelen](beheer/omgevingsvariabelen) — doorzoekbaar overzicht van alle instellingen
 - [Live tool-calling](architectuur/live-tool-calling) — bridge-events als native LibreChat-toolkaarten
 - [Beveiliging en deployment](handleidingen/deployment/overzicht) — productieoverwegingen en beheer
 - [GitHub-broncode](https://github.com/GovChat-NL/GovChat-NL) — huidige hoofdrepository

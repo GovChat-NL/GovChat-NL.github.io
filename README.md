@@ -40,6 +40,14 @@ Zonder deze instellingen, of als het verversen mislukt, toont de website de mome
 
 GitHub zet geplande workflows uit als er zestig dagen niets in de repository is gewijzigd. Zet de workflow dan weer aan op het tabblad Actions.
 
+## Beheerdocumentatie
+
+De sectie [Beheer](https://govchat-nl.github.io/docs/beheer/hoe-het-werkt) haalt twee dingen uit de [hoofdrepository](https://github.com/GovChat-NL/GovChat-NL): de omgevingsvariabelen uit de `.env*.example`-bestanden en het overzicht per scherm van het beheerpaneel uit `docs/beheerpaneel-instellingen.json`. Daaruit maakt `npm run beheer:sync` het bestand `src/data/beheer.json` en de pagina `docs/beheer/beheerpaneel.md`. Pas die pagina dus niet met de hand aan, maar de bron in de hoofdrepository.
+
+De deploy-workflow ververst dit bij elke build, van de branch in de variabele `GOVCHAT_REF` (standaard `dev`). Lukt dat niet, dan blijft de momentopname uit deze repository staan. Lokaal kun je een wijziging bekijken voordat die is gemerged met `GOVCHAT_BRON=/pad/naar/GovChat-NL npm run beheer:sync`.
+
+De schermafbeeldingen in `static/img/beheer/` maak je opnieuw met `scripts/beheerpaneel-schermafbeeldingen.js` in de hoofdrepository; dat script start het beheerpaneel met een lege datamap en een verzonnen wachtwoord.
+
 ## Nieuws en releaseberichten
 
 Berichten staan in `nieuws/`, als Markdown met de datum voorin de bestandsnaam. Bij elke versie van GovChat-NL komt er een releasebericht: kopieer `nieuws/_sjabloon-releasebericht.md` en vul het in vanuit de samenvatting in `CHANGELOG.md` van de hoofdrepository. Gebruik alleen de tags uit `nieuws/tags.yml`, en zet `{/* truncate */}` na de inleiding; de build faalt anders. De berichten zijn ook te volgen via `/nieuws/rss.xml`.

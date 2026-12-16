@@ -34,7 +34,7 @@ cd GovChat-NL
 cp .env.example .env
 ```
 
-Genereer unieke, cryptografisch sterke waarden voor databasewachtwoorden, JWT/session/credential-secrets, n8n encryption- en webhook-tokens, bridge bearer token en LiteLLM secrets. Vul publieke URL's, Entra ID settings indien SSO wordt gebruikt, en modelprovidergegevens in. Raadpleeg de volledige [omgevingsvariabelenreferentie](./librechat-omgevingsvariabelen).
+Genereer unieke, cryptografisch sterke waarden voor databasewachtwoorden, JWT/session/credential-secrets, n8n encryption- en webhook-tokens, bridge bearer token en LiteLLM secrets. Vul publieke URL's, Entra ID settings indien SSO wordt gebruikt, en modelprovidergegevens in. Raadpleeg de volledige [omgevingsvariabelenreferentie](../beheer/omgevingsvariabelen).
 
 Clone de bridge naast de stack-checkout op de branch die de Compose build verwacht:
 

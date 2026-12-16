@@ -1,0 +1,107 @@
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+.filters label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.filters input[type='search'],
+.filters select {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 6px;
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+}
+
+.zoek {
+  flex: 1 1 18rem;
+}
+
+.filters .vink {
+  flex-direction: row;
+  align-items: center;
+  font-weight: 400;
+}
+
+.telling {
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.tabel {
+  overflow-x: auto;
+}
+
+.tabel table {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  font-size: 0.9rem;
+}
+
+.tabel th:nth-child(1) { width: 27%; }
+.tabel th:nth-child(2) { width: 17%; }
+.tabel th:nth-child(3) { width: 16%; }
+
+.tabel td {
+  vertical-align: top;
+}
+
+.tabel td code {
+  overflow-wrap: anywhere;
+}
+
+.naam {
+  overflow-wrap: normal;
+}
+
+/* Op een smal scherm wordt elke rij een kaart. */
+@media (max-width: 760px) {
+  .tabel table,
+  .tabel tbody,
+  .tabel tr,
+  .tabel td {
+    display: block;
+    width: 100%;
+  }
+
+  .tabel thead {
+    display: none;
+  }
+
+  .tabel tr {
+    margin-bottom: 1rem;
+    border: 1px solid var(--ifm-table-border-color);
+    border-radius: 8px;
+  }
+
+  .tabel td {
+    border: none;
+    padding: 0.4rem 0.75rem;
+  }
+
+  .tabel td[data-kop]::before {
+    content: attr(data-kop);
+    display: block;
+    font-weight: 600;
+    font-size: 0.8rem;
+    color: var(--ifm-color-emphasis-700);
+  }
+}
+
+.stil {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.85rem;
+}

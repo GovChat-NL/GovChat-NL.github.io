@@ -10,6 +10,8 @@ GovChat-NL draait in de eigen omgeving van de organisatie. Een beheerder bepaalt
 
 De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [overzicht](./overzicht#wat-betekenen-de-statussen).
 
+Voor technisch en functioneel beheerders staat alles bij elkaar in de sectie **Beheer**: [hoe het werkt](../beheer/hoe-het-werkt), [het beheerpaneel scherm voor scherm](../beheer/beheerpaneel), [alle omgevingsvariabelen](../beheer/omgevingsvariabelen), [deploymentopties](../beheer/deployment) en [bijwerken](../beheer/bijwerken).
+
 ## Twee plekken om iets in te stellen
 
 Bijna elke instelling staat op twee plekken:
@@ -101,7 +103,7 @@ Tekst die naar een taalmodel gaat, loopt via LiteLLM naar de aanbieder die de or
 ## Installeren en bijwerken
 
 - [Snelle start](../handleidingen/librechat-pre-release): de stack starten met Docker Compose.
-- [Omgevingsvariabelen](../handleidingen/librechat-omgevingsvariabelen): de configuratiereferentie.
+- [Omgevingsvariabelen](../beheer/omgevingsvariabelen): de configuratiereferentie.
 - [Deployment](../handleidingen/deployment/overzicht): overwegingen voor productie.
 - [SSO-configuratie](../handleidingen/sso-configuratie): aanmelden met Microsoft Entra ID.
 - [Bijwerken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/bijwerken.md): een nieuwe versie uitrollen, stap voor stap. Handelingen die bij een nieuwe versie nodig zijn, staan als script in de map `migraties` en draaien met `make migraties`.
