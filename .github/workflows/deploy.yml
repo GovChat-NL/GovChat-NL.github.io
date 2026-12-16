@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+  schedule:
+    # Elke zes uur, zodat de roadmap uit het GitHub Project actueel blijft.
+    - cron: '17 */6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -28,6 +31,20 @@ jobs:
 
       - name: Installeer dependencies
         run: npm ci
+
+      # Zonder ROADMAP_TOKEN, of als GitHub het Project niet teruggeeft, blijft
+      # de momentopname uit de repository staan en gaat de build gewoon door.
+      - name: Ververs roadmap uit het GitHub Project
+        continue-on-error: true
+        env:
+          ROADMAP_TOKEN: ${{ secrets.ROADMAP_TOKEN }}
+          ROADMAP_ORG: ${{ vars.ROADMAP_ORG }}
+          ROADMAP_PROJECT_NUMBER: ${{ vars.ROADMAP_PROJECT_NUMBER }}
+        run: |
+          if ! npm run --silent roadmap:sync; then
+            echo "::warning::De roadmap is niet ververst; de website toont de momentopname uit de repository."
+            git checkout -- src/data/roadmap.json
+          fi
 
       - name: Bouw website
         run: npm run build

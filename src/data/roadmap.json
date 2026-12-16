@@ -1,0 +1,335 @@
+{
+  "bijgewerkt": "2026-12-15T16:45:00Z",
+  "items": [
+    {
+      "titel": "Beleidskompas: hulp bij de keuze van beleidsinstrumenten",
+      "thema": "Apps",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Versimpelaar: teksten herschrijven naar B1",
+      "thema": "Apps",
+      "horizon": "Nu",
+      "status": "Gereed"
+    },
+    {
+      "titel": "Transcriptie: vergaderingen opnemen, uitschrijven en notuleren",
+      "thema": "Apps",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Beeldgeneratie met kaders voor verantwoord gebruik",
+      "thema": "Apps",
+      "horizon": "Nu",
+      "status": "Lopend"
+    },
+    {
+      "titel": "Word: documenten in eigen huisstijl",
+      "thema": "Apps",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "PowerPoint: presentaties in eigen huisstijl",
+      "thema": "Apps",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Excel: spreadsheets maken en analyseren",
+      "thema": "Apps",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Schrijfassistent voor memo's, nota's en brieven",
+      "thema": "Apps",
+      "horizon": "Later",
+      "status": "Verkenning"
+    },
+    {
+      "titel": "Anonimiseren van documenten voor Woo-verzoeken",
+      "thema": "Apps",
+      "horizon": "Later",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Vertaler: teksten vertalen",
+      "thema": "Apps",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Procesdiagrammen maken uit een beschrijving",
+      "thema": "Apps",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Grafieken en visuals in de chat",
+      "thema": "Apps",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Lange documenten samenvatten in delen",
+      "thema": "Apps",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Documenten vergelijken: verschillen tussen twee versies",
+      "thema": "Apps",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Moties, amendementen en schriftelijke vragen opstellen",
+      "thema": "Apps",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Schrijfwijzer: teksten toetsen aan de eigen schrijfregels",
+      "thema": "Apps",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Toegankelijkheidscheck voor teksten en documenten",
+      "thema": "Apps",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Projecten en eigen documenten in de chat (LibreChat v0.8.9)",
+      "thema": "Platform",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Feedback geven op antwoorden",
+      "thema": "Platform",
+      "horizon": "Hierna",
+      "status": "On hold"
+    },
+    {
+      "titel": "Gebruiksrapportage voor beheerders",
+      "thema": "Platform",
+      "horizon": "Hierna",
+      "status": "Gepland"
+    },
+    {
+      "titel": "Beveiliging en onderhoud (upgrades, afhankelijkheden)",
+      "thema": "Platform",
+      "horizon": "Doorlopend",
+      "status": "Lopend"
+    },
+    {
+      "titel": "Epic: opbreken tot de kleinste kern",
+      "thema": "Platform",
+      "horizon": "Nu",
+      "status": "Gepland"
+    },
+    {
+      "titel": "Epic: functionaliteiten terug als los pakket",
+      "thema": "Platform",
+      "horizon": "Nu",
+      "status": "Gepland"
+    },
+    {
+      "titel": "Epic: beschrijven hoe het werkt en waarom",
+      "thema": "Platform",
+      "horizon": "Nu",
+      "status": "Gepland"
+    },
+    {
+      "titel": "Python-sandbox: rekenen op datasets in een afgeschermde omgeving",
+      "thema": "Platform",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Promptbibliotheek: gedeelde startprompts per taak",
+      "thema": "Platform",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Attenderingen: bericht bij nieuwe stukken over een onderwerp",
+      "thema": "Platform",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Mededelingen aan gebruikers in de chat",
+      "thema": "Platform",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Statuspagina: gezondheid van diensten en koppelingen",
+      "thema": "Platform",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Auditlog van wijzigingen in het beheerpaneel",
+      "thema": "Platform",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Apps en koppelingen per gebruikersgroep beschikbaar stellen",
+      "thema": "Platform",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Limieten en budgetten per gebruiker of afdeling",
+      "thema": "Platform",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Instellingen exporteren en importeren",
+      "thema": "Platform",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "OpenBesluitvorming: raads- en Statenstukken doorzoeken",
+      "thema": "Koppelingen",
+      "horizon": "Nu",
+      "status": "Lopend"
+    },
+    {
+      "titel": "TOPdesk: kennisitems bevragen",
+      "thema": "Koppelingen",
+      "horizon": "Nu",
+      "status": "Lopend"
+    },
+    {
+      "titel": "TOPdesk: meldingen en servicemanagement",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Gepland"
+    },
+    {
+      "titel": "Gecontroleerde toegang tot internetbronnen",
+      "thema": "Koppelingen",
+      "horizon": "Nu",
+      "status": "Lopend"
+    },
+    {
+      "titel": "Externe kennisbronnen aansluiten via het MCP-register",
+      "thema": "Koppelingen",
+      "horizon": "Nu",
+      "status": "Pilot"
+    },
+    {
+      "titel": "Wetten.overheid.nl: wet- en regelgeving raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Gepland"
+    },
+    {
+      "titel": "Rechtspraak.nl: rechterlijke uitspraken raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Gepland"
+    },
+    {
+      "titel": "Officiële bekendmakingen: besluiten en publicaties van overheden raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Gepland"
+    },
+    {
+      "titel": "SharePoint: documenten en kennispagina's doorzoeken",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Gepland"
+    },
+    {
+      "titel": "Intranet: interne informatie en procedures doorzoeken",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Gepland"
+    },
+    {
+      "titel": "Outlook: e-mails samenvatten en antwoorden voorbereiden",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Verkenning"
+    },
+    {
+      "titel": "Teams: vergaderingen en chats samenvatten",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Verkenning"
+    },
+    {
+      "titel": "Documentmanagementsysteem: dossiers en zaakinformatie doorzoeken",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "CBS StatLine: data ophalen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "PDOK: kaarten en geo-informatie raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "DSO: regels en omgevingsdocumenten raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Nu",
+      "status": "In ontwikkeling"
+    },
+    {
+      "titel": "Kadaster: perceel- en objectgegevens raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Data.overheid.nl: open datasets raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Tweede Kamer: Kamerstukken, moties en stemmingen raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "EUR-Lex: Europese wet- en regelgeving raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "Open.overheid.nl: openbaar gemaakte overheidsdocumenten raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Idee"
+    },
+    {
+      "titel": "TenderNed: aanbestedingen raadplegen",
+      "thema": "Koppelingen",
+      "horizon": "Later",
+      "status": "Idee"
+    }
+  ]
+}
