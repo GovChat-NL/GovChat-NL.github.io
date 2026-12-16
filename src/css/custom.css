@@ -296,3 +296,9 @@ svg[id^='mermaid'] {
     scroll-behavior: auto !important;
   }
 }
+
+/* Schermafbeeldingen van de rondleiding: een rand, zodat witte schermen loskomen van de pagina. */
+.markdown img[src*='/img/rondleiding/'] {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+}

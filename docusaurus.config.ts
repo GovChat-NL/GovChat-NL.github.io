@@ -85,6 +85,11 @@ const config: Config = {
           position: 'left',
         },
         {
+          to: '/docs/functies/overzicht',
+          label: 'Functies',
+          position: 'left',
+        },
+        {
           to: '/docs/architectuur/componenten',
           label: 'Architectuur',
           position: 'left',
@@ -126,6 +131,10 @@ const config: Config = {
             {
               label: 'Introductie',
               to: '/docs/intro',
+            },
+            {
+              label: 'Functies',
+              to: '/docs/functies/overzicht',
             },
             {
               label: 'Snelle Start',

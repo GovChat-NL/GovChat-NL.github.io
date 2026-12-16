@@ -1,65 +1,55 @@
 ---
 sidebar_position: 2
 title: "Versimpelaar"
+description: "De Versimpelaar herschrijft een tekst naar taalniveau B1 of B2 en laat zien wat er is veranderd."
 ---
 
 # Versimpelaar
 
-De **Versimpelaar** maakt overheidscommunicatie toegankelijk door complexe teksten om te zetten naar B1- of B2-taalniveau. Dit helpt overheden te voldoen aan de vereisten voor begrijpelijke communicatie.
+*Status: Beschikbaar. De app wordt onder andere gebruikt door Provincie Limburg en Gemeente Meierijstad.*
 
-## Taalniveaus
+De Versimpelaar herschrijft een tekst naar taalniveau B1 of B2, met behoud van de betekenis. De oorspronkelijke en de nieuwe tekst staan naast elkaar, zodat de gebruiker zelf kan beoordelen of er niets is weggevallen.
 
-| Niveau | Kenmerken |
-|--------|-----------|
-| **B1** | Eenvoudige, veelgebruikte woorden. Korte zinnen (15-20 woorden). Geen complex jargon. |
-| **B2** | Enigszins complexe woorden. Langere zinnen (tot 25 woorden). Complexe structuren, maar helder. |
+![De Versimpelaar met de oorspronkelijke tekst en het resultaat naast elkaar](/img/functies/versimpelaar.png)
 
-## Screenshots
+## Zo werkt het
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
+1. **Kies B1 of B2.** B1 richt zich op korte zinnen en alledaagse woorden. B2 laat meer ruimte voor nuance. Het niveau is een schrijfdoel en geen officieel taalcertificaat.
+2. **Plak tekst of upload een document.** PDF, Word, tekst en RTF worden ondersteund. De uitgelezen tekst is nog aan te passen.
+3. **Geef aan welke woorden moeten blijven staan.** Bijvoorbeeld de naam van een regeling of een juridische term. De beheerder kan een standaardlijst instellen.
+4. **Kies Vereenvoudigen.** Een lange tekst wordt in delen herschreven en gecontroleerd. Het resultaat komt als het hele document klaar is.
+5. **Vergelijk en beoordeel.** Onder het resultaat staan de wijzigingen en de aandachtspunten. Controleer zelf feiten, bedragen, datums, voorwaarden en wetsverwijzingen.
 
-<Tabs>
-  <TabItem value="light" label="Light mode" default>
-    <img src="/GovChat-NL/img/apps/versimpelaar-light-theme.png" alt="Versimpelaar - light theme" style={{borderRadius: '8px', boxShadow: '0 2px 8px rgba(0,0,0,0.1)'}} />
-  </TabItem>
-  <TabItem value="dark" label="Dark mode">
-    <img src="/GovChat-NL/img/apps/versimpelaar-dark-theme.png" alt="Versimpelaar - dark theme" style={{borderRadius: '8px', boxShadow: '0 2px 8px rgba(0,0,0,0.1)'}} />
-  </TabItem>
-</Tabs>
+## Wat de app controleert
 
-## Hoe het werkt
+De app controleert automatisch of de woorden die moesten blijven staan er nog letterlijk in staan. Een deel dat niet betrouwbaar herschreven kon worden, blijft ongewijzigd en krijgt het label **Niet vereenvoudigd**. Een ongewijzigde tekst wordt dus nooit als vereenvoudigd gepresenteerd.
 
-1. **Invoer** — Plak of typ de tekst die vereenvoudigd moet worden
-2. **Behoud woorden** — Kies welke vaktermen behouden moeten blijven (bijv. "subsidieaanvraag")
-3. **Verwerking** — De tekst wordt automatisch vereenvoudigd
-4. **Resultaat** — Ontvang de vereenvoudigde tekst
-
-## Algoritme
-
-De Versimpelaar verwerkt tekst als volgt:
-
-1. De tekst wordt opgesplitst in paragrafen
-2. Elke paragraaf wordt verwerkt met meerdere modellen (`n=3`, `temperature=1`)
-3. De beste resultaten worden geselecteerd
-4. Het eindresultaat wordt samengevoegd
-
-:::info
-De Versimpelaar gebruikt meerdere parallelle verzoeken om de kwaliteit te verhogen. Dit betekent dat de verwerking iets langer kan duren bij grote teksten.
+:::caution Lees het resultaat altijd na
+AI kan informatie weglaten, feiten toevoegen of een verkeerde juridische formulering kiezen. Laat belangrijke juridische communicatie door een deskundige beoordelen, en test teksten waar mogelijk met echte lezers.
 :::
 
-## Configuratie
+## Privacy
 
-| Variabele | Standaard | Beschrijving |
-|-----------|-----------|-------------|
-| `versimpelaar_MAX_INPUT_WORDS` | 24.750 | Maximaal aantal invoerwoorden |
-| `versimpelaar_MAX_CHUNK_TOKENS` | 1.200 | Maximale chunk-grootte in tokens |
-| `versimpelaar_DEFAULT_PRESERVED_WORDS` | `[]` | JSON-array met termen die niet vereenvoudigd worden |
+- De app is geen chatgesprek. Teksten en resultaten staan alleen onder *Mijn teksten* van de gebruiker zelf.
+- De tekst gaat naar het taalmodel dat de organisatie zelf heeft ingesteld.
 
-:::tip
-Gebruik `versimpelaar_DEFAULT_PRESERVED_WORDS` om organisatie-specifieke termen te definiëren die niet vereenvoudigd mogen worden, zoals "omgevingsvergunning" of "bestemmingsplan".
-:::
+## Voor beheerders
 
-## Status
+De Versimpelaar staat aan met `VERSIMPELAAR_ENABLED`. Het model, de standaardlijst met woorden en de maximale tekstlengte zijn instelbaar. De volledige uitleg staat in de repository: [gebruik en privacy](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/versimpelaar.md) en [de API](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/versimpelaar-api.md).
 
-De Versimpelaar is **beschikbaar en productie-klaar**. De app wordt onder andere gebruikt door Provincie Limburg en Gemeente Meierijstad.
+## De Versimpelaar in andere chats en agents
+
+Naast het eigen scherm krijgt de Versimpelaar een MCP-server. MCP is een open standaard waarmee een taalmodel een dienst kan aanroepen. Agents in LibreChat en andere chatprogramma's die MCP ondersteunen, kunnen de Versimpelaar dan zelf gebruiken. Er zijn zes tools:
+
+| Tool | Wat het doet |
+| --- | --- |
+| Vereenvoudigen | Een tekst of een geüpload document herschrijven naar B1 of B2 |
+| Status | Opvragen hoe ver een lange opdracht is |
+| Herschrijven | Een eerder resultaat aanpassen met een eigen instructie, bijvoorbeeld "korter" of "spreek de lezer met u aan" |
+| Analyseren | Aangeven welke zinnen en woorden moeilijk zijn, zonder taalmodel |
+| Woordsuggesties | Eenvoudiger woorden voorstellen voor moeilijke woorden, zonder taalmodel |
+| Documenten | De eigen teksten van de gebruiker opvragen |
+
+Het werk komt onder *Mijn teksten* van de gebruiker zelf, net als in het eigen scherm. Een agent kan niet bij het werk van een andere gebruiker. De beheerder zet de server aan met een eigen token in `VERSIMPELAAR_MCP_TOKEN` en drie regels in `librechat.yaml`. Zonder token staat de server uit.
+
+Status: **Ontwikkelversie**, optioneel.
