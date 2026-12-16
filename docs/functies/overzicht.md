@@ -38,6 +38,7 @@ De assistent beantwoordt vragen en kan daarbij hulpmiddelen inzetten. Lees meer 
 | Documenten als bijlage | Vragen stellen over een geüploade PDF of een ander document | Beschikbaar |
 | Kleine hulpmiddelen | Rekenen, nieuws, feestdagen, datum en tijd | Beschikbaar |
 | Spraak | Een bericht inspreken in plaats van typen | Ontwikkelversie |
+| Begrijpelijke statusregels | Zien wat de assistent doet, in een gewone zin zoals "Zoeken in TOPdesk naar …" | Ontwikkelversie |
 | Hulpmiddelen combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | In review |
 
 ## Apps
@@ -79,3 +80,5 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Nieuwe indeling van het beheerpaneel | Alle pagina's in één stijl, met één navigatie | In review |
 | Mededelingen | Een bericht tonen boven de chat en de apps | Ontwikkelversie |
 | Statuspagina | Zien of alle onderdelen bereikbaar zijn | Ontwikkelversie |
+| Wijzigingslogboek | Zien wanneer er is ingelogd en wat er is gewijzigd | Ontwikkelversie |
+| Instellingen vergelijken | Controleren of test en productie dezelfde instellingen hebben | Ontwikkelversie |

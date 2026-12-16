@@ -10,11 +10,11 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 16 december 2026.
+Deze pagina is bijgewerkt op 16 december 2026, 13.30 uur.
 
 ## Tools in de chat
 
-Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraagt. De medewerker hoeft niets te kiezen: hij stelt zijn vraag in gewone taal. De beheerder kan elke tool apart aan- of uitzetten.
+Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraagt. De medewerker hoeft niets te kiezen: hij stelt zijn vraag in gewone taal. Terwijl de assistent een tool gebruikt, staat er een gewone zin in beeld, zoals *Zoeken in TOPdesk naar "printer werkt niet"*, in plaats van een technische naam (ontwikkelversie). De beheerder kan elke tool apart aan- of uitzetten.
 
 ### Rekenen, tijd en kalender
 
@@ -62,7 +62,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | --- | --- | --- |
 | Tools combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | In review |
 | Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | In review |
-| Tekst meenemen | Een antwoord uit de chat meenemen naar de Versimpelaar, de Vertaler of een andere app | In review |
+| Tekst meenemen | Een antwoord uit de chat meenemen naar de Versimpelaar of de Vertaler, of tekst uit een app naar de chat of een andere app | Ontwikkelversie |
 
 ## Apps
 
@@ -73,10 +73,10 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Versimpelaar](../apps/versimpelaar) | Een tekst of document herschrijven naar B1 of B2, met controle op woorden die moeten blijven staan | Beschikbaar |
 | [Beleidskompas](../apps/beleidskompas) | Een beleidsafweging in vier stappen, met bronnen | Beschikbaar; stap 1 is uitgewerkt |
 | Afbeeldingen maken | Een afbeelding laten maken in een eigen venster | Beschikbaar, optioneel |
-| [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen of uploaden, en notulen, actiepunten en besluiten laten maken | Ontwikkelversie |
+| [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen of uploaden, en notulen, actiepunten en besluiten laten maken. Optioneel toont de browser al voorlopige tekst tijdens het opnemen | Ontwikkelversie |
 | [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen en vaste woorden | Ontwikkelversie |
 | [Anonimiseren](../apps/anonimiseren) | Een document lakken voor openbaarmaking, bijvoorbeeld bij een Woo-verzoek | In review |
-| [Versimpelaar voor agents](../apps/versimpelaar#de-versimpelaar-in-andere-chats-en-agents-in-review) | De Versimpelaar gebruiken vanuit agents en andere chatprogramma's via MCP | In review |
+| [Versimpelaar voor agents](../apps/versimpelaar#de-versimpelaar-in-andere-chats-en-agents) | De Versimpelaar gebruiken vanuit agents en andere chatprogramma's via MCP | Ontwikkelversie, optioneel |
 
 ## Rondom de chat en de apps
 
@@ -86,7 +86,9 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Startscherm](./zo-ziet-het-eruit#het-startscherm) | Kiezen tussen de chat en de apps | Beschikbaar |
 | [Appmenu](./zo-ziet-het-eruit#het-appmenu) | Vanuit elk scherm naar een andere app | Beschikbaar |
 | [Modelkeuze](./zo-ziet-het-eruit#een-model-kiezen) | Kiezen tussen een snel, gebalanceerd of krachtig model | Ontwikkelversie |
-| [Rondleiding](./zo-ziet-het-eruit#rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken | Ontwikkelversie |
+| [Rondleiding](./zo-ziet-het-eruit#rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Ontwikkelversie |
 | Toegang per app | Per app bepalen welke groepen hem zien | Ontwikkelversie |
 | [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Ontwikkelversie |
 | [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Ontwikkelversie |
+| [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Ontwikkelversie |
+| [Instellingen vergelijken](./beheer#instellingen-vergelijken-tussen-servers) | Controleren of twee servers dezelfde instellingen hebben, bijvoorbeeld test en productie | Ontwikkelversie |

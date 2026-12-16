@@ -37,7 +37,7 @@ AI kan informatie weglaten, feiten toevoegen of een verkeerde juridische formule
 
 De Versimpelaar staat aan met `VERSIMPELAAR_ENABLED`. Het model, de standaardlijst met woorden en de maximale tekstlengte zijn instelbaar. De volledige uitleg staat in de repository: [gebruik en privacy](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/versimpelaar.md) en [de API](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/versimpelaar-api.md).
 
-## De Versimpelaar in andere chats en agents (in review)
+## De Versimpelaar in andere chats en agents
 
 Naast het eigen scherm krijgt de Versimpelaar een MCP-server. MCP is een open standaard waarmee een taalmodel een dienst kan aanroepen. Agents in LibreChat en andere chatprogramma's die MCP ondersteunen, kunnen de Versimpelaar dan zelf gebruiken. Er zijn zes tools:
 
@@ -52,4 +52,4 @@ Naast het eigen scherm krijgt de Versimpelaar een MCP-server. MCP is een open st
 
 Het werk komt onder *Mijn teksten* van de gebruiker zelf, net als in het eigen scherm. Een agent kan niet bij het werk van een andere gebruiker. De beheerder zet de server aan met een eigen token in `VERSIMPELAAR_MCP_TOKEN` en drie regels in `librechat.yaml`. Zonder token staat de server uit.
 
-Status: **In review**.
+Status: **Ontwikkelversie**, optioneel.

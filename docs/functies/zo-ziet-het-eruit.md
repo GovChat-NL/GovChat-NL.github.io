@@ -81,7 +81,7 @@ Wie GovChat-NL voor het eerst opent, krijgt een korte rondleiding van tien stapp
 
 ![Stap 2 van de rondleiding wijst het invoerveld aan](/img/rondleiding/rondleiding.png)
 
-**Status: Ontwikkelversie.** Teksten en controlevragen aanpassen in het beheerpaneel is **in review**.
+**Status: Ontwikkelversie.** De beheerder kan de teksten en controlevragen aanpassen in het beheerpaneel.
 
 ## De apps
 

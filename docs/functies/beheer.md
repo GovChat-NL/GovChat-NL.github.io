@@ -64,6 +64,20 @@ De statuspagina laat zien of de onderdelen waar GovChat-NL op draait bereikbaar 
 
 ![De statuspagina met alle onderdelen in orde](/img/functies/statuspagina.png)
 
+## Wijzigingslogboek
+
+*Status: Ontwikkelversie.*
+
+Het beheerpaneel houdt een logboek bij van aanmeldingen, mislukte aanmeldingen en elke wijziging. Per regel staan het tijdstip, wat er gebeurde, of het gelukt is, een korte sessiecode en het IP-adres. De inhoud van een wijziging staat er niet in: geen prompts, teksten of wachtwoorden. Het logboek staat in het beheerpaneel onder **Logboek**, met een filter. Zie [wijzigingslogboek](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wijzigingslogboek.md).
+
+Alle beheerders melden aan met hetzelfde wachtwoord. Het logboek laat dus zien wát er gebeurde, maar niet welke persoon het deed. Wie dat wil weten, zet een aanmelding per persoon (SSO) voor de beheeringang.
+
+## Instellingen vergelijken tussen servers
+
+*Status: Ontwikkelversie.*
+
+Heeft de organisatie een test- en een productieserver, dan wil je weten of de instellingen gelijk zijn. Een opdracht op de server maakt per onderdeel van het beheerpaneel een controlegetal, zonder geheimen en persoonsgegevens. Een tweede opdracht vergelijkt dat met de export van een andere server en laat zien welke onderdelen verschillen. Overzetten gebeurt nog met de hand. Zie [instellingen vergelijken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/instellingen-vergelijken.md).
+
 ## Huisstijl en teksten
 
 *Status: Beschikbaar.*
@@ -90,3 +104,5 @@ Tekst die naar een taalmodel gaat, loopt via LiteLLM naar de aanbieder die de or
 - [Omgevingsvariabelen](../handleidingen/librechat-omgevingsvariabelen): de configuratiereferentie.
 - [Deployment](../handleidingen/deployment/overzicht): overwegingen voor productie.
 - [SSO-configuratie](../handleidingen/sso-configuratie): aanmelden met Microsoft Entra ID.
+- [Bijwerken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/bijwerken.md): een nieuwe versie uitrollen, stap voor stap. Handelingen die bij een nieuwe versie nodig zijn, staan als script in de map `migraties` en draaien met `make migraties` (ontwikkelversie).
+- [Serverspecifieke instellingen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/serverspecifieke-instellingen.md): eigen Compose-instellingen van een server staan op één vaste plek, zodat ze een update overleven (ontwikkelversie).
