@@ -61,7 +61,25 @@ const config: Config = {
           editUrl:
             'https://github.com/GovChat-NL/GovChat-NL.github.io/tree/main/',
         },
-        blog: false,
+        blog: {
+          path: 'nieuws',
+          routeBasePath: 'nieuws',
+          blogTitle: 'Nieuws en releaseberichten',
+          blogDescription: 'Releaseberichten en nieuws over GovChat-NL, voor functioneel beheerders en beslissers.',
+          blogSidebarTitle: 'Alle berichten',
+          blogSidebarCount: 'ALL',
+          showReadingTime: false,
+          tags: 'tags.yml',
+          onInlineTags: 'throw',
+          onInlineAuthors: 'ignore',
+          onUntruncatedBlogPosts: 'throw',
+          feedOptions: {
+            type: ['rss', 'atom'],
+            title: 'GovChat-NL: nieuws en releaseberichten',
+            description: 'Releaseberichten en nieuws over GovChat-NL',
+            copyright: 'De bijdragers aan GovChat-NL',
+          },
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -93,11 +111,6 @@ const config: Config = {
       },
       items: [
         {
-          to: '/docs/intro',
-          label: 'Welkom',
-          position: 'left',
-        },
-        {
           to: '/docs/visie/wat-is-govchat-nl',
           label: 'Visie',
           position: 'left',
@@ -120,6 +133,16 @@ const config: Config = {
         {
           to: '/docs/implementaties/gemeente-meierijstad',
           label: 'Implementaties',
+          position: 'left',
+        },
+        {
+          to: '/docs/community/overzicht',
+          label: 'Community',
+          position: 'left',
+        },
+        {
+          to: '/nieuws',
+          label: 'Nieuws',
           position: 'left',
         },
         {
@@ -170,6 +193,18 @@ const config: Config = {
             {
               label: 'Vragen en ideeën (issues)',
               href: 'https://github.com/GovChat-NL/GovChat-NL/issues',
+            },
+            {
+              label: 'Wie gebruikt GovChat-NL',
+              to: '/docs/community/wie-gebruikt-govchat-nl',
+            },
+            {
+              label: 'Bijeenkomsten',
+              to: '/docs/community/bijeenkomsten',
+            },
+            {
+              label: 'Nieuws (RSS)',
+              href: 'https://govchat-nl.github.io/nieuws/rss.xml',
             },
             {
               label: 'Governance',
