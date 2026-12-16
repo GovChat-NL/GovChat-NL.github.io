@@ -46,7 +46,7 @@ Tijdens de opname markeert de gebruiker met één klik een besluit, een actiepun
 - Een transcriptie is alleen zichtbaar voor de gebruiker zelf, tenzij die haar deelt.
 - Elke uitwerking krijgt de vermelding dat ze met AI is gemaakt en dat de inhoud gecontroleerd moet worden.
 
-:::tip Vraag vooraf toestemming
+:::tip[Vraag vooraf toestemming]
 Vertel de deelnemers dat de vergadering wordt opgenomen en uitgeschreven, en volg het beleid van de eigen organisatie.
 :::
 

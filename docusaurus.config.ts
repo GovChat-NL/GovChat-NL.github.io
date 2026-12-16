@@ -2,6 +2,24 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
+// Het lichte GitHub-thema van Prism gebruikt een paar kleuren die op de grijze
+// achtergrond van codeblokken te weinig contrast hebben (WCAG 1.4.3, minimaal
+// 4,5:1). Die maken we donkerder; de rest van het thema blijft gelijk.
+const donkerder: Record<string, string> = {
+  '#999988': '#6a6a5e', // commentaar
+  '#e3116c': '#c3105f', // tekst tussen aanhalingstekens
+  '#36acaa': '#1f7a78', // variabelen, getallen
+  '#00a4db': '#00749c', // sleutelwoorden
+  '#d73a49': '#b31d28', // functies
+};
+const lightCodeTheme = {
+  ...prismThemes.github,
+  styles: prismThemes.github.styles.map((style) => {
+    const kleur = style.style.color && donkerder[style.style.color];
+    return kleur ? {...style, style: {...style.style, color: kleur}} : style;
+  }),
+};
+
 const config: Config = {
   title: 'GovChat-NL',
   tagline: 'Open-source AI platform voor en door de Nederlandse overheid',
@@ -110,7 +128,7 @@ const config: Config = {
           position: 'left',
         },
         {
-          href: 'https://github.com/GovChat-NL/GovChat-NL/discussions',
+          href: 'https://github.com/GovChat-NL/GovChat-NL/issues',
           label: 'Vragen?',
           position: 'right',
         },
@@ -150,8 +168,12 @@ const config: Config = {
           title: 'Community',
           items: [
             {
-              label: 'Discussions',
-              href: 'https://github.com/GovChat-NL/GovChat-NL/discussions',
+              label: 'Vragen en ideeën (issues)',
+              href: 'https://github.com/GovChat-NL/GovChat-NL/issues',
+            },
+            {
+              label: 'Governance',
+              to: '/docs/visie/governance',
             },
             {
               label: 'Roadmap',
@@ -170,13 +192,30 @@ const config: Config = {
               label: 'Documentatie (bron)',
               href: 'https://github.com/GovChat-NL/GovChat-NL.github.io',
             },
+            {
+              label: 'Licenties',
+              to: '/docs/visie/licenties',
+            },
+          ],
+        },
+        {
+          title: 'Over deze website',
+          items: [
+            {
+              label: 'Toegankelijkheid',
+              to: '/toegankelijkheid',
+            },
+            {
+              label: 'Privacy',
+              to: '/privacy',
+            },
           ],
         },
       ],
       copyright: `Copyright © ${new Date().getFullYear()} GovChat-NL — Open-source AI platform voor de Nederlandse overheid.`,
     },
     prism: {
-      theme: prismThemes.github,
+      theme: lightCodeTheme,
       darkTheme: prismThemes.dracula,
       additionalLanguages: ['bash', 'yaml', 'python', 'docker'],
     },

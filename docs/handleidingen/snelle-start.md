@@ -1,6 +1,7 @@
 ---
 title: "Snelle start — verouderde OpenWebUI-handleiding"
 slug: /handleidingen/snelle-start
+sidebar_label: "Snelle start (OpenWebUI)"
 ---
 
 # Snelle start — verouderde OpenWebUI-handleiding

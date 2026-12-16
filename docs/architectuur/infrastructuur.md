@@ -60,16 +60,13 @@ GovChat-NL ondersteunt meerdere authenticatiemethoden:
 
 ## Deployment handleidingen
 
-Stapsgewijze handleidingen per infrastructuur-type:
-
 - [Deployment Overzicht](../handleidingen/deployment/overzicht) — Referentie compose-bestanden en gemeenschappelijke stappen
-- [Azure VM](../handleidingen/deployment/azure-vm) — historisch OpenWebUI-voorbeeld, niet de actuele Compose-installatie
-- [AWS EC2](../handleidingen/deployment/aws-ec2) — historisch deploymentvoorbeeld
-- [Generieke VM](../handleidingen/deployment/generieke-vm) — historische deploymentnotities
+
+De oude handleidingen voor Azure, AWS en een generieke VM gaan over de vorige versie op OpenWebUI. Ze staan in het [archief](../handleidingen/deployment/azure-vm).
 
 ## Voorbeeldimplementaties
 
-Zie de sectie [Implementaties](../implementaties/provincie-limburg) voor concrete voorbeelden:
+Zie de sectie [Implementaties](../implementaties/provincie-limburg) voor concrete voorbeelden. Ze gaan alle drie over de vorige versie, op basis van OpenWebUI:
 
 - [Provincie Limburg (LAICA)](../implementaties/provincie-limburg) — Docker op Hetzner/Elestio met Azure OpenAI
 - [Gemeente Meierijstad (GAIMS)](../implementaties/gemeente-meierijstad) — Docker met Azure OpenAI

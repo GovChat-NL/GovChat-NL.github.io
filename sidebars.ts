@@ -65,21 +65,11 @@ const sidebars: SidebarsConfig = {
           ],
         },
         'handleidingen/sso-configuratie',
-        {
-          type: 'category',
-          label: 'Historische OpenWebUI-deploymentvoorbeelden',
-          items: [
-            'handleidingen/deployment/azure-vm',
-            'handleidingen/deployment/aws-ec2',
-            'handleidingen/deployment/generieke-vm',
-            'handleidingen/omgevingsvariabelen',
-          ],
-        },
       ],
     },
     {
       type: 'category',
-      label: 'Implementaties',
+      label: 'Implementaties (vorige versie)',
       items: [
         'implementaties/provincie-limburg',
         'implementaties/gemeente-meierijstad',
@@ -87,6 +77,18 @@ const sidebars: SidebarsConfig = {
       ],
     },
     'ai-geletterdheid',
+    {
+      type: 'category',
+      label: 'Archief: vorige versie (OpenWebUI)',
+      collapsed: true,
+      items: [
+        'handleidingen/snelle-start',
+        'handleidingen/deployment/azure-vm',
+        'handleidingen/deployment/aws-ec2',
+        'handleidingen/deployment/generieke-vm',
+        'handleidingen/omgevingsvariabelen',
+      ],
+    },
   ],
 };
 

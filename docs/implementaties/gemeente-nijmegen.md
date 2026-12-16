@@ -5,6 +5,10 @@ title: "Gemeente Nijmegen (Nimmai)"
 
 # Gemeente Nijmegen (Nimmai)
 
+:::note[Praktijkverhaal over de vorige versie]
+Dit voorbeeld gaat over een omgeving op basis van OpenWebUI, de vorige versie van GovChat-NL. Het beschrijft niet de huidige standaardstack met LibreChat. Voor een nieuwe installatie volg je de [snelle start](../handleidingen/librechat-pre-release).
+:::
+
 Gemeente Nijmegen draait haar interne AI-chatomgeving onder de naam **Nimmai**. In tegenstelling tot de andere implementaties gebruikt Nijmegen geen Azure OpenAI, maar **Amazon Bedrock** met de Claude-modellen van Anthropic, en draait de hele omgeving als managed containers in **AWS** (eu-central-1, Frankfurt). De infrastructuur is volledig als code beschreven met AWS CDK en wordt via een pipeline uitgerold naar een ontwikkel-, acceptatie- en productieomgeving. Deze pagina beschrijft hoe de omgeving is opgebouwd en welke keuzes daarbij zijn gemaakt.
 
 ## In één oogopslag

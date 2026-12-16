@@ -1,11 +1,12 @@
 ---
 sidebar_position: 3
 title: "AWS EC2"
+sidebar_label: "AWS EC2 (OpenWebUI)"
 ---
 
-# Deployment op AWS EC2 -- wordt aan gewerkt
+# Deployment op AWS EC2 (vorige versie, archief)
 
-:::warning Historische handleiding
+:::warning[Historische handleiding]
 Dit is een onvolledige deploymentnotitie voor de oudere stack. De huidige default is de LibreChat Compose-stack; gebruik het [deployment-overzicht](./overzicht) en voer infrastructuurspecifieke validatie uit.
 :::
 

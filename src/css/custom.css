@@ -302,3 +302,12 @@ svg[id^='mermaid'] {
   border: 1px solid var(--ifm-color-emphasis-300);
   border-radius: 8px;
 }
+
+/* Links in lopende tekst onderstrepen, zodat ze niet alleen aan hun kleur
+   herkenbaar zijn (WCAG 1.4.1). */
+.markdown a:not(.card),
+[class*='mdxPageWrapper'] article a,
+.footer__link-item {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

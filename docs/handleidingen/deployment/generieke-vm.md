@@ -1,11 +1,12 @@
 ---
 sidebar_position: 4
 title: "Generieke VM"
+sidebar_label: "Generieke VM (OpenWebUI)"
 ---
 
-# Deployment op generieke VM -- wordt aan gewerkt
+# Deployment op generieke VM (vorige versie, archief)
 
-:::warning Historische handleiding
+:::warning[Historische handleiding]
 Deze instructies zijn geen actuele installatiehandleiding voor de LibreChat-defaultstack. Gebruik het [deployment-overzicht](./overzicht) en valideer je eigen infrastructuur-/proxyconfiguratie.
 :::
 

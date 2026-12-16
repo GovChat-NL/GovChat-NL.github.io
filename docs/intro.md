@@ -7,7 +7,7 @@ slug: /intro
 
 **GovChat-NL** is een open-source AI-platform voor Nederlandse overheden. De standaardstack gebruikt **LibreChat** als webinterface, **n8n** voor workflow- en agentorkestratie en een OpenAI-compatibele GovChat-bridge voor streaming en live tool-calling. Docker Compose verbindt de onderdelen en importeert de meegeleverde workflows.
 
-:::important Stuurgroepbesluit
+:::important[Stuurgroepbesluit]
 Op **13 oktober 2026** is besloten LibreChat de standaard GovChat-NL-stack te maken. Het quorum was 5 van de 8 leden; de motie is aangenomen met 5 van de 5 uitgebrachte stemmen. De voormalige OpenWebUI-implementatie is legacy en staat in [de legacy-repository](https://github.com/GovChat-NL/GovChat-NL-legacy).
 :::
 
