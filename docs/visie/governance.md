@@ -115,12 +115,44 @@ De broncode en documentatie van GovChat-NL worden beheerd via de GitHub-organisa
 
 ### Bijdragen via GitHub
 
-Stuurgroepleden met toegang tot de GitHub-organisatie kunnen:
+Je hoeft geen lid van de stuurgroep te zijn om bij te dragen. Iedereen kan issues aanmaken en pull requests indienen, ook leveranciers en externe ontwikkelaars. Wie bijdraagt, volgt de werkregels in de [hoofdrepository](https://github.com/GovChat-NL/GovChat-NL/blob/dev/CONTRIBUTING.md).
 
-- **Issues aanmaken** — Bugs melden, verbeteringen voorstellen of discussies starten
-- **Pull requests indienen** — Codewijzigingen voorstellen ter review
-- **Reviews doen** — Pull requests van andere bijdragers beoordelen
-- **Releases beheren** — Nieuwe versies publiceren
+## Ontwikkeling: rollen en maintainers
+
+De stuurgroep bepaalt de koers. De dagelijkse ontwikkeling ligt bij de **maintainers**. Dat staat uitgewerkt in [GOVERNANCE.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/GOVERNANCE.md) in de hoofdrepository. Waar dat document en deze pagina elkaar tegenspreken, geldt deze pagina.
+
+| Rol | Wat je doet |
+|-----|-------------|
+| **Gebruiker** | GovChat-NL installeren of gebruiken, vragen stellen, fouten en wensen melden |
+| **Bijdrager** | Werk aanbieden via een pull request, of pull requests beoordelen |
+| **Maintainer** | Pull requests beoordelen en samenvoegen voor een onderdeel, releases uitbrengen, nieuwe bijdragers helpen |
+
+Welke organisatie welk onderdeel onderhoudt, staat in [MAINTAINERS.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/MAINTAINERS.md). Een bijdrager wordt maintainer na minstens drie maanden regelmatig bijdragen, op voordracht van een maintainer en als de andere maintainers binnen twee weken geen bezwaar maken. Een maintainer werkt bij of namens een organisatie in de stuurgroep.
+
+Elke wijziging wordt beoordeeld door een maintainer die het werk niet zelf schreef. Niemand voegt eigen werk samen zonder review.
+
+## Grote wijzigingen: eerst een RFC
+
+Een grote wijziging bespreken we eerst, voordat iemand er veel werk in steekt. Dat gaat met een RFC (*request for comments*): een issue in de hoofdrepository met het formulier *Een grote wijziging voorstellen (RFC)*. Een RFC is nodig bij een nieuw onderdeel in de stack, een wijziging waarvoor beheerders bij het bijwerken iets moeten doen, een wijziging in hoe gegevens, aanmelden of geheimen werken, een andere licentie of een andere werkwijze.
+
+Het voorstel staat minstens twee weken open voor reacties. Daarna besluiten de maintainers. Raakt het voorstel de architectuur of de kernwaarden, dan beslist de stuurgroep.
+
+## Roadmapoverleg
+
+Elk kwartaal is er een openbaar online roadmapoverleg, in de maand vóór een release: december, maart, juni en september. Alle deelnemende organisaties zijn welkom, en ook andere gebruikers en bijdragers.
+
+- De agenda staat twee weken vooraf in een issue met het label `roadmapoverleg`.
+- We kijken naar wat in het vorige kwartaal klaar is gekomen, bespreken open RFC's en kiezen wat op de [roadmap](roadmap) naar *Nu* en *Hierna* gaat.
+- De notulen komen binnen twee weken op deze website, zonder persoonsgegevens: alleen organisaties en besluiten.
+
+Besluiten die bij de stuurgroep liggen, worden in het roadmapoverleg voorbereid en daarna in een stuurgroepvergadering genomen.
+
+## Samenwerken tussen organisaties
+
+- **Kosten.** Elke organisatie betaalt haar eigen inzet. Gezamenlijke kosten verdelen de organisaties per geval, met een besluit van de stuurgroep.
+- **Eigendom.** Alle bijdragen vallen onder de [EUPL-1.2](licenties). Geen organisatie krijgt exclusieve rechten.
+- **Doorgaan als een organisatie stopt.** Geen onderdeel mag van één organisatie afhangen. We streven naar minstens twee maintainers per onderdeel en minstens twee beheerders van de GitHub-organisatie, van verschillende organisaties.
+- **Een neutrale beheerder.** De stuurgroep verkent of de [Foundation for Public Code](https://publiccode.net/) het rentmeesterschap van GovChat-NL kan doen.
 
 ## Wijzigingen
 

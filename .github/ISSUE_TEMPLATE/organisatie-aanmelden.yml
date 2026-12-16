@@ -1,0 +1,61 @@
+name: "Mijn organisatie op de gebruikerspagina"
+description: "Zet je organisatie op de pagina Wie gebruikt GovChat-NL"
+title: "Gebruikerspagina: "
+labels: ["gebruikerspagina"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Met dit formulier vraag je om je organisatie op de pagina [Wie gebruikt GovChat-NL](https://govchat-nl.github.io/docs/community/wie-gebruikt-govchat-nl) te zetten. Dit issue is openbaar en geldt als de toestemming van je organisatie. Je kunt je organisatie altijd weer laten verwijderen met een nieuw issue.
+
+        **Noem geen namen of contactgegevens van medewerkers.** Op de pagina komen alleen de gegevens hieronder.
+  - type: input
+    id: organisatie
+    attributes:
+      label: Naam van de organisatie
+      placeholder: "Gemeente Voorbeelddorp"
+    validations:
+      required: true
+  - type: dropdown
+    id: soort
+    attributes:
+      label: Soort organisatie
+      options:
+        - Gemeente
+        - Provincie
+        - Waterschap
+        - Rijksoverheid
+        - Gemeenschappelijke regeling
+        - Semioverheid
+    validations:
+      required: true
+  - type: input
+    id: sinds
+    attributes:
+      label: Sinds wanneer gebruiken jullie GovChat-NL?
+      description: Jaar en maand, ook als het een proef is.
+      placeholder: "2026-11"
+    validations:
+      required: true
+  - type: input
+    id: gebruik
+    attributes:
+      label: Waarvoor gebruiken jullie het?
+      description: Eén korte zin. Bijvoorbeeld welke apps of hoeveel medewerkers, zolang je dat mag delen.
+      placeholder: "Proef met de chat en de Versimpelaar bij twee afdelingen"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Website van de organisatie (optioneel)
+      placeholder: "https://www.voorbeelddorp.nl"
+  - type: checkboxes
+    id: toestemming
+    attributes:
+      label: Toestemming
+      options:
+        - label: Ik mag namens mijn organisatie vragen om op de gebruikerspagina te staan.
+          required: true
+        - label: Er staan geen namen of contactgegevens van medewerkers in dit issue.
+          required: true

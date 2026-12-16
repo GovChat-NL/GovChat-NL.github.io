@@ -48,3 +48,10 @@ De deploy-workflow ververst dit bij elke build, van de branch in de variabele `G
 
 De schermafbeeldingen in `static/img/beheer/` maak je opnieuw met `scripts/beheerpaneel-schermafbeeldingen.js` in de hoofdrepository; dat script start het beheerpaneel met een lege datamap en een verzonnen wachtwoord.
 
+## Nieuws en releaseberichten
+
+Berichten staan in `nieuws/`, als Markdown met de datum voorin de bestandsnaam. Bij elke versie van GovChat-NL komt er een releasebericht: kopieer `nieuws/_sjabloon-releasebericht.md` en vul het in vanuit de samenvatting in `CHANGELOG.md` van de hoofdrepository. Gebruik alleen de tags uit `nieuws/tags.yml`, en zet `{/* truncate */}` na de inleiding; de build faalt anders. De berichten zijn ook te volgen via `/nieuws/rss.xml`.
+
+## Wie gebruikt GovChat-NL
+
+De pagina leest `src/data/gebruikers.json`. Zet een organisatie er alleen in na een issue met het formulier *Mijn organisatie op de gebruikerspagina*, en vul bij `toestemming` de link naar dat issue in. `npm test` weigert een regel zonder die link, met onbekende velden of met een e-mailadres.

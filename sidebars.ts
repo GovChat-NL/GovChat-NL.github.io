@@ -87,6 +87,15 @@ const sidebars: SidebarsConfig = {
         'implementaties/gemeente-nijmegen',
       ],
     },
+    {
+      type: 'category',
+      label: 'Community',
+      items: [
+        'community/overzicht',
+        'community/wie-gebruikt-govchat-nl',
+        'community/bijeenkomsten',
+      ],
+    },
     'ai-geletterdheid',
     {
       type: 'category',
