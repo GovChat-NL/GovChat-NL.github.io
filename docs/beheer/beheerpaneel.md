@@ -343,6 +343,26 @@ Per app welke groepen of losse gebruikers hem mogen gebruiken.
 
 Meer: [toegang-tot-apps.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/toegang-tot-apps.md).
 
+### Beheerders en rollen
+
+Welke groepen bij de identiteitsprovider welke rol in GovChat Admin krijgen (volledig beheer, teksten en mededelingen, apps en toegang, alleen lezen), en of het gedeelde wachtwoord nog werkt. De pagina toont ook of aanmelden via de identiteitsprovider goed is ingesteld.
+
+![Het scherm Beheerders en rollen in GovChat Admin](/img/beheer/beheerders.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Beheerders en rollen | `GOVCHAT_ADMIN_GROUPS_BEHEER` | leeg (ingebouwde standaard) |
+| GovChat Admin → Beheerders en rollen | `GOVCHAT_ADMIN_GROUPS_TEKSTEN` | leeg (ingebouwde standaard) |
+| GovChat Admin → Beheerders en rollen | `GOVCHAT_ADMIN_GROUPS_APPS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Beheerders en rollen | `GOVCHAT_ADMIN_GROUPS_LEZEN` | leeg (ingebouwde standaard) |
+| GovChat Admin → Beheerders en rollen | `GOVCHAT_ADMIN_PASSWORD_LOGIN` | leeg (ingebouwde standaard) |
+
+**Alleen in `.env`:** `GOVCHAT_ADMIN_OIDC_ISSUER`, `GOVCHAT_ADMIN_OIDC_CLIENT_ID`, `GOVCHAT_ADMIN_OIDC_CLIENT_SECRET`, `GOVCHAT_ADMIN_OIDC_REDIRECT_URI`, `GOVCHAT_ADMIN_OIDC_GROUPS_CLAIM`, `GOVCHAT_ADMIN_OIDC_SCOPE`, `GOVCHAT_ADMIN_OIDC_NAME_CLAIM`, `GOVCHAT_ADMIN_OIDC_BUTTON_LABEL`. De koppeling met de identiteitsprovider bepaalt hoe je bij het paneel zelf aanmeldt. Een fout in het paneel zou iedereen buitensluiten, en het clientgeheim hoort niet in de datamap.
+
+**Bewaard in** `admin-accounts.json` in de datamap. **Terug naar `.env`:** Serverwaarde gebruiken. Het paneel weigert het gedeelde wachtwoord uit te zetten als je er zelf mee bent aangemeld of als geen groep volledig beheer heeft.. **Werkt:** Vanaf de volgende aanmelding; wie al is aangemeld, houdt hooguit 24 uur zijn oude rol.
+
+Meer: [beheerders-en-rollen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/beheerders-en-rollen.md).
+
 ### Wijzigingslogboek
 
 Aanmeldingen, mislukte aanmeldingen en elke wijziging in het paneel, zonder de inhoud van prompts, teksten of wachtwoorden.
