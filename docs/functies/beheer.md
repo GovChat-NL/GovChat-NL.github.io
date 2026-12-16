@@ -50,7 +50,7 @@ Het paneel is alleen bereikbaar voor beheerders. Het is geen onderdeel van de ch
 
 ## Mededelingen aan gebruikers
 
-*Status: In review.*
+*Status: Ontwikkelversie.*
 
 Een beheerder toont een korte mededeling aan alle gebruikers, bijvoorbeeld bij gepland onderhoud of een storing. De mededeling staat als smalle balk boven de chat, het appmenu, de apps en de inlogpagina. Er zijn drie soorten: mededeling, let op en storing.
 
@@ -58,7 +58,7 @@ Een beheerder toont een korte mededeling aan alle gebruikers, bijvoorbeeld bij g
 
 ## Statuspagina
 
-*Status: In review.*
+*Status: Ontwikkelversie.*
 
 De statuspagina laat zien of de onderdelen waar GovChat-NL op draait bereikbaar zijn: de chat, de taalmodellen, de workflows, de documentverwerking en de kennisbank. Het is de eerste plek om te kijken als een gebruiker meldt dat iets niet werkt.
 

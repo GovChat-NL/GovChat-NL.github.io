@@ -16,7 +16,7 @@ De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [o
 | [Transcriptie](./live-transcriptie) | Wie een vergadering wil uitschrijven en notuleren | Ontwikkelversie |
 | [Vertaler](./vertaler) | Wie een tekst of document in een andere taal nodig heeft | Ontwikkelversie |
 | [Anonimiseren](./anonimiseren) | Wie persoonsgegevens in een document moet lakken | In review |
-| Beleidskompas | Wie een beleidsafweging stap voor stap wil maken | Beschikbaar; stap 1 is uitgewerkt |
+| [Beleidskompas](./beleidskompas) | Wie een beleidsafweging stap voor stap wil maken | Beschikbaar; stap 1 is uitgewerkt |
 | Afbeeldingen maken | Wie een illustratie nodig heeft | Beschikbaar, optioneel |
 
 ## Wat de apps gemeen hebben

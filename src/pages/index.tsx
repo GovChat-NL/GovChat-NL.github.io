@@ -214,7 +214,7 @@ const stats = [
 function HomepageHero() {
   const {siteConfig} = useDocusaurusContext();
   const logoUrl = useBaseUrl('/img/govchat-logo.png');
-  const screenshotUrl = useBaseUrl('/img/screenshots/home-light-theme.png');
+  const screenshotUrl = useBaseUrl('/img/rondleiding/chat-rekenmachine.png');
   return (
     <header className={styles.hero}>
       <div className={clsx('container', styles.heroGrid)}>
@@ -238,7 +238,7 @@ function HomepageHero() {
         <div className={styles.heroImageWrapper}>
           <img
             src={screenshotUrl}
-            alt="GovChat-NL interface"
+            alt="De chat van GovChat-NL met een rekenvoorbeeld"
             className={styles.heroImage}
           />
         </div>

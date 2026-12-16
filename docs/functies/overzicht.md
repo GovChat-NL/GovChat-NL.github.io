@@ -22,7 +22,7 @@ Bij elke functie staat hoe ver ze is.
 
 Staat er *optioneel* bij, dan staat de functie standaard uit en zet de beheerder haar aan.
 
-Deze pagina is bijgewerkt op 15 december 2026. De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
+Deze pagina is bijgewerkt op 16 december 2026. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
 
 ## In de chat
 
@@ -50,7 +50,7 @@ Een app is een eigen pagina naast de chat, voor één taak. Lees meer op [Apps](
 | [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen, uitschrijven en notuleren | Ontwikkelversie |
 | [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen | Ontwikkelversie |
 | [Anonimiseren](../apps/anonimiseren) | Een PDF lakken, bijvoorbeeld voor een Woo-verzoek | In review |
-| Beleidskompas | Stap voor stap een beleidsafweging maken | Beschikbaar; stap 1 is uitgewerkt, de andere stappen zijn in ontwikkeling |
+| [Beleidskompas](../apps/beleidskompas) | Stap voor stap een beleidsafweging maken | Beschikbaar; stap 1 is uitgewerkt, de andere stappen zijn in ontwikkeling |
 | Afbeeldingen maken | Een illustratie laten maken | Beschikbaar, optioneel |
 
 ## Koppelingen
@@ -77,5 +77,5 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Apps instellen in het beheerpaneel | Bewaartermijnen en keuzes van Transcriptie, Vertaler en Office-documenten | Ontwikkelversie |
 | Huisstijl en teksten | Naam, logo, handleiding en de waarschuwing onder de chat aanpassen | Beschikbaar |
 | Nieuwe indeling van het beheerpaneel | Alle pagina's in één stijl, met één navigatie | In review |
-| Mededelingen | Een bericht tonen boven de chat en de apps | In review |
-| Statuspagina | Zien of alle onderdelen bereikbaar zijn | In review |
+| Mededelingen | Een bericht tonen boven de chat en de apps | Ontwikkelversie |
+| Statuspagina | Zien of alle onderdelen bereikbaar zijn | Ontwikkelversie |

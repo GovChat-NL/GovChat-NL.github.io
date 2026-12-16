@@ -18,6 +18,8 @@ const sidebars: SidebarsConfig = {
       label: 'Functies',
       items: [
         'functies/overzicht',
+        'functies/zo-ziet-het-eruit',
+        'functies/alle-tools-en-apps',
         'functies/in-de-chat',
         'functies/koppelingen',
         'functies/beheer',
@@ -33,6 +35,7 @@ const sidebars: SidebarsConfig = {
         'apps/live-transcriptie',
         'apps/vertaler',
         'apps/anonimiseren',
+        'apps/beleidskompas',
       ],
     },
     {
