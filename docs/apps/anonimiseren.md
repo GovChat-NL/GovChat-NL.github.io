@@ -6,7 +6,7 @@ description: "De app Anonimiseren stelt voor welke gegevens in een PDF gelakt mo
 
 # Anonimiseren
 
-:::info In review
+:::info[In review]
 Deze app is gebouwd en staat als pull request klaar. Ze zit nog niet in de hoofdrepository, en de werking kan nog veranderen.
 :::
 

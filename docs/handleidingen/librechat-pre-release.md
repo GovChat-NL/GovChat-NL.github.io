@@ -7,7 +7,7 @@ title: "Snelle start: GovChat-NL met LibreChat"
 
 Deze handleiding start de standaard GovChat-NL-stack. De stuurgroep heeft op 13 oktober 2026 besloten LibreChat de default front-end te maken (quorum 5/8; 5/5 stemmen voor). De oude OpenWebUI-stack is legacy en staat in [GovChat-NL-legacy](https://github.com/GovChat-NL/GovChat-NL-legacy).
 
-:::warning Productiegebruik
+:::warning[Productiegebruik]
 Dit is een referentie-implementatie, geen kant-en-klare productiegarantie. Voer vóór productie eigen security-, privacy-, identity-, backup-, herstel- en loadtests uit. Zet secrets nooit in versiebeheer.
 :::
 

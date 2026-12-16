@@ -31,7 +31,7 @@ Na elk vertaald deel controleert de server drie dingen, zonder extra AI:
 
 Vindt de controle iets, dan krijgt het model één nieuwe poging. Blijft er twijfel, dan ziet de gebruiker de vertaling met een gele melding en per punt een aandachtspunt. Een deel dat niet vertaald kon worden, wordt nooit als vertaling gepresenteerd.
 
-:::caution Laat een belangrijke vertaling nalezen
+:::caution[Laat een belangrijke vertaling nalezen]
 De controles zien niet alles. Een verkeerde juridische term of een andere toon valt er niet mee op. Laat een belangrijke vertaling nalezen door iemand die de taal beheerst.
 :::
 

@@ -24,7 +24,7 @@ De Versimpelaar herschrijft een tekst naar taalniveau B1 of B2, met behoud van d
 
 De app controleert automatisch of de woorden die moesten blijven staan er nog letterlijk in staan. Een deel dat niet betrouwbaar herschreven kon worden, blijft ongewijzigd en krijgt het label **Niet vereenvoudigd**. Een ongewijzigde tekst wordt dus nooit als vereenvoudigd gepresenteerd.
 
-:::caution Lees het resultaat altijd na
+:::caution[Lees het resultaat altijd na]
 AI kan informatie weglaten, feiten toevoegen of een verkeerde juridische formulering kiezen. Laat belangrijke juridische communicatie door een deskundige beoordelen, en test teksten waar mogelijk met echte lezers.
 :::
 

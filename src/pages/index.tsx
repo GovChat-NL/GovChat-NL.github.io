@@ -1,4 +1,5 @@
 import type {ReactNode} from 'react';
+import {useEffect, useRef} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
@@ -103,10 +104,10 @@ const FeatureList: FeatureItem[] = [
     link: '/docs/architectuur/infrastructuur',
   },
   {
-    title: 'Bewezen in Praktijk',
+    title: 'Ervaring uit de praktijk',
     Icon: IconBuilding,
-    description: 'Ingezet bij diverse organisaties met 1.250+ gebruikers. Open-source en vrij beschikbaar.',
-    link: '/docs/implementaties/gemeente-meierijstad',
+    description: 'De vorige versie, op basis van OpenWebUI, was bij meerdere organisaties in gebruik, samen met meer dan 1.250 medewerkers. De huidige versie op LibreChat bouwt op die ervaring voort.',
+    link: '/docs/implementaties/provincie-limburg',
   },
   {
     title: 'AI-geletterdheid',
@@ -200,13 +201,6 @@ const showcase: ShowcaseItem[] = [
   },
 ];
 
-const stats = [
-  {number: '1.250+', label: 'Gebruikers'},
-  {number: '10+', label: 'Organisaties'},
-  {number: '100%', label: 'Open Source'},
-  {number: 'AI-Act', label: 'Conform'},
-];
-
 /* -----------------------------------------------------------------------
    Section 1 — Hero (two-column, video rechts)
    ----------------------------------------------------------------------- */
@@ -255,31 +249,6 @@ function HomepageHero() {
         </svg>
       </div>
     </header>
-  );
-}
-
-/* -----------------------------------------------------------------------
-   Section 2 — Stats
-   ----------------------------------------------------------------------- */
-
-function StatsBar() {
-  const {ref, isInView} = useInView();
-  return (
-    <section className={styles.statsBar} ref={ref}>
-      <div className="container">
-        <div className={styles.statsGrid}>
-          {stats.map((stat, i) => (
-            <div
-              key={i}
-              className={clsx(styles.statItem, isInView && styles.visible)}
-              style={{transitionDelay: `${i * 80}ms`}}>
-              <div className={styles.statNumber}>{stat.number}</div>
-              <div className={styles.statLabel}>{stat.label}</div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
   );
 }
 
@@ -418,6 +387,14 @@ function ShowcaseSection() {
 function DemoSection() {
   const {ref, isInView} = useInView();
   const videoUrl = useBaseUrl('/video/gaims-demo.mp4');
+  const videoRef = useRef<HTMLVideoElement>(null);
+  // Wie "minder beweging" heeft ingesteld, krijgt de video stilstaand te zien.
+  useEffect(() => {
+    const video = videoRef.current;
+    if (video && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      video.pause();
+    }
+  }, []);
   return (
     <section className={styles.demoSection} ref={ref}>
       <div className="container">
@@ -439,8 +416,11 @@ function DemoSection() {
           </div>
           <div className={styles.demoVideoWrapper}>
             <video
+              ref={videoRef}
               className={styles.demoVideo}
+              aria-label="Demonstratie van GovChat-NL: de chat en de appkiezer, zonder geluid"
               autoPlay
+              controls
               loop
               muted
               playsInline>

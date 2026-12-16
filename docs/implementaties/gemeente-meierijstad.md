@@ -5,14 +5,14 @@ title: "Gemeente Meierijstad (GAIMS)"
 
 # Gemeente Meierijstad (GAIMS)
 
-:::note Historisch voorbeeld
+:::note[Historisch voorbeeld]
 Dit is een historisch implementatievoorbeeld van een OpenWebUI-gebaseerde stack, niet de huidige LibreChat-default. De bestanden en configuraties waarnaar hieronder wordt verwezen zijn legacy-materiaal.
 :::
 
 Gemeente Meierijstad was één van de eerste gemeenten die GovChat-NL in productie nam. Onder de naam **GAIMS** (Generatieve AI Meierijstad) draait de omgeving volledig intern, op eigen infrastructuur, met Microsoft Entra ID als toegangspoort. Deze pagina beschrijft hoe de omgeving is opgebouwd, welke keuzes zijn gemaakt en waarom, zodat andere gemeenten er direct van kunnen leren.
 
-:::tip
-Geschikt als referentie-implementatie. De GAIMS-opzet is bewust gedocumenteerd als voorbeeld voor andere gemeenten.
+:::tip[Waarvoor je dit voorbeeld kunt gebruiken]
+De keuzes voor infrastructuur, netwerk, SSO en beheer zijn bewust vastgelegd als voorbeeld voor andere gemeenten. De software zelf is de vorige versie; installeer een nieuwe omgeving met de [snelle start](../handleidingen/librechat-pre-release).
 :::
 
 ## In één oogopslag
