@@ -10,7 +10,7 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 17 december 2026, 's avonds.
+Deze pagina is bijgewerkt op 17 december 2026, na het uitkomen van versie 2027.1.0.
 
 ## Tools in de chat
 
@@ -31,12 +31,12 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Landelijk nieuws | De laatste berichten uit de officiële NOS-feeds opvragen, per rubriek | Beschikbaar | |
 | Regionaal nieuws | De laatste berichten van L1 (Limburg) opvragen | Beschikbaar | |
 | OpenBesluitvorming | Raads- en Statenstukken van gemeenten, provincies en waterschappen doorzoeken, en cijfers over die stukken opvragen | Beschikbaar | [Koppelingen](./koppelingen#openbesluitvorming) |
-| Wet- en regelgeving | De geldende tekst van een wet of regeling opzoeken, met link naar wetten.overheid.nl | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
-| Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?* | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
-| CBS StatLine | Officiële cijfers opzoeken en doorgeven aan een grafiek of Excel | In review | [Koppelingen](./koppelingen#cbs-statline) |
+| Wet- en regelgeving | De geldende tekst van een wet of regeling opzoeken, met link naar wetten.overheid.nl | Beschikbaar, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
+| Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?* | Beschikbaar, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
+| CBS StatLine | Officiële cijfers opzoeken en doorgeven aan een grafiek of Excel | Ontwikkelversie | [Koppelingen](./koppelingen#cbs-statline) |
 | Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | Ontwikkelversie | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie | [Koppelingen](./koppelingen#pdok) |
-| Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | In review | [Koppelingen](./koppelingen#omgevingsloket-dso) |
+| Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie | [Koppelingen](./koppelingen#omgevingsloket-dso) |
 
 ### Bronnen van de eigen organisatie
 
@@ -54,7 +54,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Grafieken en kerncijfers | Cijfers laten tekenen als staaf-, lijn- of ringdiagram, met tabel en download | Beschikbaar | [Schermafbeelding](./in-de-chat#grafieken-en-kerncijfers) |
 | Procesdiagrammen | Een beschreven proces of beslisboom laten tekenen | Beschikbaar | [Schermafbeelding](./in-de-chat#procesdiagrammen-en-beslisbomen) |
 | Word, PowerPoint en Excel | Een bestand laten maken in de huisstijl van de organisatie | Beschikbaar | [Schermafbeelding](./in-de-chat#word-powerpoint-en-excel-laten-maken) |
-| Watermerk op Word en PowerPoint | Een document of presentatie laten maken met een watermerk, zoals *Concept*. De beheerder kiest de standaardtekst en of het standaard aan staat | Ontwikkelversie | |
+| Watermerk op Word en PowerPoint | Een document of presentatie laten maken met een watermerk, zoals *Concept*. De beheerder kiest de standaardtekst en of het standaard aan staat | Beschikbaar | |
 | Geüploade Office-bestanden aanpassen | Een eigen Word-, Excel- of PowerPoint-bestand laten bewerken; de opmaak blijft staan en het origineel verandert niet | Ontwikkelversie | |
 | Versimpelaar | Een tekst in de chat herschrijven naar B1 of B2 | Beschikbaar | [Versimpelaar](../apps/versimpelaar) |
 | Afbeeldingen maken | Een illustratie laten maken van een beschrijving | Beschikbaar, optioneel | |
@@ -63,8 +63,8 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 
 | Onderdeel | Wat de medewerker ermee doet | Status |
 | --- | --- | --- |
-| Tools combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | Ontwikkelversie |
-| Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | Ontwikkelversie |
+| Tools combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | Beschikbaar |
+| Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | Beschikbaar |
 | Tekst meenemen | Een antwoord uit de chat meenemen naar de Versimpelaar of de Vertaler, of tekst uit een app naar de chat of een andere app | Beschikbaar |
 
 ## Apps
@@ -94,21 +94,21 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Rondleiding](./handleiding-en-rondleiding#de-rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Beschikbaar |
 | Toegang per app | Per app bepalen welke groepen hem zien | Beschikbaar |
 | [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Beschikbaar |
-| Referentiecode bij een fout | Bij een fout in de chat of een app een korte code zien om aan de helpdesk door te geven; de beheerder zoekt de fout ermee op | Ontwikkelversie |
-| [Wat is er nieuw](./handleiding-en-rondleiding#wat-is-er-nieuw) | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | Ontwikkelversie |
-| [Vernieuwd startscherm](./handleiding-en-rondleiding#een-vernieuwd-startscherm) | Startscherm met begroeting, accountmenu, Wat is er nieuw en Wat de assistent kan | Ontwikkelversie |
-| [Meer leren over AI](./handleiding-en-rondleiding#meer-leren-over-ai) | Na de rondleiding en in de handleiding links naar leeraanbod over AI, die de beheerder kiest | Ontwikkelversie |
+| Referentiecode bij een fout | Bij een fout in de chat of een app een korte code zien om aan de helpdesk door te geven; de beheerder zoekt de fout ermee op | Beschikbaar |
+| [Wat is er nieuw](./handleiding-en-rondleiding#wat-is-er-nieuw) | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | Beschikbaar |
+| [Vernieuwd startscherm](./handleiding-en-rondleiding#een-vernieuwd-startscherm) | Startscherm met begroeting, accountmenu, Wat is er nieuw en Wat de assistent kan | Beschikbaar |
+| [Meer leren over AI](./handleiding-en-rondleiding#meer-leren-over-ai) | Na de rondleiding en in de handleiding links naar leeraanbod over AI, die de beheerder kiest | Beschikbaar |
 | [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Beschikbaar |
 | [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Beschikbaar |
 | [Instellingen vergelijken](./beheer#instellingen-vergelijken-tussen-servers) | Controleren of twee servers dezelfde instellingen hebben, bijvoorbeeld test en productie | Beschikbaar |
-| [Functionaliteiten aan- en uitzetten](../beheer/beheerpaneel#functionaliteiten) | Een app of hulpmiddel met één schakelaar helemaal aan of uit zetten: knop, tool en API verdwijnen samen | Ontwikkelversie |
-| [Foutmeldingen opzoeken](../beheer/beheerpaneel#foutmeldingen) | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft | Ontwikkelversie |
-| [Beheerders en rollen](../beheer/beheerpaneel#beheerders-en-rollen) | Inloggen in het beheerpaneel met het eigen organisatieaccount, met vier rollen van volledig beheer tot alleen lezen | Ontwikkelversie |
-| [AVG-verzoeken](../beheer/beheerpaneel#avg-verzoeken) | Alle gegevens van één medewerker exporteren of verwijderen, bij een inzage- of verwijderverzoek | Ontwikkelversie |
-| Voorgestelde openbare bronnen | Met één klik een gecontroleerde openbare bron aan de overheidscrawler toevoegen, te beginnen met het Algoritmekader | Ontwikkelversie |
-| Back-up en herstel | Met `make backup` en `make restore` een volledige back-up maken en terugzetten, met een hersteltest | Ontwikkelversie |
-| Inrichtingsoverzicht | Op het dashboard van het beheerpaneel zien welke onderdelen nog op de standaard staan, met een link naar de plek waar je ze instelt | Ontwikkelversie |
-| Instellingen importeren | Instellingen van de ene server op de andere zetten, met eerst een overzicht van wat verandert en een reservekopie | Ontwikkelversie |
-| [Waardering van antwoorden](../beheer/beheerpaneel#waardering) | Zien hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per model, app en hulpmiddel, zonder gespreksinhoud | Ontwikkelversie |
-| [Gebruik en kosten](../beheer/beheerpaneel#gebruik) | Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en de kosten per model, met CSV-export | Ontwikkelversie |
-| Monitoring | Meetgegevens in het Prometheus-formaat voor de eigen monitoring van de organisatie | Ontwikkelversie |
+| [Functionaliteiten aan- en uitzetten](../beheer/beheerpaneel#functionaliteiten) | Een app of hulpmiddel met één schakelaar helemaal aan of uit zetten: knop, tool en API verdwijnen samen | Beschikbaar |
+| [Foutmeldingen opzoeken](../beheer/beheerpaneel#foutmeldingen) | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft | Beschikbaar |
+| [Beheerders en rollen](../beheer/beheerpaneel#beheerders-en-rollen) | Inloggen in het beheerpaneel met het eigen organisatieaccount, met vier rollen van volledig beheer tot alleen lezen | Beschikbaar |
+| [AVG-verzoeken](../beheer/beheerpaneel#avg-verzoeken) | Alle gegevens van één medewerker exporteren of verwijderen, bij een inzage- of verwijderverzoek | Beschikbaar |
+| Voorgestelde openbare bronnen | Met één klik een gecontroleerde openbare bron aan de overheidscrawler toevoegen, te beginnen met het Algoritmekader | Beschikbaar |
+| Back-up en herstel | Met `make backup` en `make restore` een volledige back-up maken en terugzetten, met een hersteltest | Beschikbaar |
+| Inrichtingsoverzicht | Op het dashboard van het beheerpaneel zien welke onderdelen nog op de standaard staan, met een link naar de plek waar je ze instelt | Beschikbaar |
+| Instellingen importeren | Instellingen van de ene server op de andere zetten, met eerst een overzicht van wat verandert en een reservekopie | Beschikbaar |
+| [Waardering van antwoorden](../beheer/beheerpaneel#waardering) | Zien hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per model, app en hulpmiddel, zonder gespreksinhoud | Beschikbaar |
+| [Gebruik en kosten](../beheer/beheerpaneel#gebruik) | Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en de kosten per model, met CSV-export | Beschikbaar |
+| Monitoring | Meetgegevens in het Prometheus-formaat voor de eigen monitoring van de organisatie | Beschikbaar |

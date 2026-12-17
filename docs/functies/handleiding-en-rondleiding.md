@@ -42,13 +42,13 @@ Technische uitleg: [rondleiding](https://github.com/GovChat-NL/GovChat-NL/blob/m
 
 ## Meer leren over AI
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 De beheerder kan een lijst links naar leeraanbod over AI instellen, bijvoorbeeld een gratis leerplatform voor de overheid. Die links verschijnen na de rondleiding en in de handleiding onder *Meer leren over AI*. Zonder links verschijnt er niets. Technische uitleg: [leeraanbod over AI](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/leeraanbod-ai.md).
 
 ## Wat is er nieuw
 
-*Status: Ontwikkelversie. Staat standaard aan; de beheerder kan het uitzetten.*
+*Status: Beschikbaar. Staat standaard aan; de beheerder kan het uitzetten.*
 
 Na een update ziet een gebruiker die de rondleiding al had, één keer de nieuwe functies, en alleen de functies die voor hem aan staan. Bij een nieuw hulpmiddel staat een voorbeeldvraag met de knop **Zet in het invoerveld**. De vraag komt dan in het invoerveld; de gebruiker verstuurt hem zelf. De beheerder past de teksten en voorbeeldvragen aan, of zet Wat is er nieuw uit.
 
@@ -56,9 +56,9 @@ Na een update ziet een gebruiker die de rondleiding al had, één keer de nieuwe
 
 ## Een vernieuwd startscherm
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
-Het startscherm krijgt het logo van de organisatie, een begroeting met de voornaam en rechtsboven het accountmenu. De apps krijgen eigen iconen. Een knop onder de titel laat zien hoeveel nieuwe functies er zijn en opent **Wat is er nieuw**, met dezelfde items als de rondleiding. Een tweede blok, **Wat de assistent kan**, toont de hulpmiddelen die aan staan, elk met een voorbeeldvraag die met één klik in het vraagveld komt.
+Het startscherm heeft het logo van de organisatie, een begroeting met de voornaam en rechtsboven het accountmenu. De apps krijgen eigen iconen. Een knop onder de titel laat zien hoeveel nieuwe functies er zijn en opent **Wat is er nieuw**, met dezelfde items als de rondleiding. Een tweede blok, **Wat de assistent kan**, toont de hulpmiddelen die aan staan, elk met een voorbeeldvraag die met één klik in het vraagveld komt.
 
 ![Het vernieuwde startscherm met begroeting, vraagveld, apps en het blok Wat is er nieuw](/img/functies/startscherm-nieuw.png)
 
@@ -69,4 +69,4 @@ Het startscherm krijgt het logo van de organisatie, een begroeting met de voorna
 
 </details>
 
-De schermafbeeldingen in dit deel zijn gemaakt met de code van de ontwikkelversie en een verzonnen gebruiker.
+De schermafbeeldingen in dit deel zijn gemaakt met versie 2027.1.0 en een verzonnen gebruiker.

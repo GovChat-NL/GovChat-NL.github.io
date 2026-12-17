@@ -1,43 +1,50 @@
 ---
-title: "Deployment-overzicht: LibreChat Compose-stack"
+title: "Deployment: wat er draait"
+description: "Welke onderdelen GovChat-NL met Docker Compose start, hoe je kiest wat er draait, en wat je regelt voor productie."
 ---
 
-# Deployment-overzicht: LibreChat Compose-stack
+# Deployment: wat er draait
 
-De huidige GovChat-NL deployment bestaat uit één standaard Compose-project. Compose bouwt de services en interne netwerken, gebruikt health/dependency checks en start de eenmalige workflow-bootstrap. De actuele bron is [`docker-compose.yml`](https://github.com/GovChat-NL/GovChat-NL/blob/main/docker-compose.yml) in de GovChat-NL-hoofdrepository.
+GovChat-NL draait als één Compose-project uit [`docker-compose.yml`](https://github.com/GovChat-NL/GovChat-NL/blob/main/docker-compose.yml) in de hoofdrepository. Deze pagina volgt versie 2027.1.0. De stappen om te installeren staan in de [snelle start](../librechat-pre-release); alle Compose-bestanden en de Kubernetes-variant staan bij [deploymentopties](../../beheer/deployment).
 
-## Standaardservices
+## De kern en de profielen
 
-De exacte services volgen de pinned Compose-configuratie. De kern bestaat uit:
+GovChat-NL bestaat uit een kleine kern en onderdelen die je los aanzet met een Compose-profiel. Wat uit staat, draait ook echt niet.
 
-- **LibreChat + overlay proxy + admin panel** — UI, overlay-integratie en beheerinterface.
-- **GovChat bridge** — OpenAI-compatibele endpoint waarmee LibreChat n8n kan aanroepen en live tool-events terugkrijgt.
-- **n8n + JavaScript runner + bootstrap** — workflow runtime en automatische import uit `agents/n8n/workflows/`.
-- **LiteLLM + PostgreSQL** — modelrouting/configuratie.
-- **MongoDB, Redis en Meilisearch** — LibreChat opslag, sessie/cache en zoekindex.
-- **n8n PostgreSQL** — n8n data/credentials/execution state.
-- **Qdrant** — interne OpenBesluitvorming-vectorstore.
-- **GovChat retention worker en permissions-init** — retentie en volumepermissions.
+| Wat | Onderdelen | Waarvoor |
+| --- | --- | --- |
+| **Kern** (altijd) | LibreChat met de proxy, MongoDB, Redis, Meilisearch, LiteLLM met PostgreSQL, het opruimen volgens de bewaartermijnen | Chatten met een taalmodel |
+| `orkestrator` | n8n met de runners en de workflowbootstrap, en de bridge tussen LibreChat en n8n | De assistent met hulpmiddelen, de apps en het Beleidskompas |
+| `tika` | Apache Tika | Tekst uit documenten halen |
+| `openbesluitvorming` | Qdrant en de statistiekdienst | Zoeken en tellen in OpenBesluitvorming |
+| `wetten-index` | Qdrant en de dienst die elke nacht de wettenindex bijwerkt | Wetsartikelen vinden zonder de wet te kennen |
+| `govchat-admin` of `admin-overlay` | GovChat Admin | Het beheerpaneel, de apps en een deel van de hulpmiddelen |
+| `volledig` | Alles wat GovChat-NL vóór de profielen altijd startte | De standaard in `.env.example` en voor bestaande installaties |
 
-RAG API, pgvector, pgAdmin, admin-overlay en testrestore-profielen zijn aanvullend. Open alleen de bijbehorende profielen als die functies bewust worden gebruikt.
+Je kiest de profielen met `COMPOSE_PROFILES` in `.env`. De oude profielnamen, zoals `admin-overlay`, starten de volledige stack mee, zodat bestaande opstartcommando's blijven werken. Welke functionaliteit welke profielen nodig heeft, staat in [functionaliteiten](https://github.com/GovChat-NL/GovChat-NL/blob/main/docs/functionaliteiten.md); de uitleg over profielen in [kern en profielen](https://github.com/GovChat-NL/GovChat-NL/blob/main/docs/kern-en-profielen.md).
 
-## Installatiepad
+De bridge wordt gebouwd uit een vaste commit van [n8n-openai-bridge](https://github.com/GovChat-NL/n8n-openai-bridge). Een eigen checkout naast de repository is niet meer nodig.
 
-1. Gebruik de [snelle start](../librechat-pre-release) om repository, sibling bridge-checkout en lokale `.env` klaar te zetten.
-2. Plaats de stack achter TLS en een organisatieproxy; publiceer niet rechtstreeks interne database-, LiteLLM- of n8n-beheerpoorten.
-3. Controleer de Compose-configuratie met `docker compose --env-file .env config --quiet` vóór iedere deployment.
-4. Start met `docker compose --env-file .env up -d` en controleer status en logs van LibreChat, bridge, n8n en bootstrap.
-5. Voer SSO, een gewone modelrespons en een echte live tool-call end-to-end uit vóór gebruikers toegang krijgen.
+## Controleren en starten
 
-## Productievoorbereiding
+```sh
+docker compose --env-file .env config --quiet
+docker compose --env-file .env up -d
+docker compose --env-file .env ps
+```
 
-- Vervang alle voorbeeldsecrets en gebruik een secretmanager; commit nooit `.env`.
-- Configureer TLS, trusted proxy headers, Entra app roles/callback, toegangsbeleid en netwerksegmentatie.
-- Leg volumes, encryptie, retentie en back-up/herstelprocedures vast; test herstel periodiek.
-- Pin en review imageversies. Test LibreChat upgrades met de runtime overlays en controleer bridge/n8n protocolcompatibiliteit.
-- Voer privacy-, DPIA-, security-, load- en gebruikersacceptatietests uit. Een werkende Compose-start betekent niet automatisch dat de deployment productierijp is.
-- Voor de eventarchitectuur en toolkaart-controle: [live tool-calling via n8n](../../architectuur/live-tool-calling).
+Bij de eerste start laadt `n8n-bootstrap` de workflows uit `agents/n8n/workflows/`. Controleer daarna in GovChat Admin onder **Status** of alle onderdelen bereikbaar zijn, en doe een gewone vraag en een vraag waarbij de assistent een hulpmiddel gebruikt.
 
-## Legacy deployments
+## Voor productie
 
-De oude OpenWebUI deploymenthandleidingen zijn voorbeelden voor bestaande installaties, niet voor de huidige default. Zie [GovChat-NL-legacy](https://github.com/GovChat-NL/GovChat-NL-legacy). Migratie van OpenWebUI naar LibreChat vereist een apart gevalideerd data- en identiteitsmigratieplan.
+- **Geheimen**: vervang alle voorbeeldwaarden, gebruik waar het kan een secretmanager en commit `.env` nooit.
+- **Netwerk**: zet een reverse proxy met TLS voor de chat. Publiceer databases, LiteLLM, n8n en de beheerpanelen niet op internet. Stel vertrouwde proxy's exact in.
+- **Aanmelden**: [SSO met Entra ID](../sso-configuratie), met een app-rol voor toegang.
+- **Back-up en herstel**: `make backup` en `make restore`, met een hersteltest.
+- **Images**: gebruik bij voorkeur de ondertekende [images uit CI](https://github.com/GovChat-NL/GovChat-NL/blob/main/docs/images-uit-ci.md) en controleer ze met `make images-controleren`.
+- **Eigen instellingen**: hostnamen, datamap, netwerk en extra Compose-bestanden horen in `.env` of een eigen `docker-compose.local.yml`, niet in de broncode. Zie [serverspecifieke instellingen](https://github.com/GovChat-NL/GovChat-NL/blob/main/docs/serverspecifieke-instellingen.md).
+- **Toetsen**: doe je eigen beoordeling van privacy en beveiliging, zoals een DPIA, en een test met gebruikers. Een werkende start betekent nog niet dat de installatie klaar is voor productie.
+
+## De vorige versie
+
+De handleidingen voor Azure, AWS en een generieke VM gaan over de vorige versie op OpenWebUI en staan in het archief. Overstappen naar LibreChat vraagt een eigen plan voor gegevens en accounts; zie [GovChat-NL-legacy](https://github.com/GovChat-NL/GovChat-NL-legacy).

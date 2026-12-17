@@ -1,100 +1,67 @@
 ---
 sidebar_position: 5
-title: "SSO & OAuth Configuratie"
+title: "Aanmelden met Microsoft Entra ID"
+description: "Medewerkers laten inloggen met hun account van de organisatie, voor de chat en voor het beheerpaneel."
 ---
 
-# SSO & OAuth Configuratie
+# Aanmelden met Microsoft Entra ID
 
-GovChat-NL ondersteunt Single Sign-On (SSO) via OAuth/OIDC. Dit maakt het mogelijk om gebruikers te laten inloggen met hun bestaande organisatie-account (bijv. Microsoft Entra ID).
+Medewerkers melden zich in GovChat-NL aan met hun bestaande account van de organisatie (single sign-on, SSO). De chat gebruikt daarvoor OpenID Connect met Microsoft Entra ID. Deze pagina volgt versie 2027.1.0; de bronnen staan onderaan.
 
-## Microsoft Entra ID (Azure AD)
+## 1. Registreer de app in Entra ID
 
-Dit is de meest gebruikte configuratie voor Nederlandse overheidsorganisaties.
+1. Maak in het Microsoft Entra-beheercentrum onder **App-registraties** een nieuwe registratie, voor accounts in je eigen organisatie.
+2. Voeg als omleidings-URI (type *Web*) het adres van de chat toe met `/oauth/openid/callback`, bijvoorbeeld `https://govchat.voorbeeld.nl/oauth/openid/callback`.
+3. Noteer de **client-id** en de **tenant-id**, en maak onder **Certificaten en geheimen** een clientgeheim.
+4. Maak onder **App-rollen** een rol met de waarde `LibreChat.Access` en wijs die toe aan de groepen die GovChat-NL mogen gebruiken. Zonder die rol kan niemand inloggen.
 
-### Stap 1: App-registratie in Azure
+Gebruik je het beheerpaneel van LibreChat met SSO, voeg dan ook `/api/admin/oauth/openid/callback` toe als omleidings-URI.
 
-1. Ga naar [Azure Portal](https://portal.azure.com/) > **Microsoft Entra ID** > **App-registraties**
-2. Klik op **Nieuwe registratie**
-3. Vul in:
-   - **Naam**: GovChat-NL (of je organisatienaam)
-   - **Ondersteunde accounttypen**: Accounts in deze organisatiedirectory
-   - **Omleidings-URI**: `https://govchat.jouw-domein.nl/oauth/oidc/callback`
-4. Klik op **Registreren**
-5. Noteer de **Application (client) ID** en **Directory (tenant) ID**
-6. Ga naar **Certificaten & geheimen** > **Nieuw clientgeheim** > Kopieer de **waarde**
+## 2. Zet de waarden in `.env`
 
-### Stap 2: Omgevingsvariabelen instellen
+| Variabele | Waarde |
+| --- | --- |
+| `ENTRA_TENANT_ID` | De tenant-id. De uitgever wordt daaruit gemaakt: `https://login.microsoftonline.com/<tenant-id>/v2.0/` |
+| `OPENID_CLIENT_ID` | De client-id |
+| `OPENID_CLIENT_SECRET` | Het clientgeheim |
+| `OPENID_SESSION_SECRET` | Een eigen `openssl rand -hex 32` |
+| `OPENID_REQUIRED_ROLE` | De app-rol die toegang geeft. Standaard `LibreChat.Access` |
 
-```bash
-# OAuth / Microsoft Entra ID
-ENABLE_OAUTH_SIGNUP=true
-OAUTH_PROVIDER_NAME=Microsoft
-OAUTH_CLIENT_ID=<jouw-client-id>
-OAUTH_CLIENT_SECRET=<jouw-client-secret>
-OPENID_PROVIDER_URL=https://login.microsoftonline.com/<jouw-tenant-id>/v2.0/.well-known/openid-configuration
+Optioneel:
 
-# Belangrijk: stel je domein in VOOR de eerste OAuth login
-WEBUI_URL=https://jouw-domein.nl
+| Variabele | Wat het doet |
+| --- | --- |
+| `OPENID_NAME_CLAIM` | Welke claim als naam wordt gebruikt. Met `given_name` begroet het startscherm met de voornaam. Leeg: de volledige naam |
+| `OPENID_ADMIN_ROLE` | Een app-rol die in LibreChat beheerrechten geeft. Leeg: niet gebruikt |
+| `OPENID_SCOPE` | Leeg: `openid profile email offline_access` |
+
+De knop op het inlogscherm heet *Inloggen met Microsoft*. Herstart de chat na een wijziging: `docker compose up -d librechat`.
+
+## 3. Alleen nog via SSO
+
+Standaard staan registreren en inloggen met e-mail en wachtwoord al uit, tenzij je `DEV_SEED_ADMIN_ENABLED` hebt aangezet. Wil je dat de server lokale accounts helemaal weigert, ook in het beheerpaneel van LibreChat, start dan met het extra Compose-bestand `docker-compose.sso-only.yml`:
+
+```sh
+docker compose --env-file .env \
+  -f docker-compose.yml -f docker-compose.override.yml \
+  -f docker-compose.sso-only.yml up -d
 ```
 
-### Stap 3: Optionele e-mail claim
+Neem `docker-compose.override.yml` altijd mee: daarin staan de huisstijl en de Nederlandse teksten. Leg de lijst bestanden vast met `COMPOSE_FILE` in `.env`, zodat je hem niet elke keer hoeft te typen.
 
-Microsoft Entra ID levert niet altijd automatisch een e-mail claim. Configureer dit via:
+## 4. Beheerders in GovChat Admin
 
-1. Azure Portal > App-registratie > **Tokenconfiguratie**
-2. Klik op **Optionele claim toevoegen**
-3. Selecteer **ID-token** > vink **email** aan
-4. Sla op
+Ook het beheerpaneel van GovChat-NL kan met de accounts van de organisatie werken, met vier rollen: volledig beheer, teksten en mededelingen, apps en toegang, en alleen lezen. Je kunt dezelfde app-registratie gebruiken; voeg dan het adres van GovChat Admin met `/auth/callback` toe als omleidings-URI. De instellingen beginnen met `GOVCHAT_ADMIN_OIDC_` en `GOVCHAT_ADMIN_GROUPS_`, en zijn daarna aan te passen in **GovChat Admin → Toegang en controle → Beheerders en rollen**.
 
-:::warning
-De redirect URI moet **exact** overeenkomen in zowel de Azure App-registratie als de `WEBUI_URL` instelling. Let op `https://` vs `http://` en trailing slashes.
-:::
+Gebruik bij Entra ID bij voorkeur app-rollen in plaats van groepen: bij meer dan 200 groepen zet Entra ID geen groepen meer in het token, en kan niemand aanmelden.
 
-## Alle OAuth/OIDC variabelen
+## Als het niet werkt
 
-### Verplichte variabelen
+- **De omleidings-URI moet precies kloppen**: `https` of `http`, de hostnaam en geen extra schuine streep. Hij hoort bij het adres uit `PUBLIC_BASE_URL`.
+- **Na het inloggen komt iemand niet verder**: meestal heeft de gebruiker de app-rol uit `OPENID_REQUIRED_ROLE` niet. Wijs de rol toe aan de gebruiker of zijn groep.
+- **Meer details**: zet tijdelijk `DEBUG_OPENID_REQUESTS=true` en bekijk het log van de container `librechat`. Zet het daarna weer uit.
 
-| Variabele | Beschrijving |
-|-----------|-------------|
-| `OPENID_PROVIDER_URL` | URL naar de `.well-known/openid-configuration` van je provider |
-| `OAUTH_CLIENT_ID` | OAuth client ID |
-| `OAUTH_CLIENT_SECRET` | OAuth client secret |
-| `ENABLE_OAUTH_SIGNUP` | `true` om accountaanmaak via OAuth toe te staan |
-| `WEBUI_URL` | Publieke URL van je GovChat-NL installatie |
+## Bronnen
 
-### Optionele variabelen
-
-| Variabele | Standaard | Beschrijving |
-|-----------|-----------|-------------|
-| `OAUTH_PROVIDER_NAME` | `"SSO"` | Naam op de login-knop (bijv. "Microsoft") |
-| `OAUTH_SCOPES` | `"openid email profile"` | Scopes die worden aangevraagd |
-| `OPENID_REDIRECT_URI` | Automatisch | Override voor de redirect URI |
-| `OAUTH_AUTHORIZE_PARAMS` | — | Extra autorisatieparameters als JSON |
-
-### Rolbeheer via OAuth
-
-| Variabele | Standaard | Beschrijving |
-|-----------|-----------|-------------|
-| `ENABLE_OAUTH_ROLE_MANAGEMENT` | `false` | Rolbeheer via OAuth claims |
-| `OAUTH_ROLES_CLAIM` | `"roles"` | Claim met gebruikersrollen |
-| `OAUTH_ALLOWED_ROLES` | — | Komma-gescheiden rollen die mogen inloggen |
-| `OAUTH_ADMIN_ROLES` | — | Rollen met beheerderstoegang |
-
-### Groepssynchronisatie
-
-| Variabele | Standaard | Beschrijving |
-|-----------|-----------|-------------|
-| `ENABLE_OAUTH_GROUP_MANAGEMENT` | `false` | Groepssynchronisatie vanuit OAuth |
-| `OAUTH_GROUP_CLAIM` | `"groups"` | Claim met groepslidmaatschappen |
-| `ENABLE_OAUTH_GROUP_CREATION` | `false` | Automatisch groepen aanmaken |
-
-:::warning
-Zorg dat je reverse proxy de trusted headers **altijd strip** van inkomende requests voordat eigen waarden worden geïnjecteerd. Anders kan elke gebruiker deze headers vervalsen.
-:::
-
-## Beveiligingsaanbevelingen
-
-1. **WEBUI_SECRET_KEY** — Stel een vaste secret key in voor productie. Bij multi-instance deployments moet deze identiek zijn op alle nodes.
-2. **JWT_EXPIRES_IN** — Standaard 4 weken. Stel een passende waarde in (bijv. `"7d"`). Gebruik **nooit** `-1`.
-3. **Secrets beheer** — Gebruik `OAUTH_CLIENT_SECRET_FILE` om secrets uit een bestand te laden in plaats van hardcoded in config.
-4. **HTTPS** — OAuth vereist HTTPS in productie. Zorg voor een geldig SSL-certificaat.
+- [Deploymentconfiguratie](https://github.com/GovChat-NL/GovChat-NL/blob/main/docs/deployment-configuration.md#sso-only-als-samenhangend-opt-in-beleid) en [beheerders en rollen](https://github.com/GovChat-NL/GovChat-NL/blob/main/docs/beheerders-en-rollen.md) in de hoofdrepository.
+- De instellingen zelf staan in [alle omgevingsvariabelen](../beheer/omgevingsvariabelen).

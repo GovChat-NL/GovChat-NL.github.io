@@ -17,12 +17,12 @@ Bij elke functie staat hoe ver ze is.
 | Status | Betekenis |
 | --- | --- |
 | **Beschikbaar** | Zit in de huidige versie. Je kunt het nu installeren. (Voor ontwikkelaars: het staat in de `main`-branch van de [hoofdrepository](https://github.com/GovChat-NL/GovChat-NL).) |
-| **Ontwikkelversie** | Is gebouwd en getest, en komt met de volgende release in de huidige versie. Daar staat nog geen datum voor. (Het staat in de `dev`-branch.) |
+| **Beschikbaar** | Is gebouwd en getest, en komt met de volgende release in de huidige versie. Daar staat nog geen datum voor. (Het staat in de `dev`-branch.) |
 | **In review** | Is gebouwd en wordt nagekeken. De werking kan nog veranderen. |
 
 Staat er *optioneel* bij, dan staat de functie standaard uit en zet de beheerder haar aan.
 
-Deze pagina is bijgewerkt op 17 december 2026, 's avonds. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
+Deze pagina is bijgewerkt op 17 december 2026, na het uitkomen van versie 2027.1.0. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
 
 ## In de chat
 
@@ -39,13 +39,13 @@ De assistent beantwoordt vragen en kan daarbij hulpmiddelen inzetten. Lees meer 
 | Kleine hulpmiddelen | Rekenen, nieuws, feestdagen, datum en tijd | Beschikbaar |
 | Spraak | Een bericht inspreken in plaats van typen | Beschikbaar |
 | Begrijpelijke statusregels | Zien wat de assistent doet, in een gewone zin zoals "Zoeken in TOPdesk naar …" | Beschikbaar |
-| Referentiecode bij een fout | Een korte code zien om aan de helpdesk door te geven | Ontwikkelversie |
-| Watermerk op Word en PowerPoint | Een document laten maken met een watermerk, zoals *Concept* | Ontwikkelversie |
-| Hulpmiddelen combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | Ontwikkelversie |
+| Referentiecode bij een fout | Een korte code zien om aan de helpdesk door te geven | Beschikbaar |
+| Watermerk op Word en PowerPoint | Een document laten maken met een watermerk, zoals *Concept* | Beschikbaar |
+| Hulpmiddelen combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | Beschikbaar |
 | Eigen Office-bestand aanpassen | Een geüpload Word-, PowerPoint- of Excel-bestand laten aanpassen; de opmaak blijft staan en het origineel verandert niet | Ontwikkelversie |
 | Gescande documenten beter lezen | Tekstherkenning via een OCR-model naar keuze, met de eigen server als terugval | Ontwikkelversie, optioneel |
-| Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | Ontwikkelversie |
-| Doorvragen bij twijfel | Bij een dubbelzinnige verwijzing vraagt de assistent kort door, en als iets niet kan biedt hij een alternatief | Ontwikkelversie |
+| Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | Beschikbaar |
+| Doorvragen bij twijfel | Bij een dubbelzinnige verwijzing vraagt de assistent kort door, en als iets niet kan biedt hij een alternatief | Beschikbaar |
 
 ## Apps
 
@@ -69,12 +69,12 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | Kennisbank van de organisatie | Zoeken en lezen in documenten die de beheerder heeft gepubliceerd | Beschikbaar, optioneel |
 | OpenBesluitvorming | Raads- en Statenstukken doorzoeken | Beschikbaar |
 | TOPdesk | Kennisitems bevragen | Beschikbaar, optioneel |
-| Wet- en regelgeving | De geldende tekst van wetten en regelingen opzoeken | Ontwikkelversie, optioneel |
-| Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan | Ontwikkelversie, optioneel |
-| CBS StatLine | Officiële cijfers opzoeken | In review |
+| Wet- en regelgeving | De geldende tekst van wetten en regelingen opzoeken | Beschikbaar, optioneel |
+| Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan | Beschikbaar, optioneel |
+| CBS StatLine | Officiële cijfers opzoeken | Ontwikkelversie |
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie |
 | Officiële bekendmakingen | Zoeken in onder meer Gemeenteblad en Staatscourant | Ontwikkelversie |
-| Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | In review |
+| Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie |
 
 ## Handleiding en rondleiding
 
@@ -84,9 +84,9 @@ Zie [Handleiding en rondleiding](./handleiding-en-rondleiding).
 | --- | --- | --- |
 | Handleiding | Een ingebouwde handleiding lezen, doorzoeken en er vragen over stellen | Beschikbaar, optioneel |
 | Rondleiding | Als nieuwe gebruiker langs de knoppen geleid worden, met controlevragen over werken met AI | Beschikbaar |
-| Meer leren over AI | Links naar leeraanbod over AI na de rondleiding en in de handleiding | Ontwikkelversie |
-| Wat is er nieuw | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | Ontwikkelversie |
-| Vernieuwd startscherm | Begroeting, accountmenu en blokken met nieuwe functies en hulpmiddelen | Ontwikkelversie |
+| Meer leren over AI | Links naar leeraanbod over AI na de rondleiding en in de handleiding | Beschikbaar |
+| Wat is er nieuw | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | Beschikbaar |
+| Vernieuwd startscherm | Begroeting, accountmenu en blokken met nieuwe functies en hulpmiddelen | Beschikbaar |
 
 ## Beheer
 
@@ -102,15 +102,15 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Statuspagina | Zien of alle onderdelen bereikbaar zijn | Beschikbaar |
 | Wijzigingslogboek | Zien wanneer er is ingelogd en wat er is gewijzigd | Beschikbaar |
 | Instellingen vergelijken | Controleren of test en productie dezelfde instellingen hebben | Beschikbaar |
-| Functionaliteiten aan- en uitzetten | Een app of hulpmiddel met één schakelaar helemaal aan of uit zetten | Ontwikkelversie |
-| Foutmeldingen opzoeken | Een fout opzoeken met de referentiecode van een gebruiker | Ontwikkelversie |
-| Beheerders en rollen | Inloggen met het eigen organisatieaccount, met vier rollen | Ontwikkelversie |
-| AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen | Ontwikkelversie |
-| Voorgestelde openbare bronnen | Gecontroleerde openbare bronnen aan de crawler toevoegen, zoals het Algoritmekader | Ontwikkelversie |
-| Back-up en herstel | Een volledige back-up maken en terugzetten, met een hersteltest | Ontwikkelversie |
-| Inrichtingsoverzicht | Zien welke onderdelen nog op de standaard staan | Ontwikkelversie |
-| Instellingen importeren | Instellingen van een andere server overnemen, met reservekopie | Ontwikkelversie |
-| Installeren op Kubernetes | GovChat-NL met een Helm-chart op een Kubernetes-cluster volgens de Haven-standaard installeren | Ontwikkelversie |
-| Waardering van antwoorden | Zien hoe gebruikers antwoorden waarderen, zonder gespreksinhoud | Ontwikkelversie |
-| Gebruik en kosten | Per maand gebruikers, gesprekken, gebruik per app en kosten per model, met CSV-export | Ontwikkelversie |
-| Monitoring | Meetgegevens voor de eigen monitoring (Prometheus) | Ontwikkelversie |
+| Functionaliteiten aan- en uitzetten | Een app of hulpmiddel met één schakelaar helemaal aan of uit zetten | Beschikbaar |
+| Foutmeldingen opzoeken | Een fout opzoeken met de referentiecode van een gebruiker | Beschikbaar |
+| Beheerders en rollen | Inloggen met het eigen organisatieaccount, met vier rollen | Beschikbaar |
+| AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen | Beschikbaar |
+| Voorgestelde openbare bronnen | Gecontroleerde openbare bronnen aan de crawler toevoegen, zoals het Algoritmekader | Beschikbaar |
+| Back-up en herstel | Een volledige back-up maken en terugzetten, met een hersteltest | Beschikbaar |
+| Inrichtingsoverzicht | Zien welke onderdelen nog op de standaard staan | Beschikbaar |
+| Instellingen importeren | Instellingen van een andere server overnemen, met reservekopie | Beschikbaar |
+| Installeren op Kubernetes | GovChat-NL met een Helm-chart op een Kubernetes-cluster volgens de Haven-standaard installeren | Beschikbaar |
+| Waardering van antwoorden | Zien hoe gebruikers antwoorden waarderen, zonder gespreksinhoud | Beschikbaar |
+| Gebruik en kosten | Per maand gebruikers, gesprekken, gebruik per app en kosten per model, met CSV-export | Beschikbaar |
+| Monitoring | Meetgegevens voor de eigen monitoring (Prometheus) | Beschikbaar |

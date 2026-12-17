@@ -120,11 +120,11 @@ Met de microfoonknop dicteert de gebruiker een bericht. De herkenning staat stan
 
 ## Hulpmiddelen combineren in één bericht
 
-*Status: Ontwikkelversie.*
+*Status: Beschikbaar.*
 
 De assistent kan in één bericht meerdere hulpmiddelen na elkaar gebruiken, waarbij de uitkomst van het ene de invoer is van het volgende. Een gebruiker vraagt bijvoorbeeld om cijfers uit een bron, een grafiek daarvan en een Word-document met de uitkomst. De beheerder stelt in hoeveel stappen de assistent per bericht mag zetten.
 
-Daarbij hoort een tweede verbetering: een hulpmiddel dat cijfers ophaalt, bewaart de volledige tabel tijdelijk op de server. De grafiek of de werkmap leest de cijfers daar rechtstreeks uit, zodat het taalmodel ze niet hoeft over te typen.
+Daarbij hoort een tweede verbetering, die in de ontwikkelversie zit: een hulpmiddel dat cijfers ophaalt, bewaart de volledige tabel tijdelijk op de server. De grafiek of de werkmap leest de cijfers daar rechtstreeks uit, zodat het taalmodel ze niet hoeft over te typen.
 
 ## Wat de assistent bewust niet doet
 

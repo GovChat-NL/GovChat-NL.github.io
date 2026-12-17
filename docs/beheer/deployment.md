@@ -54,7 +54,7 @@ Bestanden voor ontwikkelaars en eenmalige tests (`docker-compose.manual-native-b
 
 ## Kubernetes (Haven)
 
-*Ontwikkelversie.* Voor wie al een Kubernetes-cluster heeft, bijvoorbeeld volgens de [Haven-standaard](https://haven.commonground.nl/), is er een Helm-chart met de kern van GovChat-NL: de chat, de assistent, de modelverbinding en het beheerpaneel. De chart gebruikt dezelfde instellingen, namen en standaardwaarden als Docker Compose; geheimen komen uit een Kubernetes Secret. Optionele onderdelen zoals Tika, de kennisbank en Anonimiseren zitten er nog niet in. Docker Compose blijft de standaard voor één server. De uitleg staat in [Kubernetes](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/kubernetes.md).
+Voor wie al een Kubernetes-cluster heeft, bijvoorbeeld volgens de [Haven-standaard](https://haven.commonground.nl/), is er een Helm-chart met de kern van GovChat-NL: de chat, de assistent, de modelverbinding en het beheerpaneel. De chart gebruikt dezelfde instellingen, namen en standaardwaarden als Docker Compose; geheimen komen uit een Kubernetes Secret. Optionele onderdelen zoals Tika, de kennisbank en Anonimiseren zitten er nog niet in. Docker Compose blijft de standaard voor één server. De uitleg staat in [Kubernetes](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/kubernetes.md).
 
 ## Wat er na een installatie aan staat
 
