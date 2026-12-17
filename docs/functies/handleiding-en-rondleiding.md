@@ -48,7 +48,7 @@ De beheerder kan een lijst links naar leeraanbod over AI instellen, bijvoorbeeld
 
 ## Wat is er nieuw
 
-*Status: In review ([pull request](https://github.com/GovChat-NL/GovChat-NL/pull/383)). De werking kan nog veranderen.*
+*Status: Ontwikkelversie. Staat standaard aan; de beheerder kan het uitzetten.*
 
 Na een update ziet een gebruiker die de rondleiding al had, één keer de nieuwe functies, en alleen de functies die voor hem aan staan. Bij een nieuw hulpmiddel staat een voorbeeldvraag met de knop **Zet in het invoerveld**. De vraag komt dan in het invoerveld; de gebruiker verstuurt hem zelf. De beheerder past de teksten en voorbeeldvragen aan, of zet Wat is er nieuw uit.
 
@@ -56,17 +56,17 @@ Na een update ziet een gebruiker die de rondleiding al had, één keer de nieuwe
 
 ## Een vernieuwd startscherm
 
-*Status: In review ([pull request](https://github.com/GovChat-NL/GovChat-NL/pull/386)). De werking kan nog veranderen.*
+*Status: Ontwikkelversie.*
 
-Het startscherm krijgt het logo van de organisatie, een begroeting met de voornaam en rechtsboven het accountmenu. De apps krijgen eigen iconen. Een knop onder de titel laat zien hoeveel nieuwe functies er zijn, en het blok **Wat is er nieuw** toont dezelfde items als de rondleiding. Een tweede blok, **Wat de assistent kan**, toont de hulpmiddelen die aan staan, elk met een voorbeeldvraag die met één klik in het vraagveld komt.
+Het startscherm krijgt het logo van de organisatie, een begroeting met de voornaam en rechtsboven het accountmenu. De apps krijgen eigen iconen. Een knop onder de titel laat zien hoeveel nieuwe functies er zijn en opent **Wat is er nieuw**, met dezelfde items als de rondleiding. Een tweede blok, **Wat de assistent kan**, toont de hulpmiddelen die aan staan, elk met een voorbeeldvraag die met één klik in het vraagveld komt.
 
 ![Het vernieuwde startscherm met begroeting, vraagveld, apps en het blok Wat is er nieuw](/img/functies/startscherm-nieuw.png)
 
 <details>
-<summary>Het blok Wat is er nieuw, uitgeklapt</summary>
+<summary>Wat is er nieuw, geopend vanaf het startscherm</summary>
 
-![Het blok Wat is er nieuw met twee nieuwe apps](/img/functies/startscherm-wat-is-er-nieuw.png)
+![Wat is er nieuw met twee nieuwe apps](/img/functies/startscherm-wat-is-er-nieuw.png)
 
 </details>
 
-De schermafbeeldingen in dit deel zijn gemaakt met de code van de pull requests en verzonnen gegevens.
+De schermafbeeldingen in dit deel zijn gemaakt met de code van de ontwikkelversie en een verzonnen gebruiker.

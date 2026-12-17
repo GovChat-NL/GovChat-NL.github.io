@@ -80,8 +80,8 @@ Zie [Handleiding en rondleiding](./handleiding-en-rondleiding).
 | Handleiding | Een ingebouwde handleiding lezen, doorzoeken en er vragen over stellen | Beschikbaar, optioneel |
 | Rondleiding | Als nieuwe gebruiker langs de knoppen geleid worden, met controlevragen over werken met AI | Beschikbaar |
 | Meer leren over AI | Links naar leeraanbod over AI na de rondleiding en in de handleiding | Ontwikkelversie |
-| Wat is er nieuw | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | In review |
-| Vernieuwd startscherm | Begroeting, accountmenu en blokken met nieuwe functies en hulpmiddelen | In review |
+| Wat is er nieuw | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | Ontwikkelversie |
+| Vernieuwd startscherm | Begroeting, accountmenu en blokken met nieuwe functies en hulpmiddelen | Ontwikkelversie |
 
 ## Beheer
 

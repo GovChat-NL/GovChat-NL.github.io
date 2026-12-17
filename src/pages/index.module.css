@@ -131,7 +131,7 @@
 .heroShots {
   position: relative;
   margin: 0;
-  padding-bottom: 18%;
+  padding-bottom: 24%;
 }
 
 .heroShotMain,
@@ -149,8 +149,8 @@
 .heroShotSide {
   position: absolute;
   right: 0;
-  bottom: 2rem;
-  width: 58%;
+  bottom: 2.2rem;
+  width: 52%;
 }
 
 .heroCaption {

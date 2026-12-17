@@ -239,7 +239,7 @@ function HomepageHero() {
         <figure className={styles.heroShots}>
           <img
             src={startUrl}
-            alt="Het startscherm van GovChat-NL met een vraagveld en de apps"
+            alt="Het nieuwe startscherm van GovChat-NL met een begroeting, een vraagveld en de apps"
             className={styles.heroShotMain}
           />
           <img
@@ -248,7 +248,7 @@ function HomepageHero() {
             className={styles.heroShotSide}
           />
           <figcaption className={styles.heroCaption}>
-            Het startscherm, en de chat ernaast. Gemaakt met verzonnen gegevens.
+            Het nieuwe startscherm en de chat, met verzonnen gegevens.
           </figcaption>
         </figure>
       </div>
