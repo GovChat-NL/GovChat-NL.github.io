@@ -766,7 +766,7 @@
       "bestand": ".env.example",
       "scherm": "",
       "geheim": false,
-      "alleenEnvReden": "",
+      "alleenEnvReden": "Welke containers draaien, bepaalt Docker Compose bij het starten. Het paneel kan geen containers starten of stoppen; het toont welke profielen nodig zijn.",
       "onderdeel": "Uitrol"
     },
     {
@@ -1823,6 +1823,19 @@
       "onderdeel": "Bewaarbeleid"
     },
     {
+      "naam": "GOVCHAT_CRAWLER_SUGGESTIONS",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Voorgestelde openbare bronnen in GovChat Admin → Overheidscrawler. Leeg = de lijst die GovChat meelevert (services/admin-overlay/admin/defaults/crawler-suggested-sources.json). Een JSON-lijst vervangt die lijst; '[]' verbergt het blok. Het beheerpaneel gaat voor. Zie docs/overheidscrawler-bronnen.md.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
       "naam": "GOVCHAT_DATA_ROOT",
       "standaard": "/opt/librechat",
       "ingebouwd": "",
@@ -1860,6 +1873,45 @@
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Uitrol"
+    },
+    {
+      "naam": "GOVCHAT_ERROR_REFERENCE_ENABLED",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Referentiecode bij foutmeldingen, voor de helpdesk. Zie docs/referentiecodes.md. Leeg = de ingebouwde standaard (staat erachter). Wat een beheerder opslaat in GovChat Admin → Foutmeldingen gaat vóór deze waarden en werkt zonder herstart. true: gebruikers zien de code bij een fout",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Foutmeldingen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_ERROR_REFERENCE_RETENTION_DAYS",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Referentiecode bij foutmeldingen, voor de helpdesk. Zie docs/referentiecodes.md. Leeg = de ingebouwde standaard (staat erachter). Wat een beheerder opslaat in GovChat Admin → Foutmeldingen gaat vóór deze waarden en werkt zonder herstart. 14 (1 tot en met 90): bewaartermijn van het foutregister",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Foutmeldingen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Bewaarbeleid"
+    },
+    {
+      "naam": "GOVCHAT_FUNCTIONALITEITEN",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Functionaliteiten die aan staan (zie docs/functionaliteiten.md): een kommalijst zoals 'versimpelaar,vertaler', 'alle', of leeg voor geen. Een nieuwe installatie begint met alles uit; aanzetten is een bewuste keuze. Staat de regel niet in .env, dan staat alles aan, zodat een bestaande installatie niets merkt. GovChat Admin → Functionaliteiten gaat voor.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Functionaliteiten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
     },
     {
       "naam": "GOVCHAT_GENERATED_IMAGE_RETENTION_DAYS",
@@ -5087,9 +5139,9 @@
     },
     {
       "naam": "TIKA_VERSION",
-      "standaard": "3.2.3.0-full",
+      "standaard": "",
       "ingebouwd": "",
-      "uitleg": "Apache Tika voor optionele tekstextractie uit TOPdesk-kennisitembijlagen. TIKA_URL in de workflowconfig moet vanuit het Docker-netwerk bereikbaar zijn.",
+      "uitleg": "Apache Tika voor tekstextractie (n8n, TOPdesk, OpenBesluitvorming, documentbibliotheek). Leeg laten: dan geldt de vaste Tika 4-versie uit docker-compose.yml. Een eigen waarde moet een Tika 4-tag zijn (bijvoorbeeld '4.3.0-full'); de diensten verwachten de metadata en endpoints van Tika 4. TIKA_URL in de workflowconfig moet vanuit het Docker-netwerk bereikbaar zijn.",
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
@@ -6259,6 +6311,32 @@
         "direct": "Na Publiceren."
       },
       {
+        "pagina": "functionaliteiten",
+        "naam": "Functionaliteiten",
+        "groep": "Toepassingen",
+        "wat": "Welke functionaliteiten aan staan, zoals de Versimpelaar, de Vertaler en Transcriptie. Staat er een uit, dan verdwijnt de app uit het menu, geeft de API 404 en biedt de assistent de tools niet meer aan. De pagina toont ook welke Compose-profielen de server daarvoor nodig heeft.",
+        "documenten": [
+          "docs/functionaliteiten.md",
+          "docs/kern-en-profielen.md"
+        ],
+        "bestanden": [
+          "private/functionaliteiten.json"
+        ],
+        "omgevingsvariabelen": [
+          "GOVCHAT_FUNCTIONALITEITEN"
+        ],
+        "alleenEnv": [
+          {
+            "variabelen": [
+              "COMPOSE_PROFILES"
+            ],
+            "reden": "Welke containers draaien, bepaalt Docker Compose bij het starten. Het paneel kan geen containers starten of stoppen; het toont welke profielen nodig zijn."
+          }
+        ],
+        "terug": "Terug naar de serverinstellingen",
+        "direct": "Het app-menu en de API direct na opslaan; de workflows en tools van de assistent bij de volgende herlaad van n8n-bootstrap."
+      },
+      {
         "pagina": "transcriptie-editor",
         "naam": "Transcriptie",
         "groep": "Toepassingen",
@@ -6399,6 +6477,24 @@
         ],
         "terug": "Terug naar serverinstellingen",
         "direct": "Direct na opslaan."
+      },
+      {
+        "pagina": "foutmeldingen",
+        "naam": "Foutmeldingen",
+        "groep": "Inzicht",
+        "wat": "Een fout terugvinden met de referentiecode die een gebruiker bij een melding noemt, de laatste fouten bekijken, en instellen of gebruikers de code zien en hoe lang het foutregister fouten bewaart.",
+        "documenten": [
+          "docs/referentiecodes.md"
+        ],
+        "bestanden": [
+          "private/error-reference-settings.json"
+        ],
+        "omgevingsvariabelen": [
+          "GOVCHAT_ERROR_REFERENCE_ENABLED",
+          "GOVCHAT_ERROR_REFERENCE_RETENTION_DAYS"
+        ],
+        "terug": "Terug naar de serverinstellingen",
+        "direct": "Direct na opslaan; in de chat na het herladen van de pagina."
       },
       {
         "pagina": "app-access-editor",

@@ -11,7 +11,7 @@
 // bestanden in de repository staan. De deploy-workflow gaat dan door met die
 // momentopname.
 
-import {readFile, writeFile} from 'node:fs/promises';
+import {readFile, readdir, writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {VOORBEELDEN, bouwGegevens, paginaBeheerpaneel} from './beheer-lib.mjs';
@@ -40,7 +40,11 @@ async function main() {
     throw new Error('onverwacht weinig gegevens; de momentopname blijft staan');
   }
   await writeFile(data, JSON.stringify(gegevens, null, 2) + '\n');
-  await writeFile(pagina, paginaBeheerpaneel({...gegevens}) + '\n');
+  const map = fileURLToPath(new URL('../static/img/beheer/', import.meta.url));
+  const afbeeldingen = new Set((await readdir(map)).filter((f) => f.endsWith('.png')).map((f) => f.slice(0, -4)));
+  const zonder = catalogus.schermen.filter((s) => !afbeeldingen.has(s.pagina)).map((s) => s.pagina);
+  if (zonder.length) console.log(`::warning::Geen schermafbeelding voor: ${zonder.join(', ')}. Maak ze met scripts/beheerpaneel-schermafbeeldingen.js in de hoofdrepository.`);
+  await writeFile(pagina, paginaBeheerpaneel({...gegevens, afbeeldingen}) + '\n');
   console.log(`Beheerdocumentatie bijgewerkt uit ${lokaal ? lokaal : `GovChat-NL@${ref}`}: ${gegevens.variabelen.length} variabelen, ${catalogus.schermen.length} schermen.`);
 }
 

@@ -214,7 +214,10 @@ function bronLink(ref, pad) {
 }
 
 /** Schrijf de pagina over het beheerpaneel, scherm voor scherm, uit de catalogus. */
-export function paginaBeheerpaneel({catalogus, ref, variabelen}) {
+// afbeeldingen: optioneel, de namen (zonder .png) die in static/img/beheer staan.
+// Een scherm zonder afbeelding krijgt dan een zin in plaats van een kapotte link,
+// zodat een nieuw scherm in de hoofdrepository de bouw van de website niet breekt.
+export function paginaBeheerpaneel({catalogus, ref, variabelen, afbeeldingen}) {
   const perNaam = new Map(variabelen.map((v) => [v.naam, v]));
   const r = [];
   r.push('---');
@@ -251,7 +254,11 @@ export function paginaBeheerpaneel({catalogus, ref, variabelen}) {
     r.push('');
     r.push(proza(s.wat));
     r.push('');
-    r.push(`![Het scherm ${s.naam} in GovChat Admin](/img/beheer/${s.pagina}.png)`);
+    if (!afbeeldingen || afbeeldingen.has(s.pagina)) {
+      r.push(`![Het scherm ${s.naam} in GovChat Admin](/img/beheer/${s.pagina}.png)`);
+    } else {
+      r.push('*Een schermafbeelding van dit scherm volgt.*');
+    }
     r.push('');
     if (s.alleenLezen) {
       r.push(`*Alleen lezen.* ${proza(s.alleenLezen)}`);

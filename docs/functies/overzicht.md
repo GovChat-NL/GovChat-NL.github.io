@@ -22,7 +22,7 @@ Bij elke functie staat hoe ver ze is.
 
 Staat er *optioneel* bij, dan staat de functie standaard uit en zet de beheerder haar aan.
 
-Deze pagina is bijgewerkt op 16 december 2026. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
+Deze pagina is bijgewerkt op 17 december 2026. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
 
 ## In de chat
 
@@ -39,6 +39,8 @@ De assistent beantwoordt vragen en kan daarbij hulpmiddelen inzetten. Lees meer 
 | Kleine hulpmiddelen | Rekenen, nieuws, feestdagen, datum en tijd | Beschikbaar |
 | Spraak | Een bericht inspreken in plaats van typen | Beschikbaar |
 | Begrijpelijke statusregels | Zien wat de assistent doet, in een gewone zin zoals "Zoeken in TOPdesk naar …" | Beschikbaar |
+| Referentiecode bij een fout | Een korte code zien om aan de helpdesk door te geven | Ontwikkelversie |
+| Watermerk op Word en PowerPoint | Een document laten maken met een watermerk, zoals *Concept* | Ontwikkelversie |
 | Hulpmiddelen combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | In review |
 
 ## Apps
@@ -82,3 +84,9 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Statuspagina | Zien of alle onderdelen bereikbaar zijn | Beschikbaar |
 | Wijzigingslogboek | Zien wanneer er is ingelogd en wat er is gewijzigd | Beschikbaar |
 | Instellingen vergelijken | Controleren of test en productie dezelfde instellingen hebben | Beschikbaar |
+| Functionaliteiten aan- en uitzetten | Een app of hulpmiddel met één schakelaar helemaal aan of uit zetten | Ontwikkelversie |
+| Foutmeldingen opzoeken | Een fout opzoeken met de referentiecode van een gebruiker | Ontwikkelversie |
+| Beheerders en rollen | Inloggen met het eigen organisatieaccount, met vier rollen | Ontwikkelversie |
+| AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen | Ontwikkelversie |
+| Voorgestelde openbare bronnen | Gecontroleerde openbare bronnen aan de crawler toevoegen, zoals het Algoritmekader | Ontwikkelversie |
+| Back-up en herstel | Een volledige back-up maken en terugzetten, met een hersteltest | Ontwikkelversie |
