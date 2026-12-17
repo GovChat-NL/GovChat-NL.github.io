@@ -1,7 +1,7 @@
 ---
 sidebar_position: 4
 title: "Beheer"
-description: "Hoe beheerders GovChat-NL instellen: omgevingsvariabelen, het beheerpaneel, mededelingen en de statuspagina."
+description: "Hoe beheerders GovChat-NL instellen: het beheerpaneel met alle schermen, omgevingsvariabelen, mededelingen en de statuspagina."
 ---
 
 # Beheer
@@ -25,30 +25,38 @@ Adressen en sleutels van de taalmodellen en de achterliggende diensten staan all
 
 ## Het beheerpaneel
 
-*Status: Beschikbaar.*
+*Status: Beschikbaar. Schermen met (O) zijn een ontwikkelversie.*
 
-In het beheerpaneel stelt de beheerder de assistent, de apps in het appmenu, de handleiding, de kennisbank en de apps Transcriptie, Vertaler en Office-documenten in.
+GovChat Admin is het beheerpaneel van GovChat-NL. Hier stelt een functioneel beheerder de organisatie in zonder op de server te hoeven werken: de assistent, de apps, de teksten voor gebruikers, de bronnen, en wie wat mag. Elke wijziging komt in het wijzigingslogboek. Alle schermen met hun instellingen staan op [het beheerpaneel, scherm voor scherm](../beheer/beheerpaneel).
 
-### Indeling
+![Het overzicht van het beheerpaneel met het blok Inrichting](/img/beheer/dashboard.png)
 
-![Het overzicht van het beheerpaneel](/img/functies/beheer-overzicht.png)
+Het paneel begint met een **overzicht**. Bovenaan staat het blok **Inrichting** (O): per onderdeel, zoals de naam van de assistent, de handleiding en de rondleiding, zie je of het al is ingesteld of nog op de standaard staat, met een link naar de pagina waar je het regelt. Zo loop je voor de livegang na wat je organisatie nog moet invullen.
 
-In de nieuwe indeling begint het paneel met een overzicht met de status per onderdeel. Elke pagina heeft dezelfde zijbalk, in drie groepen:
+Elke pagina heeft dezelfde zijbalk:
 
 | Groep | Pagina | Wat stel je er in |
 | --- | --- | --- |
+| | Overzicht en Status | De startpagina, en of alle onderdelen bereikbaar zijn |
 | Assistent | Assistent en modellen | Naam in de chat, modelkeuze, de vaste instructie voor de assistent, limieten en de hulpmiddelen in de chat |
-| Assistent | Apps | De apps in het appmenu |
-| Assistent | Handleiding | De handleiding en transparantieverklaring voor gebruikers |
+| Assistent | Apps | De apps in het appmenu en wat het startscherm toont |
+| Voor gebruikers | Handleiding | De [handleiding](./handleiding-en-rondleiding#de-handleiding) en de transparantieverklaring, met concept en publicatie |
+| Voor gebruikers | Rondleiding | De teksten van de [rondleiding](./handleiding-en-rondleiding#de-rondleiding-voor-nieuwe-gebruikers) en de controlevragen |
+| Voor gebruikers | Mededeling | Een korte mededeling boven de chat en de apps |
 | Kennis en bronnen | Documenten | De kennisbank en de bronnen in de chat |
-| Kennis en bronnen | Overheidscrawler | Welke openbare overheidswebsites automatisch worden ingelezen, hoe vaak, en handmatig starten |
-| Kennis en bronnen | Ingesthistorie | Overzicht van wat er 's nachts aan bronnen is verwerkt |
+| Kennis en bronnen | Overheidscrawler | Welke openbare overheidswebsites worden ingelezen, met voorgestelde bronnen (O) |
+| Kennis en bronnen | Ingesthistorie | Wat er 's nachts aan bronnen is verwerkt |
 | Kennis en bronnen | Beleidskompas | Stappen, documenten, versies en publicatie |
-| Toepassingen | Transcriptie | Bewaartermijn, live opnemen en sjablonen |
-| Toepassingen | Vertaler | Talen, standaardkeuzes en bewaartermijn |
-| Toepassingen | Office-documenten | Word, PowerPoint en Excel, met sjablonen |
+| Toepassingen | Functionaliteiten (O) | Een app of hulpmiddel met één schakelaar helemaal aan of uit |
+| Toepassingen | Transcriptie, Vertaler, Anonimiseren, Office-documenten | De instellingen per app, zoals bewaartermijnen, talen en sjablonen |
+| Inzicht | Waardering en Gebruik (O) | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel |
+| Inzicht | Foutmeldingen (O) | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft |
+| Toegang en controle | Toegang tot apps | Per app welke groepen of gebruikers hem mogen gebruiken |
+| Toegang en controle | Beheerders en rollen (O) | Welke groepen welke beheerrol krijgen |
+| Toegang en controle | AVG-verzoeken (O) | Alle gegevens van één medewerker exporteren of verwijderen |
+| Toegang en controle | Wijzigingslogboek | Aanmeldingen en elke wijziging in het paneel |
 
-Het paneel is alleen bereikbaar voor beheerders. Het is geen onderdeel van de chat en heeft een eigen aanmelding met één beheerderswachtwoord.
+Het paneel is alleen bereikbaar voor beheerders en staat los van de chat. In de huidige versie meldt een beheerder zich aan met één beheerderswachtwoord. In de ontwikkelversie kan dat ook met het eigen account van de organisatie, met vier rollen: volledig beheer, teksten en mededelingen, apps en toegang, en alleen lezen. Een beheerder ziet dan alleen de pagina's die bij zijn rol horen.
 
 ## Mededelingen aan gebruikers
 

@@ -71,6 +71,18 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | Officiële bekendmakingen | Zoeken in onder meer Gemeenteblad en Staatscourant | In review |
 | Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | In review |
 
+## Handleiding en rondleiding
+
+Zie [Handleiding en rondleiding](./handleiding-en-rondleiding).
+
+| Functie | Wat de gebruiker ermee doet | Status |
+| --- | --- | --- |
+| Handleiding | Een ingebouwde handleiding lezen, doorzoeken en er vragen over stellen | Beschikbaar, optioneel |
+| Rondleiding | Als nieuwe gebruiker langs de knoppen geleid worden, met controlevragen over werken met AI | Beschikbaar |
+| Meer leren over AI | Links naar leeraanbod over AI na de rondleiding en in de handleiding | Ontwikkelversie |
+| Wat is er nieuw | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | In review |
+| Vernieuwd startscherm | Begroeting, accountmenu en blokken met nieuwe functies en hulpmiddelen | In review |
+
 ## Beheer
 
 Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel. Lees meer op [Beheer](./beheer).
@@ -94,3 +106,6 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Inrichtingsoverzicht | Zien welke onderdelen nog op de standaard staan | Ontwikkelversie |
 | Instellingen importeren | Instellingen van een andere server overnemen, met reservekopie | Ontwikkelversie |
 | Installeren op Kubernetes | GovChat-NL met een Helm-chart op een Kubernetes-cluster volgens de Haven-standaard installeren | Ontwikkelversie |
+| Waardering van antwoorden | Zien hoe gebruikers antwoorden waarderen, zonder gespreksinhoud | Ontwikkelversie |
+| Gebruik en kosten | Per maand gebruikers, gesprekken, gebruik per app en kosten per model, met CSV-export | Ontwikkelversie |
+| Monitoring | Meetgegevens voor de eigen monitoring (Prometheus) | Ontwikkelversie |

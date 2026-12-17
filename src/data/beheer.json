@@ -1615,6 +1615,32 @@
       "onderdeel": "GovChat Admin"
     },
     {
+      "naam": "GOVCHAT_ADMIN_SETUP_ACCEPTED",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Inrichtingsoverzicht op het dashboard van GovChat Admin: onderdelen die je bewust op de GovChat-standaard laat, gescheiden door komma's. Mogelijke waarden: naam, masterprompt, contact, transparantie, rondleiding, apps, toegang, beheerders. Leeg = geen. Het dashboard (Bewust zo laten) gaat voor.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Overzicht",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "GovChat Admin"
+    },
+    {
+      "naam": "GOVCHAT_ADMIN_UPSTREAM",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "",
+      "optioneel": true,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "GovChat Admin"
+    },
+    {
       "naam": "GOVCHAT_ANNOUNCEMENT_DISMISSIBLE",
       "standaard": "",
       "ingebouwd": "",
@@ -1901,6 +1927,32 @@
       "onderdeel": "Bewaarbeleid"
     },
     {
+      "naam": "GOVCHAT_FEEDBACK_INSIGHTS_ENABLED",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "true: overzicht van duim omhoog en omlaag",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Waardering",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_FEEDBACK_INSIGHTS_WEEKS",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "12 (4 tot en met 52): hoe ver het overzicht terugkijkt",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Waardering",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
       "naam": "GOVCHAT_FUNCTIONALITEITEN",
       "standaard": "",
       "ingebouwd": "",
@@ -1925,6 +1977,32 @@
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Bewaarbeleid"
+    },
+    {
+      "naam": "GOVCHAT_INSIGHTS_MIN_GROUP",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Wat een beheerder opslaat in GovChat Admin → Waardering of Gebruik gaat vóór deze waarden. 5 (2 tot en met 100): kleinere groepen worden niet getoond",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Gebruik",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_INSIGHTS_MONGO_URI",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Inzicht in GovChat Admin: tellingen uit de gesprekkendatabase, zonder gespreksinhoud. Zie docs/inzicht-waardering.md. Het adres vult de migratie 20261217-inzicht-leesaccount (make migraties FASE=na-start) met een account dat alleen mag lezen. Leeg = niet gekoppeld. Gebruik hier nooit MONGO_ROOT_USER: dat account mag alles.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "Het adres van de gesprekkendatabase en de leessleutel voor LiteLLM zijn geheimen; die horen niet in de datamap. De migraties 20261217-inzicht-leesaccount en 20261218-gebruik-kostensleutel vullen ze.",
+      "onderdeel": "Overig"
     },
     {
       "naam": "GOVCHAT_LEARNING_LINKS",
@@ -1957,6 +2035,19 @@
       "standaard": "32000",
       "ingebouwd": "",
       "uitleg": "LibreChat-systeemprompt (agent- en eigen instructies) doorgeven aan n8n (true/false), en het maximale aantal tekens daarvan.",
+      "optioneel": true,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_LIBRECHAT_UPSTREAM",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "",
       "optioneel": true,
       "groep": "",
       "bestand": ".env.example",
@@ -2003,6 +2094,32 @@
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Handleiding"
+    },
+    {
+      "naam": "GOVCHAT_METRICS_ENABLED",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Metrics voor de eigen monitoring (Prometheus-formaat). Zie docs/monitoring.md. Standaard uit; aanzetten kan ook in GovChat Admin → Status (dat gaat voor). false: GovChat Admin biedt /metrics aan",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Status",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_METRICS_TOKEN",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Sleutel waarmee de monitoring /metrics opvraagt (Bearer). Alleen via .env; leeg = /metrics geeft niets. Maak er een met: openssl rand -hex 32",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": true,
+      "alleenEnvReden": "De sleutel waarmee de monitoring /metrics opvraagt, is een geheim; die hoort niet in de datamap.",
+      "onderdeel": "Overig"
     },
     {
       "naam": "GOVCHAT_MINIMAL_UI",
@@ -2447,6 +2564,19 @@
       "onderdeel": "Bewaarbeleid"
     },
     {
+      "naam": "GOVCHAT_PROXY_RESOLVER",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Alleen buiten Docker Compose nodig, zoals op Kubernetes (docs/kubernetes.md): de DNS-server van de proxy (leeg is 127.0.0.11, de DNS van Docker; 'auto' leest /etc/resolv.conf) en de interne adressen van LibreChat en GovChat Admin (leeg is librechat:3080 en govchat-overlay-admin:3002).",
+      "optioneel": true,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
       "naam": "GOVCHAT_RETENTION_SWEEP_INTERVAL_MINUTES",
       "standaard": "60",
       "ingebouwd": "",
@@ -2679,6 +2809,45 @@
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Documentverwerking"
+    },
+    {
+      "naam": "GOVCHAT_USAGE_INSIGHTS_ENABLED",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Gebruik en kosten per maand (GovChat Admin → Gebruik). Zie docs/inzicht-gebruik.md. true: overzicht van gebruik en kosten",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Gebruik",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_USAGE_INSIGHTS_MONTHS",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Gebruik en kosten per maand (GovChat Admin → Gebruik). Zie docs/inzicht-gebruik.md. 12 (1 tot en met 36): hoe ver het overzicht terugkijkt",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Gebruik",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_USAGE_LITELLM_KEY",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Sleutel van LiteLLM die alleen de kosten mag lezen (rol proxy_admin_viewer). De migratie 20261218-gebruik-kostensleutel maakt hem aan. Leeg = het overzicht toont geen kosten. Gebruik hier nooit LITELLM_MASTER_KEY: die mag alles.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": true,
+      "alleenEnvReden": "Het adres van de gesprekkendatabase en de leessleutel voor LiteLLM zijn geheimen; die horen niet in de datamap. De migraties 20261217-inzicht-leesaccount en 20261218-gebruik-kostensleutel vullen ze.",
+      "onderdeel": "Overig"
     },
     {
       "naam": "GOVCHAT_UTILITY_API_TOKEN",
@@ -3747,6 +3916,19 @@
       "onderdeel": "Workflows (n8n)"
     },
     {
+      "naam": "N8N_METRICS",
+      "standaard": "",
+      "ingebouwd": "false",
+      "uitleg": "n8n heeft eigen metrics op :5678/metrics (alleen op het Docker-netwerk).",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Workflows (n8n)"
+    },
+    {
       "naam": "N8N_OPENAI_BRIDGE_BEARER_TOKEN",
       "standaard": "change_me_bridge_token",
       "ingebouwd": "",
@@ -3880,7 +4062,7 @@
       "naam": "N8N_ORCHESTRATOR_DEFAULT_TIMEZONE",
       "standaard": "Europe/Amsterdam",
       "ingebouwd": "",
-      "uitleg": "Procesdiagrammen en beslisbomen in de chat (zie docs/procesdiagrammen-in-de-chat.md). De chat tekent ze zelf uit aangeleverde stappen en pijlen; er wordt geen code uitgevoerd en er is geen externe dienst nodig. GovChat Admin → Orchestrator → Utility-tools gaat voor deze waarde.",
+      "uitleg": "Geldende wetten en regelingen opzoeken in het Basiswettenbestand (zie docs/wetten-opzoeken.md). Alleen de naam van de wet, het artikelnummer of het zoekwoord gaat naar zoekservice.overheid.nl en repository.officiele-overheidspublicaties.nl. Staat standaard uit; zet hem aan na de toets in docs/wetten-opzoeken.md. Het beheerpaneel gaat voor deze waarde.",
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
@@ -3985,6 +4167,19 @@
       "standaard": "true",
       "ingebouwd": "",
       "uitleg": "Utility-tool defaults: persisted admin choices override these values. Missing legacy fields inherit these defaults; keep JSON defaults image-only.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Assistent"
+    },
+    {
+      "naam": "N8N_ORCHESTRATOR_ENABLE_WETTEN",
+      "standaard": "false",
+      "ingebouwd": "",
+      "uitleg": "Geldende wetten en regelingen opzoeken in het Basiswettenbestand (zie docs/wetten-opzoeken.md). Alleen de naam van de wet, het artikelnummer of het zoekwoord gaat naar zoekservice.overheid.nl en repository.officiele-overheidspublicaties.nl. Staat standaard uit; zet hem aan na de toets in docs/wetten-opzoeken.md. Het beheerpaneel gaat voor deze waarde.",
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
@@ -6044,16 +6239,19 @@
         "pagina": "dashboard",
         "naam": "Overzicht",
         "groep": "",
-        "wat": "Startpagina met een tegel per onderdeel, en twee snelle instellingen: de standaardtaal van de microfoonknop en of de rondleiding en de controlevragen aan staan.",
+        "wat": "Startpagina met het inrichtingsoverzicht (per onderdeel ingesteld, nog standaard of bewust standaard gelaten), een tegel per onderdeel, en twee snelle instellingen: de standaardtaal van de microfoonknop en of de rondleiding en de controlevragen aan staan.",
         "documenten": [
+          "docs/beheerpaneel.md",
           "docs/speech-to-text-language.md",
           "docs/rondleiding.md"
         ],
         "bestanden": [
+          "admin-setup.json",
           "private/speech-language.json",
           "private/tour.json"
         ],
         "omgevingsvariabelen": [
+          "GOVCHAT_ADMIN_SETUP_ACCEPTED",
           "GOVCHAT_STT_DEFAULT_LANGUAGE",
           "GOVCHAT_TOUR_MODE",
           "GOVCHAT_TOUR_QUIZ"
@@ -6065,13 +6263,27 @@
         "pagina": "status",
         "naam": "Status",
         "groep": "",
-        "wat": "Of de chat, de taalmodellen, de workflows, de documentverwerking en de kennisbank bereikbaar zijn, en welke versie van GovChat-NL draait.",
+        "wat": "Of de chat, de taalmodellen, de workflows, de documentverwerking en de kennisbank bereikbaar zijn, en welke versie van GovChat-NL draait. Onder Eigen monitoring zet je de metrics voor Prometheus aan of uit.",
         "documenten": [
-          "docs/statuspagina.md"
+          "docs/statuspagina.md",
+          "docs/monitoring.md"
         ],
-        "bestanden": [],
-        "omgevingsvariabelen": [],
-        "alleenLezen": "Deze pagina toont alleen de toestand. De adressen die ze controleert, komen uit de omgevingsvariabelen van de onderdelen zelf."
+        "bestanden": [
+          "private/metrics-settings.json"
+        ],
+        "omgevingsvariabelen": [
+          "GOVCHAT_METRICS_ENABLED"
+        ],
+        "alleenEnv": [
+          {
+            "variabelen": [
+              "GOVCHAT_METRICS_TOKEN"
+            ],
+            "reden": "De sleutel waarmee de monitoring /metrics opvraagt, is een geheim; die hoort niet in de datamap."
+          }
+        ],
+        "terug": "Terug naar de serverinstellingen",
+        "direct": "Direct na opslaan."
       },
       {
         "pagina": "orchestrator-editor",
@@ -6110,6 +6322,7 @@
           "N8N_ORCHESTRATOR_ENABLE_TIME",
           "N8N_ORCHESTRATOR_ENABLE_CHART",
           "N8N_ORCHESTRATOR_ENABLE_DIAGRAM",
+          "N8N_ORCHESTRATOR_ENABLE_WETTEN",
           "N8N_DISABLED_WORKFLOWS"
         ],
         "alleenEnv": [
@@ -6476,6 +6689,61 @@
           "GOVCHAT_OFFICE_FILE_TTL_HOURS"
         ],
         "terug": "Terug naar serverinstellingen",
+        "direct": "Direct na opslaan."
+      },
+      {
+        "pagina": "waardering",
+        "naam": "Waardering",
+        "groep": "Inzicht",
+        "wat": "Hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per week en per model, app en hulpmiddel, met een markering bij elke wijziging aan de assistent. Alleen tellingen, zonder gespreksinhoud.",
+        "documenten": [
+          "docs/inzicht-waardering.md"
+        ],
+        "bestanden": [
+          "private/insights-settings.json"
+        ],
+        "omgevingsvariabelen": [
+          "GOVCHAT_FEEDBACK_INSIGHTS_ENABLED",
+          "GOVCHAT_INSIGHTS_MIN_GROUP",
+          "GOVCHAT_FEEDBACK_INSIGHTS_WEEKS"
+        ],
+        "alleenEnv": [
+          {
+            "variabelen": [
+              "GOVCHAT_INSIGHTS_MONGO_URI"
+            ],
+            "reden": "Het adres bevat het wachtwoord van het leesaccount voor de gesprekkendatabase. Dat hoort niet in de datamap; de migratie 20261217-inzicht-leesaccount vult het."
+          }
+        ],
+        "terug": "Terug naar de serverinstellingen",
+        "direct": "Direct na opslaan."
+      },
+      {
+        "pagina": "gebruik",
+        "naam": "Gebruik",
+        "groep": "Inzicht",
+        "wat": "Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en hulpmiddel, en tokens en geschatte kosten per model uit LiteLLM, te downloaden als CSV. Alleen totalen, zonder gespreksinhoud.",
+        "documenten": [
+          "docs/inzicht-gebruik.md"
+        ],
+        "bestanden": [
+          "private/insights-settings.json"
+        ],
+        "omgevingsvariabelen": [
+          "GOVCHAT_USAGE_INSIGHTS_ENABLED",
+          "GOVCHAT_USAGE_INSIGHTS_MONTHS",
+          "GOVCHAT_INSIGHTS_MIN_GROUP"
+        ],
+        "alleenEnv": [
+          {
+            "variabelen": [
+              "GOVCHAT_INSIGHTS_MONGO_URI",
+              "GOVCHAT_USAGE_LITELLM_KEY"
+            ],
+            "reden": "Het adres van de gesprekkendatabase en de leessleutel voor LiteLLM zijn geheimen; die horen niet in de datamap. De migraties 20261217-inzicht-leesaccount en 20261218-gebruik-kostensleutel vullen ze."
+          }
+        ],
+        "terug": "Terug naar de serverinstellingen",
         "direct": "Direct na opslaan."
       },
       {

@@ -88,11 +88,15 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Startscherm](./zo-ziet-het-eruit#het-startscherm) | Kiezen tussen de chat en de apps | Beschikbaar |
 | [Appmenu](./zo-ziet-het-eruit#het-appmenu) | Vanuit elk scherm naar een andere app | Beschikbaar |
 | [Modelkeuze](./zo-ziet-het-eruit#een-model-kiezen) | Kiezen tussen een snel, gebalanceerd of krachtig model | Beschikbaar |
-| [Rondleiding](./zo-ziet-het-eruit#rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Beschikbaar |
+| [Beheerpaneel](./beheer#het-beheerpaneel) | De assistent, apps, teksten, bronnen en toegang instellen zonder op de server te werken, met een overzicht van wat nog op de standaard staat | Beschikbaar |
+| [Handleiding](./handleiding-en-rondleiding#de-handleiding) | Een ingebouwde handleiding openen, doorzoeken en er vragen over stellen aan de assistent | Beschikbaar, optioneel |
+| [Rondleiding](./handleiding-en-rondleiding#de-rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Beschikbaar |
 | Toegang per app | Per app bepalen welke groepen hem zien | Beschikbaar |
 | [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Beschikbaar |
 | Referentiecode bij een fout | Bij een fout in de chat of een app een korte code zien om aan de helpdesk door te geven; de beheerder zoekt de fout ermee op | Ontwikkelversie |
-| Meer leren over AI | Na de rondleiding en in de handleiding links naar leeraanbod over AI, die de beheerder kiest | Ontwikkelversie |
+| [Wat is er nieuw](./handleiding-en-rondleiding#wat-is-er-nieuw) | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | In review |
+| [Vernieuwd startscherm](./handleiding-en-rondleiding#een-vernieuwd-startscherm) | Startscherm met begroeting, accountmenu, Wat is er nieuw en Wat de assistent kan | In review |
+| [Meer leren over AI](./handleiding-en-rondleiding#meer-leren-over-ai) | Na de rondleiding en in de handleiding links naar leeraanbod over AI, die de beheerder kiest | Ontwikkelversie |
 | [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Beschikbaar |
 | [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Beschikbaar |
 | [Instellingen vergelijken](./beheer#instellingen-vergelijken-tussen-servers) | Controleren of twee servers dezelfde instellingen hebben, bijvoorbeeld test en productie | Beschikbaar |
@@ -104,3 +108,6 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | Back-up en herstel | Met `make backup` en `make restore` een volledige back-up maken en terugzetten, met een hersteltest | Ontwikkelversie |
 | Inrichtingsoverzicht | Op het dashboard van het beheerpaneel zien welke onderdelen nog op de standaard staan, met een link naar de plek waar je ze instelt | Ontwikkelversie |
 | Instellingen importeren | Instellingen van de ene server op de andere zetten, met eerst een overzicht van wat verandert en een reservekopie | Ontwikkelversie |
+| [Waardering van antwoorden](../beheer/beheerpaneel#waardering) | Zien hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per model, app en hulpmiddel, zonder gespreksinhoud | Ontwikkelversie |
+| [Gebruik en kosten](../beheer/beheerpaneel#gebruik) | Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en de kosten per model, met CSV-export | Ontwikkelversie |
+| Monitoring | Meetgegevens in het Prometheus-formaat voor de eigen monitoring van de organisatie | Ontwikkelversie |
