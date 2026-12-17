@@ -95,4 +95,8 @@ Elke app heeft een eigen scherm voor één taak. Op de pagina's over de apps sta
 
 ## Het beheerpaneel
 
-Beheerders stellen GovChat-NL in via een eigen beheerpaneel. Schermafbeeldingen daarvan staan op de pagina [Beheer](./beheer).
+Beheerders stellen GovChat-NL in via een eigen beheerpaneel, GovChat Admin: de assistent, de apps, de handleiding en rondleiding, de bronnen en wie wat mag. Het overzicht laat zien welke onderdelen nog op de standaard staan.
+
+![Het overzicht van het beheerpaneel](/img/beheer/dashboard.png)
+
+**Status: Beschikbaar.** Lees meer op [Beheer](./beheer#het-beheerpaneel), of bekijk [elk scherm apart](../beheer/beheerpaneel).

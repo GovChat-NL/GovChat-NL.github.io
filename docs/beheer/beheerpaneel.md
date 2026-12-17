@@ -24,29 +24,36 @@ De schermafbeeldingen zijn gemaakt met een lege datamap en zonder draaiende stac
 
 ### Overzicht
 
-Startpagina met een tegel per onderdeel, en twee snelle instellingen: de standaardtaal van de microfoonknop en of de rondleiding en de controlevragen aan staan.
+Startpagina met het inrichtingsoverzicht (per onderdeel ingesteld, nog standaard of bewust standaard gelaten), een tegel per onderdeel, en twee snelle instellingen: de standaardtaal van de microfoonknop en of de rondleiding en de controlevragen aan staan.
 
 ![Het scherm Overzicht in GovChat Admin](/img/beheer/dashboard.png)
 
 | Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
 | --- | --- | --- |
+| GovChat Admin → Overzicht | `GOVCHAT_ADMIN_SETUP_ACCEPTED` | leeg (ingebouwde standaard) |
 | GovChat Admin → Overzicht | `GOVCHAT_STT_DEFAULT_LANGUAGE` | leeg (ingebouwde standaard) |
 | GovChat Admin → Overzicht | `GOVCHAT_TOUR_MODE` | leeg (ingebouwde standaard) |
 | GovChat Admin → Overzicht | `GOVCHAT_TOUR_QUIZ` | leeg (ingebouwde standaard) |
 
-**Bewaard in** `private/speech-language.json`, `private/tour.json` in de datamap. **Terug naar `.env`:** Terug naar standaard. **Werkt:** Na het herladen van de chatpagina.
+**Bewaard in** `admin-setup.json`, `private/speech-language.json`, `private/tour.json` in de datamap. **Terug naar `.env`:** Terug naar standaard. **Werkt:** Na het herladen van de chatpagina.
 
-Meer: [speech-to-text-language.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/speech-to-text-language.md), [rondleiding.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/rondleiding.md).
+Meer: [beheerpaneel.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/beheerpaneel.md), [speech-to-text-language.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/speech-to-text-language.md), [rondleiding.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/rondleiding.md).
 
 ### Status
 
-Of de chat, de taalmodellen, de workflows, de documentverwerking en de kennisbank bereikbaar zijn, en welke versie van GovChat-NL draait.
+Of de chat, de taalmodellen, de workflows, de documentverwerking en de kennisbank bereikbaar zijn, en welke versie van GovChat-NL draait. Onder Eigen monitoring zet je de metrics voor Prometheus aan of uit.
 
 ![Het scherm Status in GovChat Admin](/img/beheer/status.png)
 
-*Alleen lezen.* Deze pagina toont alleen de toestand. De adressen die ze controleert, komen uit de omgevingsvariabelen van de onderdelen zelf.
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Status | `GOVCHAT_METRICS_ENABLED` | leeg (ingebouwde standaard) |
 
-Meer: [statuspagina.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/statuspagina.md).
+**Alleen in `.env`:** `GOVCHAT_METRICS_TOKEN`. De sleutel waarmee de monitoring /metrics opvraagt, is een geheim; die hoort niet in de datamap.
+
+**Bewaard in** `private/metrics-settings.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
+
+Meer: [statuspagina.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/statuspagina.md), [monitoring.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/monitoring.md).
 
 ## Assistent
 
@@ -75,6 +82,7 @@ De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de mast
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_TIME` | `true` |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_CHART` | `true` |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_DIAGRAM` | `true` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_WETTEN` | `false` |
 | GovChat Admin → Assistent en modellen | `N8N_DISABLED_WORKFLOWS` | leeg (ingebouwde standaard) |
 
 **Alleen in `.env`:** `LITELLM_URL`, `LITELLM_API_KEY`. Adres en sleutel van de modelkoppeling zijn geheim of omgevingsspecifiek en staan nooit in het paneel.
@@ -342,6 +350,42 @@ Of de assistent Word, PowerPoint en Excel mag maken, met welke sjablonen, en hoe
 Meer: [office-documenten.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/office-documenten.md).
 
 ## Inzicht
+
+### Waardering
+
+Hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per week en per model, app en hulpmiddel, met een markering bij elke wijziging aan de assistent. Alleen tellingen, zonder gespreksinhoud.
+
+![Het scherm Waardering in GovChat Admin](/img/beheer/waardering.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_INSIGHTS_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Waardering | `GOVCHAT_INSIGHTS_MIN_GROUP` | leeg (ingebouwde standaard) |
+| GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_INSIGHTS_WEEKS` | leeg (ingebouwde standaard) |
+
+**Alleen in `.env`:** `GOVCHAT_INSIGHTS_MONGO_URI`. Het adres bevat het wachtwoord van het leesaccount voor de gesprekkendatabase. Dat hoort niet in de datamap; de migratie 20261217-inzicht-leesaccount vult het.
+
+**Bewaard in** `private/insights-settings.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
+
+Meer: [inzicht-waardering.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-waardering.md).
+
+### Gebruik
+
+Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en hulpmiddel, en tokens en geschatte kosten per model uit LiteLLM, te downloaden als CSV. Alleen totalen, zonder gespreksinhoud.
+
+![Het scherm Gebruik in GovChat Admin](/img/beheer/gebruik.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Gebruik | `GOVCHAT_USAGE_INSIGHTS_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Gebruik | `GOVCHAT_USAGE_INSIGHTS_MONTHS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Gebruik | `GOVCHAT_INSIGHTS_MIN_GROUP` | leeg (ingebouwde standaard) |
+
+**Alleen in `.env`:** `GOVCHAT_INSIGHTS_MONGO_URI`, `GOVCHAT_USAGE_LITELLM_KEY`. Het adres van de gesprekkendatabase en de leessleutel voor LiteLLM zijn geheimen; die horen niet in de datamap. De migraties 20261217-inzicht-leesaccount en 20261218-gebruik-kostensleutel vullen ze.
+
+**Bewaard in** `private/insights-settings.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
+
+Meer: [inzicht-gebruik.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-gebruik.md).
 
 ### Foutmeldingen
 
