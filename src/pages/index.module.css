@@ -500,12 +500,13 @@
   background: var(--ifm-background-color);
   color: inherit;
   text-decoration: none;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 .showcaseCard:hover {
   border-color: var(--ifm-color-primary);
-  box-shadow: 0 4px 20px rgba(21, 66, 115, 0.08);
+  box-shadow: 0 12px 32px rgba(21, 66, 115, 0.16);
+  transform: translateY(-4px);
   color: inherit;
   text-decoration: none;
 }
@@ -518,11 +519,27 @@
 }
 
 .showcaseImage {
+  transition: transform 0.4s ease;
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top left;
+}
+
+.showcaseCard:hover .showcaseImage {
+  transform: scale(1.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .showcaseCard,
+  .showcaseImage {
+    transition: none;
+  }
+  .showcaseCard:hover,
+  .showcaseCard:hover .showcaseImage {
+    transform: none;
+  }
 }
 
 .showcaseText {

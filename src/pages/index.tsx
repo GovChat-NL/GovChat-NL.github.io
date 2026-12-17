@@ -156,28 +156,10 @@ const showcase: ShowcaseItem[] = [
   {
     title: 'Documenten in de huisstijl',
     description:
-      'Laat een Word-document, presentatie of werkmap maken, in het sjabloon van de organisatie.',
+      'Laat een Word-document, presentatie of werkmap maken, in het sjabloon van de organisatie. Met watermerk als dat moet.',
     image: '/img/functies/office-word.png',
     alt: 'Voorbeeld van een Word-document in de chat',
     link: '/docs/functies/in-de-chat#word-powerpoint-en-excel-laten-maken',
-    status: 'Beschikbaar',
-  },
-  {
-    title: 'Vergaderingen notuleren',
-    description:
-      'Neem een vergadering op, lees de tekst mee en laat notulen en een actielijst maken.',
-    image: '/img/functies/transcriptie-notulen.png',
-    alt: 'Notulen in de app Transcriptie',
-    link: '/docs/apps/live-transcriptie',
-    status: 'Beschikbaar',
-  },
-  {
-    title: 'Vertalen met controle',
-    description:
-      'Vertaal een tekst of document. De app controleert getallen en beschermde woorden.',
-    image: '/img/functies/vertaler.png',
-    alt: 'Een vertaling met aandachtspunten',
-    link: '/docs/apps/vertaler',
     status: 'Beschikbaar',
   },
   {
@@ -190,12 +172,84 @@ const showcase: ShowcaseItem[] = [
     status: 'Beschikbaar',
   },
   {
+    title: 'Wetten opzoeken',
+    description:
+      'De assistent haalt de geldende tekst van een wetsartikel op, met link naar wetten.overheid.nl.',
+    image: '/img/functies/wat-is-er-nieuw-rondleiding.png',
+    alt: 'Wetten en regelingen opzoeken, met de voorbeeldvraag over artikel 5.1 van de Woo',
+    link: '/docs/functies/koppelingen#wet--en-regelgeving',
+    status: 'Ontwikkelversie',
+  },
+  {
+    title: 'Teksten in gewone taal',
+    description:
+      'De Versimpelaar herschrijft een tekst of document naar B1 of B2, en laat woorden staan die moeten blijven.',
+    image: '/img/functies/versimpelaar.png',
+    alt: 'Een tekst herschreven naar taalniveau B1 in de Versimpelaar',
+    link: '/docs/apps/versimpelaar',
+    status: 'Beschikbaar',
+  },
+  {
+    title: 'Vertalen met controle',
+    description:
+      'Vertaal een tekst of document. De app controleert getallen en beschermde woorden.',
+    image: '/img/functies/vertaler.png',
+    alt: 'Een vertaling met aandachtspunten',
+    link: '/docs/apps/vertaler',
+    status: 'Beschikbaar',
+  },
+  {
+    title: 'Vergaderingen notuleren',
+    description:
+      'Neem een vergadering op, lees de tekst mee en laat notulen en een actielijst maken.',
+    image: '/img/functies/transcriptie-notulen.png',
+    alt: 'Notulen in de app Transcriptie',
+    link: '/docs/apps/live-transcriptie',
+    status: 'Beschikbaar',
+  },
+  {
     title: 'Lakken voor de Woo',
     description:
-      'De app stelt voor wat gelakt moet worden; de behandelaar beslist per passage.',
+      'De app stelt voor wat gelakt moet worden; de behandelaar beslist per passage, en de app controleert het resultaat.',
     image: '/img/functies/anonimiseren-beoordelen.png',
     alt: 'Voorstellen beoordelen in de app Anonimiseren',
     link: '/docs/apps/anonimiseren',
+    status: 'Beschikbaar',
+  },
+  {
+    title: 'Beleid in vier stappen',
+    description:
+      'Het Beleidskompas helpt bij een beleidsafweging, van publiek belang tot de keuze van instrumenten.',
+    image: '/img/home/beleidskompas-kaart.png',
+    alt: 'De vier stappen van het Beleidskompas',
+    link: '/docs/apps/beleidskompas',
+    status: 'Beschikbaar',
+  },
+  {
+    title: 'Wegwijs in de chat',
+    description:
+      'Een ingebouwde handleiding en een rondleiding met controlevragen over werken met AI.',
+    image: '/img/functies/handleiding.png',
+    alt: 'De ingebouwde handleiding met de inhoudsopgave',
+    link: '/docs/functies/handleiding-en-rondleiding',
+    status: 'Beschikbaar',
+  },
+  {
+    title: 'Wat is er nieuw',
+    description:
+      'Na een update ziet iedereen de nieuwe functies die voor hem gelden, met een voorbeeld om te proberen.',
+    image: '/img/functies/startscherm-wat-is-er-nieuw.png',
+    alt: 'Wat is er nieuw op het startscherm, met twee nieuwe apps',
+    link: '/docs/functies/handleiding-en-rondleiding#wat-is-er-nieuw',
+    status: 'Ontwikkelversie',
+  },
+  {
+    title: 'Eén beheerpaneel',
+    description:
+      'Assistent, apps, teksten, bronnen en toegang instellen zonder op de server te werken. Het overzicht toont wat nog op de standaard staat.',
+    image: '/img/beheer/dashboard.png',
+    alt: 'Het overzicht van het beheerpaneel met het blok Inrichting',
+    link: '/docs/functies/beheer#het-beheerpaneel',
     status: 'Beschikbaar',
   },
 ];
