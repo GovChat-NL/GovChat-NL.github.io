@@ -48,6 +48,8 @@ De assistent zoekt de geldende tekst van Nederlandse wetten en regelingen op in 
 
 Het is geen juridisch advies, en gemeentelijke en provinciale verordeningen, rechtspraak en beleidsregels zitten er niet in. Naar buiten gaan alleen de naam van de regeling, het artikelnummer of zoekwoord en de datum, niet het gesprek. Technische uitleg: [wetten opzoeken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wetten-opzoeken.md).
 
+Met de **wettenindex** vindt de assistent ook artikelen als de gebruiker niet weet in welke wet iets staat, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?*. Een aparte dienst zet elke nacht de geldende tekst van alle wetten, rijkswetten en AMvB's per artikel in een zoekindex. De index wijst alleen aan welke artikelen passen; de tekst die de assistent aanhaalt, haalt hij daarna altijd live uit de officiële bron. De wettenindex staat standaard uit (Ontwikkelversie). Technische uitleg: [wettenindex](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wettenindex.md).
+
 ### CBS StatLine
 
 *Status: In review. Staat standaard uit.*
@@ -58,13 +60,13 @@ StatLine heeft ruim 6.000 tabellen. De assistent werkt daarom in stappen: tabel 
 
 ### PDOK
 
-*Status: In review. Staat standaard aan; de beheerder kan haar uitzetten.*
+*Status: Ontwikkelversie. Staat standaard aan; de beheerder kan haar uitzetten.*
 
 De assistent zoekt adressen, postcodes, gemeenten, wijken, buurten, waterschappen en kadastrale percelen op in de Locatieserver van PDOK, een openbare dienst van het Kadaster. Zo beantwoordt hij een vraag als "in welke gemeente, wijk en buurt ligt dit adres?" met gegevens uit de basisregistraties in plaats van uit het geheugen van het taalmodel.
 
 ### Officiële bekendmakingen
 
-*Status: In review. Staat standaard aan; de beheerder kan haar uitzetten.*
+*Status: Ontwikkelversie. Staat standaard aan; de beheerder kan haar uitzetten.*
 
 De assistent zoekt in de officiële bekendmakingen van de overheid: Gemeenteblad, Provinciaal blad, Waterschapsblad, Staatscourant, Staatsblad, Tractatenblad en de parlementaire stukken. Dat zijn gepubliceerde besluiten, vergunningen en regelingen. Voor de besluitvorming zelf, zoals vergaderstukken en moties, is er OpenBesluitvorming.
 
