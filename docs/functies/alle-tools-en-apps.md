@@ -10,7 +10,7 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 17 december 2026, 's ochtends.
+Deze pagina is bijgewerkt op 17 december 2026, 's avonds.
 
 ## Tools in de chat
 
@@ -32,9 +32,10 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Regionaal nieuws | De laatste berichten van L1 (Limburg) opvragen | Beschikbaar | |
 | OpenBesluitvorming | Raads- en Statenstukken van gemeenten, provincies en waterschappen doorzoeken, en cijfers over die stukken opvragen | Beschikbaar | [Koppelingen](./koppelingen#openbesluitvorming) |
 | Wet- en regelgeving | De geldende tekst van een wet of regeling opzoeken, met link naar wetten.overheid.nl | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
+| Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?* | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
 | CBS StatLine | Officiële cijfers opzoeken en doorgeven aan een grafiek of Excel | In review | [Koppelingen](./koppelingen#cbs-statline) |
-| Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | In review | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
-| PDOK | Adressen en gebieden opzoeken | In review | [Koppelingen](./koppelingen#pdok) |
+| Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | Ontwikkelversie | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
+| PDOK | Adressen en gebieden opzoeken | Ontwikkelversie | [Koppelingen](./koppelingen#pdok) |
 | Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | In review | [Koppelingen](./koppelingen#omgevingsloket-dso) |
 
 ### Bronnen van de eigen organisatie
@@ -54,7 +55,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Procesdiagrammen | Een beschreven proces of beslisboom laten tekenen | Beschikbaar | [Schermafbeelding](./in-de-chat#procesdiagrammen-en-beslisbomen) |
 | Word, PowerPoint en Excel | Een bestand laten maken in de huisstijl van de organisatie | Beschikbaar | [Schermafbeelding](./in-de-chat#word-powerpoint-en-excel-laten-maken) |
 | Watermerk op Word en PowerPoint | Een document of presentatie laten maken met een watermerk, zoals *Concept*. De beheerder kiest de standaardtekst en of het standaard aan staat | Ontwikkelversie | |
-| Geüploade Office-bestanden aanpassen | Een eigen Word-, Excel- of PowerPoint-bestand laten bewerken | In review | |
+| Geüploade Office-bestanden aanpassen | Een eigen Word-, Excel- of PowerPoint-bestand laten bewerken; de opmaak blijft staan en het origineel verandert niet | Ontwikkelversie | |
 | Versimpelaar | Een tekst in de chat herschrijven naar B1 of B2 | Beschikbaar | [Versimpelaar](../apps/versimpelaar) |
 | Afbeeldingen maken | Een illustratie laten maken van een beschrijving | Beschikbaar, optioneel | |
 
@@ -62,8 +63,8 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 
 | Onderdeel | Wat de medewerker ermee doet | Status |
 | --- | --- | --- |
-| Tools combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | In review |
-| Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | In review |
+| Tools combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | Ontwikkelversie |
+| Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | Ontwikkelversie |
 | Tekst meenemen | Een antwoord uit de chat meenemen naar de Versimpelaar of de Vertaler, of tekst uit een app naar de chat of een andere app | Beschikbaar |
 
 ## Apps
