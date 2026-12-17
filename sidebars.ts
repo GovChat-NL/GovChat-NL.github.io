@@ -21,6 +21,7 @@ const sidebars: SidebarsConfig = {
         'functies/zo-ziet-het-eruit',
         'functies/alle-tools-en-apps',
         'functies/in-de-chat',
+        'functies/modellen-kiezen',
         'functies/koppelingen',
         'functies/handleiding-en-rondleiding',
         'functies/beheer',
