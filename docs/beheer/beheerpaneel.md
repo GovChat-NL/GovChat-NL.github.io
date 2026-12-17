@@ -223,6 +223,22 @@ Meer: [beleidskompas.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/
 
 ## Toepassingen
 
+### Functionaliteiten
+
+Welke functionaliteiten aan staan, zoals de Versimpelaar, de Vertaler en Transcriptie. Staat er een uit, dan verdwijnt de app uit het menu, geeft de API 404 en biedt de assistent de tools niet meer aan. De pagina toont ook welke Compose-profielen de server daarvoor nodig heeft.
+
+![Het scherm Functionaliteiten in GovChat Admin](/img/beheer/functionaliteiten.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Functionaliteiten | `GOVCHAT_FUNCTIONALITEITEN` | leeg (ingebouwde standaard) |
+
+**Alleen in `.env`:** `COMPOSE_PROFILES`. Welke containers draaien, bepaalt Docker Compose bij het starten. Het paneel kan geen containers starten of stoppen; het toont welke profielen nodig zijn.
+
+**Bewaard in** `private/functionaliteiten.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Het app-menu en de API direct na opslaan; de workflows en tools van de assistent bij de volgende herlaad van n8n-bootstrap.
+
+Meer: [functionaliteiten.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/functionaliteiten.md), [kern-en-profielen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/kern-en-profielen.md).
+
 ### Transcriptie
 
 Bewaartermijn, standaardtaal, sjablonen, knippen bij stilte, de naam bij AI-uitwerkingen en de stukken bij een vergadering.
@@ -324,6 +340,23 @@ Of de assistent Word, PowerPoint en Excel mag maken, met welke sjablonen, en hoe
 **Bewaard in** `office-config.json` in de datamap. **Terug naar `.env`:** Terug naar serverinstellingen. **Werkt:** Direct na opslaan.
 
 Meer: [office-documenten.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/office-documenten.md).
+
+## Inzicht
+
+### Foutmeldingen
+
+Een fout terugvinden met de referentiecode die een gebruiker bij een melding noemt, de laatste fouten bekijken, en instellen of gebruikers de code zien en hoe lang het foutregister fouten bewaart.
+
+![Het scherm Foutmeldingen in GovChat Admin](/img/beheer/foutmeldingen.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Foutmeldingen | `GOVCHAT_ERROR_REFERENCE_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Foutmeldingen | `GOVCHAT_ERROR_REFERENCE_RETENTION_DAYS` | leeg (ingebouwde standaard) |
+
+**Bewaard in** `private/error-reference-settings.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan; in de chat na het herladen van de pagina.
+
+Meer: [referentiecodes.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/referentiecodes.md).
 
 ## Toegang en controle
 

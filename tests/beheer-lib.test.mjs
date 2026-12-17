@@ -99,3 +99,10 @@ test('de momentopname in de repository is volledig en de pagina is ermee in lijn
   const pagina = readFileSync('docs/beheer/beheerpaneel.md', 'utf8').trimEnd();
   assert.equal(pagina, paginaBeheerpaneel(gegevens).trimEnd(), 'Draai npm run beheer:sync opnieuw');
 });
+
+test('een scherm zonder schermafbeelding breekt de pagina niet', () => {
+  const gegevens = bouwGegevens({voorbeelden: [{bestand: '.env.example', tekst: VOORBEELD}], catalogus: CATALOGUS, ref: 'dev'});
+  const pagina = paginaBeheerpaneel({...gegevens, afbeeldingen: new Set()});
+  assert.doesNotMatch(pagina, /\/img\/beheer\/vertaler-editor\.png/);
+  assert.match(pagina, /Een schermafbeelding van dit scherm volgt\./);
+});

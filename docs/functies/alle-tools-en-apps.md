@@ -10,7 +10,7 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 16 december 2026, na de release van die dag.
+Deze pagina is bijgewerkt op 17 december 2026.
 
 ## Tools in de chat
 
@@ -52,6 +52,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Grafieken en kerncijfers | Cijfers laten tekenen als staaf-, lijn- of ringdiagram, met tabel en download | Beschikbaar | [Schermafbeelding](./in-de-chat#grafieken-en-kerncijfers) |
 | Procesdiagrammen | Een beschreven proces of beslisboom laten tekenen | Beschikbaar | [Schermafbeelding](./in-de-chat#procesdiagrammen-en-beslisbomen) |
 | Word, PowerPoint en Excel | Een bestand laten maken in de huisstijl van de organisatie | Beschikbaar | [Schermafbeelding](./in-de-chat#word-powerpoint-en-excel-laten-maken) |
+| Watermerk op Word en PowerPoint | Een document of presentatie laten maken met een watermerk, zoals *Concept*. De beheerder kiest de standaardtekst en of het standaard aan staat | Ontwikkelversie | |
 | Geüploade Office-bestanden aanpassen | Een eigen Word-, Excel- of PowerPoint-bestand laten bewerken | In review | |
 | Versimpelaar | Een tekst in de chat herschrijven naar B1 of B2 | Beschikbaar | [Versimpelaar](../apps/versimpelaar) |
 | Afbeeldingen maken | Een illustratie laten maken van een beschrijving | Beschikbaar, optioneel | |
@@ -89,6 +90,14 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Rondleiding](./zo-ziet-het-eruit#rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Beschikbaar |
 | Toegang per app | Per app bepalen welke groepen hem zien | Beschikbaar |
 | [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Beschikbaar |
+| Referentiecode bij een fout | Bij een fout in de chat of een app een korte code zien om aan de helpdesk door te geven; de beheerder zoekt de fout ermee op | Ontwikkelversie |
+| Meer leren over AI | Na de rondleiding en in de handleiding links naar leeraanbod over AI, die de beheerder kiest | Ontwikkelversie |
 | [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Beschikbaar |
 | [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Beschikbaar |
 | [Instellingen vergelijken](./beheer#instellingen-vergelijken-tussen-servers) | Controleren of twee servers dezelfde instellingen hebben, bijvoorbeeld test en productie | Beschikbaar |
+| [Functionaliteiten aan- en uitzetten](../beheer/beheerpaneel#functionaliteiten) | Een app of hulpmiddel met één schakelaar helemaal aan of uit zetten: knop, tool en API verdwijnen samen | Ontwikkelversie |
+| [Foutmeldingen opzoeken](../beheer/beheerpaneel#foutmeldingen) | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft | Ontwikkelversie |
+| [Beheerders en rollen](../beheer/beheerpaneel#beheerders-en-rollen) | Inloggen in het beheerpaneel met het eigen organisatieaccount, met vier rollen van volledig beheer tot alleen lezen | Ontwikkelversie |
+| [AVG-verzoeken](../beheer/beheerpaneel#avg-verzoeken) | Alle gegevens van één medewerker exporteren of verwijderen, bij een inzage- of verwijderverzoek | Ontwikkelversie |
+| Voorgestelde openbare bronnen | Met één klik een gecontroleerde openbare bron aan de overheidscrawler toevoegen, te beginnen met het Algoritmekader | Ontwikkelversie |
+| Back-up en herstel | Met `make backup` en `make restore` een volledige back-up maken en terugzetten, met een hersteltest | Ontwikkelversie |
