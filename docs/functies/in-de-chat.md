@@ -18,7 +18,7 @@ Gebruikers kiezen tussen drie modellen: **Luna** (snel en zuinig), **Terra** (ge
 
 ![De modelkiezer met Luna, Terra en Sol](/img/functies/modelkeuze.png)
 
-Technische uitleg: [modelkeuze](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md).
+Welk model je kiest en waar je live vergelijkingen vindt: [modellen kiezen](./modellen-kiezen). Technische uitleg: [modelkeuze](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md).
 
 ## Grafieken en kerncijfers
 

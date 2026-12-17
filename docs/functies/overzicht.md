@@ -30,7 +30,7 @@ De assistent beantwoordt vragen en kan daarbij hulpmiddelen inzetten. Lees meer 
 
 | Functie | Wat de gebruiker ermee doet | Status |
 | --- | --- | --- |
-| Modelkeuze | Kiezen tussen drie modellen: snel, gebalanceerd of krachtig | Beschikbaar |
+| Modelkeuze | Kiezen tussen drie modellen: snel, gebalanceerd of krachtig. Zie [modellen kiezen](./modellen-kiezen) | Beschikbaar |
 | Grafieken en kerncijfers | Cijfers laten tekenen als grafiek, met tabel en download | Beschikbaar |
 | Procesdiagrammen en beslisbomen | Een beschreven proces laten tekenen | Beschikbaar |
 | Word, PowerPoint en Excel | Een bestand laten maken, in de eigen huisstijl | Beschikbaar |

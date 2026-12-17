@@ -21,7 +21,7 @@ De meeste functies zitten in de huidige versie; een deel wordt nog nagekeken. Bi
 ## Wat heb je nodig?
 
 - **Een server of cloudomgeving** waarop Docker draait, en iemand die die beheert.
-- **Een taalmodel bij een aanbieder naar keuze.** GovChat-NL levert zelf geen taalmodel. De organisatie sluit er een aan en maakt daarover eigen afspraken met de aanbieder.
+- **Een taalmodel bij een aanbieder naar keuze.** GovChat-NL levert zelf geen taalmodel. De organisatie sluit er een aan en maakt daarover eigen afspraken met de aanbieder. Hoe je een model kiest, ook tussen open en gesloten modellen, staat bij [modellen kiezen](./modellen-kiezen).
 - **Een manier om aan te melden.** Medewerkers melden aan met hun bestaande account via Microsoft Entra ID.
 - **Een functioneel beheerder** die bepaalt welke functies aan staan, de handleiding aanpast en vragen van gebruikers opvangt.
 - **Een eigen beoordeling van privacy en beveiliging**, zoals een DPIA. Zie hieronder.
