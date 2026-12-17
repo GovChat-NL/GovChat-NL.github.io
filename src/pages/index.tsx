@@ -1,5 +1,4 @@
 import type {ReactNode} from 'react';
-import {useEffect, useRef} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
@@ -92,15 +91,15 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Flexibele Architectuur',
+    title: 'Bestaande open source',
     Icon: IconBlocks,
-    description: 'LibreChat als front-end, n8n voor agents en workflows, met LiteLLM voor providerkeuze en live tool-calling via de GovChat-bridge.',
+    description: 'Gebouwd op bewezen open-source onderdelen: LibreChat voor de chat, n8n voor de hulpmiddelen en LiteLLM voor de verbinding met taalmodellen.',
     link: '/docs/architectuur/librechat',
   },
   {
-    title: 'Digitaal Autonoom',
+    title: 'In eigen beheer',
     Icon: IconShield,
-    description: 'Volledig in eigen beheer, vrij van big tech. Privacy-first met SSO-integratie via Microsoft Entra ID.',
+    description: 'Draait in de eigen omgeving van de organisatie. Je kiest zelf de aanbieder van het taalmodel, ook een eigen model. Medewerkers melden aan met hun bestaande account.',
     link: '/docs/architectuur/infrastructuur',
   },
   {
@@ -112,25 +111,25 @@ const FeatureList: FeatureItem[] = [
   {
     title: 'AI-geletterdheid',
     Icon: IconBook,
-    description: 'Ingebouwde handleiding conform de AI-verordening. Medewerkers leren verantwoord met AI werken.',
-    link: '/docs/ai-geletterdheid',
+    description: 'Een ingebouwde handleiding en een rondleiding met controlevragen helpen medewerkers verantwoord met AI te werken, zoals de AI-verordening vraagt.',
+    link: '/docs/functies/handleiding-en-rondleiding',
   },
   {
     title: 'Apps voor één taak',
     Icon: IconGrid,
-    description: 'Versimpelaar, Transcriptie, Vertaler en Anonimiseren: eigen apps naast de chat, elk met controle door de gebruiker.',
+    description: 'Versimpelaar, Transcriptie, Vertaler, Anonimiseren en Beleidskompas: eigen apps naast de chat, waarin de medewerker zelf het resultaat controleert.',
     link: '/docs/apps/overzicht',
   },
   {
-    title: 'Documentatie',
+    title: 'Voor beheerders',
     Icon: IconDocument,
-    description: 'Ontdek de volledige documentatie over architectuur, configuratie, beschikbare apps en handleidingen.',
-    link: '/docs/intro',
+    description: 'Een beheerpaneel voor de dagelijkse instellingen, en documentatie over installatie, alle omgevingsvariabelen en bijwerken.',
+    link: '/docs/functies/beheer',
   },
   {
-    title: 'Snelle Start',
-    Icon: IconGrid,
-    description: 'Start de standaard LibreChat-stack met Docker Compose en automatisch geïmporteerde n8n-workflows.',
+    title: 'Snel uitproberen',
+    Icon: IconBook,
+    description: 'Start GovChat-NL op één server met Docker Compose, met de hulpmiddelen en apps meteen klaar.',
     link: '/docs/handleidingen/librechat-pre-release',
   },
 ];
@@ -208,7 +207,8 @@ const showcase: ShowcaseItem[] = [
 function HomepageHero() {
   const {siteConfig} = useDocusaurusContext();
   const logoUrl = useBaseUrl('/img/govchat-logo.png');
-  const screenshotUrl = useBaseUrl('/img/rondleiding/chat-rekenmachine.png');
+  const startUrl = useBaseUrl('/img/home/startscherm.png');
+  const chatUrl = useBaseUrl('/img/home/chat.png');
   return (
     <header className={styles.hero}>
       <div className={clsx('container', styles.heroGrid)}>
@@ -218,24 +218,39 @@ function HomepageHero() {
             {siteConfig.title}
           </Heading>
           <p className={styles.heroSubtitle}>{siteConfig.tagline}</p>
+          <p className={styles.heroLead}>
+            Een AI-assistent en apps voor één taak, zoals vertalen, notuleren
+            en lakken, in de eigen omgeving van de organisatie.
+          </p>
           <div className={styles.heroButtons}>
-            <Link className={styles.heroCta} to="/docs/intro">
-              Aan de slag
+            <Link className={styles.heroCta} to="/docs/functies/zo-ziet-het-eruit">
+              Bekijk wat het kan
             </Link>
-            <Link
-              className={styles.heroCtaOutline}
-              to="https://github.com/GovChat-NL/GovChat-NL">
-              Bekijk op GitHub
+            <Link className={styles.heroCtaOutline} to="/docs/functies/voor-beslissers">
+              Voor wie beslist
             </Link>
+
           </div>
+          <p className={styles.heroSmall}>
+            Open source, op{' '}
+            <Link to="https://github.com/GovChat-NL/GovChat-NL">GitHub</Link>.
+          </p>
         </div>
-        <div className={styles.heroImageWrapper}>
+        <figure className={styles.heroShots}>
           <img
-            src={screenshotUrl}
-            alt="De chat van GovChat-NL met een rekenvoorbeeld"
-            className={styles.heroImage}
+            src={startUrl}
+            alt="Het startscherm van GovChat-NL met een vraagveld en de apps"
+            className={styles.heroShotMain}
           />
-        </div>
+          <img
+            src={chatUrl}
+            alt="De chat van GovChat-NL met een rekenvoorbeeld"
+            className={styles.heroShotSide}
+          />
+          <figcaption className={styles.heroCaption}>
+            Het startscherm, en de chat ernaast. Gemaakt met verzonnen gegevens.
+          </figcaption>
+        </figure>
       </div>
       <div className={styles.heroWave}>
         <svg
@@ -288,9 +303,9 @@ function WhySection() {
           </Heading>
           <p className={styles.sectionSubtitle}>
             Een open-source AI-platform, ontwikkeld voor en{' '}
-            <strong>door</strong> Nederlandse overheidsorganisaties. Van
-            chatbots tot gespecialiseerde AI-toepassingen — laagdrempelig
-            inzetbaar binnen jouw organisatie.
+            <strong>door</strong> Nederlandse overheidsorganisaties. Van een
+            chat tot apps voor één taak, en in te zetten binnen de eigen
+            organisatie.
           </p>
         </div>
         <div
@@ -374,59 +389,6 @@ function ShowcaseSection() {
           {' · '}
           <Link to="/docs/visie/roadmap">Bekijk de roadmap</Link>
         </p>
-      </div>
-    </section>
-  );
-}
-
-/* -----------------------------------------------------------------------
-   Section 4 — Demo video met context
-   ----------------------------------------------------------------------- */
-
-function DemoSection() {
-  const {ref, isInView} = useInView();
-  const videoUrl = useBaseUrl('/video/gaims-demo.mp4');
-  const videoRef = useRef<HTMLVideoElement>(null);
-  // Wie "minder beweging" heeft ingesteld, krijgt de video stilstaand te zien.
-  useEffect(() => {
-    const video = videoRef.current;
-    if (video && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      video.pause();
-    }
-  }, []);
-  return (
-    <section className={styles.demoSection} ref={ref}>
-      <div className="container">
-        <div
-          className={clsx(
-            styles.demoGrid,
-            styles.fadeInUp,
-            isInView && styles.visible,
-          )}>
-          <div className={styles.demoText}>
-            <Heading as="h2" className={styles.sectionTitle}>
-              GovChat-NL in actie
-            </Heading>
-            <p className={styles.sectionSubtitle}>
-              Bekijk hoe de chat-interface en App Launcher werken bij
-              overheidsorganisaties. Van tekstvereenvoudiging tot
-              beleidsvergelijking — alles in één platform.
-            </p>
-          </div>
-          <div className={styles.demoVideoWrapper}>
-            <video
-              ref={videoRef}
-              className={styles.demoVideo}
-              aria-label="Demonstratie van GovChat-NL: de chat en de appkiezer, zonder geluid"
-              autoPlay
-              controls
-              loop
-              muted
-              playsInline>
-              <source src={videoUrl} type="video/mp4" />
-            </video>
-          </div>
-        </div>
       </div>
     </section>
   );
@@ -526,7 +488,6 @@ export default function Home(): ReactNode {
       <main>
         <WhySection />
         <ShowcaseSection />
-        <DemoSection />
         <LegoConceptSection />
       </main>
     </Layout>

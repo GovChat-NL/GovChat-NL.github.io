@@ -5,20 +5,7 @@ slug: /intro
 
 # Welkom bij GovChat-NL
 
-**GovChat-NL** is een open-source AI-platform voor Nederlandse overheden. De standaardstack gebruikt **LibreChat** als webinterface, **n8n** voor workflow- en agentorkestratie en een OpenAI-compatibele GovChat-bridge voor streaming en live tool-calling. Docker Compose verbindt de onderdelen en importeert de meegeleverde workflows.
-
-:::important[Stuurgroepbesluit]
-Op **13 oktober 2026** is besloten LibreChat de standaard GovChat-NL-stack te maken. Het quorum was 5 van de 8 leden; de motie is aangenomen met 5 van de 5 uitgebrachte stemmen. De voormalige OpenWebUI-implementatie is legacy en staat in [de legacy-repository](https://github.com/GovChat-NL/GovChat-NL-legacy).
-:::
-
-## Waarom GovChat-NL?
-
-- **LibreChat als standaardinterface** — gesprekken, modellen, bestanden en agents vanuit één front-end
-- **Workflow-orkestratie met n8n** — Compose importeert GovChat-workflows bij het opstarten
-- **Live tool-calling** — n8n-toolstarts, voortgang en resultaten verschijnen als native LibreChat-toolkaarten
-- **Providerkeuze** — LiteLLM biedt een OpenAI-compatibele gateway naar geconfigureerde modelproviders
-- **Zelf te beheren** — componenten, configuratie en gegevens zijn inzichtelijk en deploybaar met Docker Compose
-- **Overheidsgerichte ontwikkeling** — gedeelde basis om samen met overheden door te ontwikkelen
+GovChat-NL is een open-source AI-platform voor Nederlandse overheden. Medewerkers stellen vragen aan een AI-assistent, laten teksten schrijven of samenvatten en gebruiken apps voor één taak, zoals vertalen, notuleren of lakken voor de Woo. De organisatie installeert en beheert het zelf, in de eigen omgeving, en kiest zelf welk taalmodel ze gebruikt.
 
 ## Wat kun je ermee?
 
@@ -32,6 +19,13 @@ Op **13 oktober 2026** is besloten LibreChat de standaard GovChat-NL-stack te ma
 - [Beheer](functies/beheer) — wat een beheerder instelt en waar
 - [Roadmap](visie/roadmap) — waar de community nu aan werkt
 
+## Waarom GovChat-NL?
+
+- **In eigen beheer.** Gesprekken, documenten en instellingen staan in de omgeving van de organisatie. De organisatie kiest de aanbieder van het taalmodel, of draait een eigen model.
+- **Gebouwd op bestaande open source.** LibreChat voor de chat, n8n voor de hulpmiddelen van de assistent en LiteLLM voor de verbinding met taalmodellen. Wat GovChat-NL toevoegt, staat open op GitHub.
+- **Voor en door overheden.** Gemeenten, provincies en andere overheden ontwikkelen het samen door en delen wat ze bouwen.
+- **Te toetsen voor het aangaat.** De afspraak is dat nieuwe functies standaard uit staan, zodat de organisatie ze eerst kan beoordelen op privacy en beveiliging.
+
 ## Aan de slag
 
 - [Architectuur en componenten](architectuur/librechat) — services, gegevensstromen en grenzen
@@ -41,3 +35,11 @@ Op **13 oktober 2026** is besloten LibreChat de standaard GovChat-NL-stack te ma
 - [Live tool-calling](architectuur/live-tool-calling) — bridge-events als native LibreChat-toolkaarten
 - [Beveiliging en deployment](handleidingen/deployment/overzicht) — productieoverwegingen en beheer
 - [GitHub-broncode](https://github.com/GovChat-NL/GovChat-NL) — huidige hoofdrepository
+
+## Techniek in het kort
+
+De standaardinstallatie gebruikt **LibreChat** als webinterface, **n8n** voor de orkestratie van de assistent en zijn hulpmiddelen, en een OpenAI-compatibele GovChat-bridge voor streaming en live tool-calling. Docker Compose verbindt de onderdelen en importeert de meegeleverde workflows.
+
+:::note[Stuurgroepbesluit]
+Op **13 oktober 2026** is besloten LibreChat de standaard GovChat-NL-stack te maken. Het quorum was 5 van de 8 leden; de motie is aangenomen met 5 van de 5 uitgebrachte stemmen. De voormalige OpenWebUI-implementatie staat in [de legacy-repository](https://github.com/GovChat-NL/GovChat-NL-legacy).
+:::
