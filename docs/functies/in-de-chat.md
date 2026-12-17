@@ -89,6 +89,20 @@ Een gebruiker voegt een PDF of een ander document toe aan een bericht en stelt e
 
 Technische uitleg: [documenten in de chat](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/chat-document-context.md).
 
+### Gescande documenten
+
+Een scan heeft geen tekstlaag. Standaard leest Tesseract zo'n pagina op de eigen server (tekstherkenning of OCR). Dat gaat goed bij nette, rechte scans van getypte tekst, maar minder bij vage kopieën, tabellen, stempels en handschrift. De beheerder kan daarom een OCR-model via LiteLLM aansluiten, zoals Azure Document Intelligence of Mistral OCR. Tesseract blijft dan de terugval. Dit staat standaard uit, want een document met scans verlaat dan de eigen server. Het geldt ook voor uploads in de Versimpelaar, de Vertaler en bij Transcriptie.
+
+Om de kwaliteit van OCR-modellen te vergelijken zijn er openbare benchmarks:
+
+- [OmniDocBench](https://github.com/opendatalab/OmniDocBench): de meest gebruikte benchmark voor het lezen van documenten, met tekst, tabellen, formules en leesvolgorde. Scores per model staan onder meer op [llm-stats](https://llm-stats.com/benchmarks/omnidocbench).
+- [IDP Leaderboard](https://benchmarking.nanonets.com/): zet OCR- en visionmodellen naast elkaar op meerdere benchmarks, waaronder OmniDocBench en olmOCR-Bench.
+- [olmOCR-Bench](https://github.com/allenai/olmocr): gericht op lastige PDF's, zoals oude scans, kleine letters en tabellen.
+
+Geen van deze benchmarks test op Nederlandse overheidsdocumenten. Een kleine eigen testset met scans die typisch zijn voor je organisatie, zonder persoonsgegevens, zegt uiteindelijk het meest.
+
+Technische uitleg: [tekstherkenning in documentuploads](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/tekstherkenning.md).
+
 ## Kleine hulpmiddelen
 
 *Status: Beschikbaar.*
