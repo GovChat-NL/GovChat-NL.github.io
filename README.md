@@ -55,3 +55,9 @@ Berichten staan in `nieuws/`, als Markdown met de datum voorin de bestandsnaam. 
 ## Wie gebruikt GovChat-NL
 
 De pagina leest `src/data/gebruikers.json`. Zet een organisatie er alleen in na een issue met het formulier *Mijn organisatie op de gebruikerspagina*, en vul bij `toestemming` de link naar dat issue in. `npm test` weigert een regel zonder die link, met onbekende velden of met een e-mailadres.
+
+## Deelkaarten
+
+Deel je een link naar deze website in Teams, WhatsApp of LinkedIn, dan toont de app een afbeelding van de pagina. Die afbeelding maakt de plugin [`plugins/deelkaarten`](plugins/deelkaarten) bij elke build: een kaart van 1200 × 630 pixels met het logo, het onderdeel van de site, de paginatitel en de omschrijving uit de frontmatter (`description`). De kaarten komen in `build/img/deelkaarten/` en de plugin zet ze in `og:image` en `twitter:image` van elke pagina. Een betere omschrijving in de frontmatter geeft dus ook een betere kaart. `static/img/deelkaart.png` is de kaart voor pagina's zonder eigen kaart.
+
+Het lettertype is Inter, onder de SIL Open Font License (zie `plugins/deelkaarten/fonts/OFL.txt`).
