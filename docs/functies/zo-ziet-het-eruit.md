@@ -27,9 +27,9 @@ Medewerkers loggen in met hun eigen account van de organisatie, bijvoorbeeld via
 
 ## Het startscherm
 
-Na het inloggen ziet de medewerker het startscherm. Hij typt meteen een vraag in het vraagveld, kiest een van de voorbeelden eronder, of opent een app. Werk dat hij eerder in een app deed, zoals een vertaling of een transcriptie, staat onder *Verder waar je was*. De beheerder bepaalt welke apps hier staan.
+Na het inloggen ziet de medewerker het startscherm, met het logo van de organisatie, een begroeting en rechtsboven zijn account. Hij typt meteen een vraag in het vraagveld of opent een app. Een knop onder de titel en het blok **Wat is er nieuw** laten zien welke functies er sinds zijn vorige bezoek bij zijn gekomen. Werk dat hij eerder in een app deed, zoals een vertaling of een transcriptie, staat onder *Verder waar je was*. De beheerder bepaalt welke apps hier staan.
 
-![Het startscherm met het vraagveld, voorbeeldvragen en de apps](/img/rondleiding/startscherm.png)
+![Het startscherm met begroeting, vraagveld, apps en het blok Wat is er nieuw](/img/rondleiding/startscherm.png)
 
 <details>
 <summary>Het startscherm in het donkere thema</summary>

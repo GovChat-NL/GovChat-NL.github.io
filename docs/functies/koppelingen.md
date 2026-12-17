@@ -42,17 +42,17 @@ Technische uitleg: [OpenBesluitvorming](https://github.com/GovChat-NL/GovChat-NL
 
 ### Wet- en regelgeving
 
-*Status: Ontwikkelversie. Staat standaard uit.*
+*Status: Beschikbaar. Staat standaard uit.*
 
 De assistent zoekt de geldende tekst van Nederlandse wetten en regelingen op in het Basiswettenbestand, dezelfde bron als wetten.overheid.nl. Een medewerker vraagt bijvoorbeeld *Wat zegt artikel 5.1 van de Woo?* of *Welke artikelen van de Omgevingswet gaan over participatie?*. Het antwoord bevat de letterlijke tekst, een link naar het artikel op wetten.overheid.nl en de datum vanaf wanneer die tekst geldt. Op verzoek zoekt de assistent ook de tekst op een eerdere datum op.
 
 Het is geen juridisch advies, en gemeentelijke en provinciale verordeningen, rechtspraak en beleidsregels zitten er niet in. Naar buiten gaan alleen de naam van de regeling, het artikelnummer of zoekwoord en de datum, niet het gesprek. Technische uitleg: [wetten opzoeken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wetten-opzoeken.md).
 
-Met de **wettenindex** vindt de assistent ook artikelen als de gebruiker niet weet in welke wet iets staat, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?*. Een aparte dienst zet elke nacht de geldende tekst van alle wetten, rijkswetten en AMvB's per artikel in een zoekindex. De index wijst alleen aan welke artikelen passen; de tekst die de assistent aanhaalt, haalt hij daarna altijd live uit de officiële bron. De wettenindex staat standaard uit (Ontwikkelversie). Technische uitleg: [wettenindex](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wettenindex.md).
+Met de **wettenindex** vindt de assistent ook artikelen als de gebruiker niet weet in welke wet iets staat, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?*. Een aparte dienst zet elke nacht de geldende tekst van alle wetten, rijkswetten en AMvB's per artikel in een zoekindex. De index wijst alleen aan welke artikelen passen; de tekst die de assistent aanhaalt, haalt hij daarna altijd live uit de officiële bron. De wettenindex staat standaard uit. Technische uitleg: [wettenindex](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wettenindex.md).
 
 ### CBS StatLine
 
-*Status: In review. Staat standaard uit.*
+*Status: Ontwikkelversie. Staat standaard uit.*
 
 De assistent zoekt officiële cijfers op in StatLine, de open databank van het Centraal Bureau voor de Statistiek. Een medewerker vraagt bijvoorbeeld hoeveel inwoners een gemeente heeft of hoe de woningprijzen in de provincie zich ontwikkelen. De assistent zoekt de passende tabel, haalt alleen de gevraagde cijfers op en noemt de tabel als bron.
 
@@ -72,7 +72,7 @@ De assistent zoekt in de officiële bekendmakingen van de overheid: Gemeenteblad
 
 ### Omgevingsloket (DSO)
 
-*Status: In review. Staat standaard uit.*
+*Status: Ontwikkelversie. Staat standaard uit.*
 
 De assistent zoekt omgevingsdocumenten op in het Omgevingsloket: omgevingsvisies, omgevingsverordeningen en omgevingsplannen, op naam, bestuurslaag of adres. Het antwoord bevat de titel, de organisatie, de status en een link naar de officiële publicatie. De organisatie heeft hiervoor een gratis API-sleutel van het DSO nodig.
 

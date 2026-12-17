@@ -25,13 +25,13 @@ Adressen en sleutels van de taalmodellen en de achterliggende diensten staan all
 
 ## Het beheerpaneel
 
-*Status: Beschikbaar. Schermen met (O) zijn een ontwikkelversie.*
+*Status: Beschikbaar.*
 
 GovChat Admin is het beheerpaneel van GovChat-NL. Hier stelt een functioneel beheerder de organisatie in zonder op de server te hoeven werken: de assistent, de apps, de teksten voor gebruikers, de bronnen, en wie wat mag. Elke wijziging komt in het wijzigingslogboek. Alle schermen met hun instellingen staan op [het beheerpaneel, scherm voor scherm](../beheer/beheerpaneel).
 
 ![Het overzicht van het beheerpaneel met het blok Inrichting](/img/beheer/dashboard.png)
 
-Het paneel begint met een **overzicht**. Bovenaan staat het blok **Inrichting** (O): per onderdeel, zoals de naam van de assistent, de handleiding en de rondleiding, zie je of het al is ingesteld of nog op de standaard staat, met een link naar de pagina waar je het regelt. Zo loop je voor de livegang na wat je organisatie nog moet invullen.
+Het paneel begint met een **overzicht**. Bovenaan staat het blok **Inrichting**: per onderdeel, zoals de naam van de assistent, de handleiding en de rondleiding, zie je of het al is ingesteld of nog op de standaard staat, met een link naar de pagina waar je het regelt. Zo loop je voor de livegang na wat je organisatie nog moet invullen.
 
 Elke pagina heeft dezelfde zijbalk:
 
@@ -44,19 +44,19 @@ Elke pagina heeft dezelfde zijbalk:
 | Voor gebruikers | Rondleiding | De teksten van de [rondleiding](./handleiding-en-rondleiding#de-rondleiding-voor-nieuwe-gebruikers) en de controlevragen |
 | Voor gebruikers | Mededeling | Een korte mededeling boven de chat en de apps |
 | Kennis en bronnen | Documenten | De kennisbank en de bronnen in de chat |
-| Kennis en bronnen | Overheidscrawler | Welke openbare overheidswebsites worden ingelezen, met voorgestelde bronnen (O) |
+| Kennis en bronnen | Overheidscrawler | Welke openbare overheidswebsites worden ingelezen, met voorgestelde bronnen |
 | Kennis en bronnen | Ingesthistorie | Wat er 's nachts aan bronnen is verwerkt |
 | Kennis en bronnen | Beleidskompas | Stappen, documenten, versies en publicatie |
-| Toepassingen | Functionaliteiten (O) | Een app of hulpmiddel met één schakelaar helemaal aan of uit |
+| Toepassingen | Functionaliteiten | Een app of hulpmiddel met één schakelaar helemaal aan of uit |
 | Toepassingen | Transcriptie, Vertaler, Anonimiseren, Office-documenten | De instellingen per app, zoals bewaartermijnen, talen en sjablonen |
-| Inzicht | Waardering en Gebruik (O) | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel |
-| Inzicht | Foutmeldingen (O) | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft |
+| Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel |
+| Inzicht | Foutmeldingen | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft |
 | Toegang en controle | Toegang tot apps | Per app welke groepen of gebruikers hem mogen gebruiken |
-| Toegang en controle | Beheerders en rollen (O) | Welke groepen welke beheerrol krijgen |
-| Toegang en controle | AVG-verzoeken (O) | Alle gegevens van één medewerker exporteren of verwijderen |
+| Toegang en controle | Beheerders en rollen | Welke groepen welke beheerrol krijgen |
+| Toegang en controle | AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen |
 | Toegang en controle | Wijzigingslogboek | Aanmeldingen en elke wijziging in het paneel |
 
-Het paneel is alleen bereikbaar voor beheerders en staat los van de chat. In de huidige versie meldt een beheerder zich aan met één beheerderswachtwoord. In de ontwikkelversie kan dat ook met het eigen account van de organisatie, met vier rollen: volledig beheer, teksten en mededelingen, apps en toegang, en alleen lezen. Een beheerder ziet dan alleen de pagina's die bij zijn rol horen.
+Het paneel is alleen bereikbaar voor beheerders en staat los van de chat. Een beheerder meldt zich aan met één beheerderswachtwoord, of met het eigen account van de organisatie, met vier rollen: volledig beheer, teksten en mededelingen, apps en toegang, en alleen lezen. Een beheerder ziet dan alleen de pagina's die bij zijn rol horen.
 
 ## Mededelingen aan gebruikers
 

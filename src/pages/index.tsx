@@ -178,7 +178,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/wat-is-er-nieuw-rondleiding.png',
     alt: 'Wetten en regelingen opzoeken, met de voorbeeldvraag over artikel 5.1 van de Woo',
     link: '/docs/functies/koppelingen#wet--en-regelgeving',
-    status: 'Ontwikkelversie',
+    status: 'Beschikbaar',
   },
   {
     title: 'Teksten in gewone taal',
@@ -241,7 +241,7 @@ const showcase: ShowcaseItem[] = [
     image: '/img/functies/startscherm-wat-is-er-nieuw.png',
     alt: 'Wat is er nieuw op het startscherm, met twee nieuwe apps',
     link: '/docs/functies/handleiding-en-rondleiding#wat-is-er-nieuw',
-    status: 'Ontwikkelversie',
+    status: 'Beschikbaar',
   },
   {
     title: 'Eén beheerpaneel',
