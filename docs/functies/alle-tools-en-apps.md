@@ -94,8 +94,8 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | Toegang per app | Per app bepalen welke groepen hem zien | Beschikbaar |
 | [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Beschikbaar |
 | Referentiecode bij een fout | Bij een fout in de chat of een app een korte code zien om aan de helpdesk door te geven; de beheerder zoekt de fout ermee op | Ontwikkelversie |
-| [Wat is er nieuw](./handleiding-en-rondleiding#wat-is-er-nieuw) | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | In review |
-| [Vernieuwd startscherm](./handleiding-en-rondleiding#een-vernieuwd-startscherm) | Startscherm met begroeting, accountmenu, Wat is er nieuw en Wat de assistent kan | In review |
+| [Wat is er nieuw](./handleiding-en-rondleiding#wat-is-er-nieuw) | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | Ontwikkelversie |
+| [Vernieuwd startscherm](./handleiding-en-rondleiding#een-vernieuwd-startscherm) | Startscherm met begroeting, accountmenu, Wat is er nieuw en Wat de assistent kan | Ontwikkelversie |
 | [Meer leren over AI](./handleiding-en-rondleiding#meer-leren-over-ai) | Na de rondleiding en in de handleiding links naar leeraanbod over AI, die de beheerder kiest | Ontwikkelversie |
 | [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Beschikbaar |
 | [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Beschikbaar |
