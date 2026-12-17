@@ -5,29 +5,25 @@ title: "Provincie Limburg (LAICA)"
 
 # Provincie Limburg (LAICA)
 
-:::note[Historisch voorbeeld]
-Dit is een historisch voorbeeld van de eerdere OpenWebUI-deployment. Het beschrijft niet de huidige LibreChat-defaultstack. Zie [de huidige deploymenthandleiding](../handleidingen/deployment/overzicht) voor nieuwe installaties.
-:::
+Provincie Limburg was de eerste organisatie die GovChat-NL in productie nam, onder de naam **LAICA** (Limburgse AI Chat Assistent). Met meer dan 1.000 actieve gebruikers was dit de grootste implementatie van de vorige versie, die op Open WebUI draaide.
 
-Provincie Limburg was de eerste organisatie die GovChat-NL in productie nam, onder de naam **LAICA**. Met meer dan 1.000 actieve gebruikers was dit de grootste implementatie van de vorige versie.
+Sinds **7 december 2026** draait de Provincie Limburg de nieuwe stack van GovChat-NL, met **LibreChat** als gebruikersinterface en **n8n** als workflow-engine. Via n8n haalt LAICA ook informatie uit interne kennisbanken, zoals TOPdesk voor P&O-regelingen, en uit openbare bronnen zoals OpenBesluitvorming.
 
 ## Privacy en DPIA
 
-De Provincie Limburg heeft een **Data Protection Impact Assessment (DPIA)** uitgevoerd voor de Limburgse AI Chat Assistent (LAICA) / GovChat-NL V3. Het document beschrijft de gegevensverwerkingen, privacyrisico's, maatregelen en het advies van de functionaris voor gegevensbescherming voor de toenmalige Open WebUI-implementatie.
+Voor de nieuwe stack heeft de Provincie Limburg een **Data Protection Impact Assessment (DPIA)** opgesteld en vastgesteld. Het document beschrijft de gegevensverwerkingen, de bewaartermijnen, de betrokken partijen, de privacyrisico's, de maatregelen en het advies van de functionaris gegevensbescherming (FG). Dat advies is positief, onder de voorwaarde dat de provincie nagaat of de gebruikte taalmodellen rechtmatig zijn getraind.
 
 **[Download de DPIA van Provincie Limburg (PDF)](/documents/dpia/provincie-limburg-dpia.pdf)**
 
 | Documentgegeven | Waarde |
 |-----------------|--------|
-| Versie | 1.1 |
-| Versiedatum | 12 maart 2025 |
+| Versie | 1.2 |
+| Versiedatum | 19 november 2026 |
 | Status in het document | Definitief |
-| Datum FG-advies | 13 maart 2025 |
-| Beoordeelde omgeving | LAICA / GovChat-NL V3 met Open WebUI |
+| Vastgesteld en FG-advies | 3 december 2026 |
+| Beoordeelde omgeving | LAICA / GovChat-NL V4 met LibreChat en n8n |
 
-:::info[Nieuwe versie volgt]
-Binnenkort publiceren we op deze pagina en via dezelfde downloadlink een nieuwe versie van de DPIA. Tot die tijd is hierboven de versie van 12 maart 2025 beschikbaar, die betrekking heeft op de historische Open WebUI-omgeving en niet op de huidige LibreChat-defaultstack.
-:::
+De gepubliceerde versie is geanonimiseerd volgens de Wet open overheid. De naam van de FG en een handtekening zijn weggelakt op grond van artikel 5.1, tweede lid, onder e (eerbiediging van de persoonlijke levenssfeer). De DPIA staat ook in de [GitHub-repository](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/dpia.md).
 
 :::warning[Organisatiespecifieke beoordeling]
 Deze DPIA wordt gedeeld als praktijkvoorbeeld. Het document is geen algemene goedkeuring van GovChat-NL en vervangt niet de beoordeling van de eigen gegevensverwerkingen, configuratie, leveranciers en privacyrisico's. Elke organisatie blijft zelf verantwoordelijk voor de eigen AVG-naleving en voor het bepalen of een eigen of geactualiseerde DPIA nodig is.
@@ -35,15 +31,35 @@ Deze DPIA wordt gedeeld als praktijkvoorbeeld. Het document is geen algemene goe
 
 ## Overzicht
 
+| Component | Product | Functie |
+|-----------|---------|---------|
+| Gebruikersinterface | LibreChat | Chat, bestanden uploaden en gesprekken beheren |
+| Workflow-engine | n8n | Verwerkt vragen en koppelt ze aan hulpmiddelen en kennisbronnen |
+| Modelrouter | LiteLLM | Stuurt verzoeken naar het juiste taalmodel |
+| Taalmodellen | Microsoft Azure AI Foundry | Taalmodellen en embeddings, binnen de EER |
+| Opslag | MongoDB en Qdrant | Gesprekken en bestanden, en de zoekindex |
+| Documentverwerking | Apache Tika | Tekst uit documenten halen |
+| Virtuele machine | Hetzner via Elestio | Hosting binnen de EER |
+| Authenticatie | Microsoft Entra ID | SSO en beveiligde login |
+
+## Vorige versie (Open WebUI)
+
+:::note[Historisch voorbeeld]
+Dit gedeelte beschrijft de eerdere Open WebUI-deployment, die tot 7 december 2026 in gebruik was. Zie [de huidige deploymenthandleiding](../handleidingen/deployment/overzicht) voor nieuwe installaties.
+:::
+
+
+### Onderdelen
+
 | Component | Provider | Details |
 |-----------|----------|---------|
 | Taalmodellen | Microsoft Azure | GPT-4.1, GPT-4o, text-embeddings-3-large |
 | Virtuele Machine | Hetzner via Elestio | Infrastructuur hosting |
 | Authenticatie | Microsoft Entra ID | SSO en beveiligde login |
 
-## Docker Stack
+### Docker Stack
 
-De productie-omgeving draait als Docker Compose stack met vier containers:
+De productie-omgeving draaide als Docker Compose stack met vier containers:
 
 | Container | Image | Functie |
 |-----------|-------|---------|
@@ -52,7 +68,7 @@ De productie-omgeving draait als Docker Compose stack met vier containers:
 | tika | `apache/tika` | Documentverwerking |
 | postgres | `postgres` | Database |
 
-## Docker Compose
+### Docker Compose
 
 De historische Docker Compose configuratie en environment template zijn onderdeel van de [legacy-repository](https://github.com/GovChat-NL/GovChat-NL-legacy):
 

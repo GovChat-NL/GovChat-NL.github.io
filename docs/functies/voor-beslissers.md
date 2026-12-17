@@ -44,7 +44,7 @@ Hoeveel dat is, hangt af van het aantal gebruikers, de gekozen modellen en hoe i
 - Koppelingen met openbare bronnen, zoals CBS StatLine, sturen een zoekvraag naar die bron.
 - De apps bewaren werk voor een instelbare termijn. Zie [gegevens en bewaartermijnen](./beheer#gegevens-en-bewaartermijnen).
 
-Elke organisatie blijft zelf verantwoordelijk voor de eigen naleving van de AVG. De Provincie Limburg deelt haar [DPIA](../implementaties/provincie-limburg) als voorbeeld; die gaat over de eerdere versie en vervangt geen eigen beoordeling.
+Elke organisatie blijft zelf verantwoordelijk voor de eigen naleving van de AVG. De Provincie Limburg deelt haar [DPIA](../implementaties/provincie-limburg) voor de huidige versie met LibreChat en n8n als voorbeeld; die vervangt geen eigen beoordeling.
 
 ## En de AI-verordening?
 
