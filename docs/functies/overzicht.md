@@ -71,10 +71,10 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | TOPdesk | Kennisitems bevragen | Beschikbaar, optioneel |
 | Wet- en regelgeving | De geldende tekst van wetten en regelingen opzoeken | Beschikbaar, optioneel |
 | Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan | Beschikbaar, optioneel |
-| CBS StatLine | Officiële cijfers opzoeken | Ontwikkelversie |
-| PDOK | Adressen en gebieden opzoeken | Ontwikkelversie |
-| Officiële bekendmakingen | Zoeken in onder meer Gemeenteblad en Staatscourant | Ontwikkelversie |
-| Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie |
+| CBS StatLine | Officiële cijfers opzoeken | Ontwikkelversie, optioneel |
+| PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel |
+| Officiële bekendmakingen | Zoeken in onder meer Gemeenteblad en Staatscourant | Ontwikkelversie, optioneel |
+| Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie, optioneel |
 
 ## Handleiding en rondleiding
 
