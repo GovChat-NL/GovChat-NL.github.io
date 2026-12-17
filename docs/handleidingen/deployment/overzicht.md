@@ -5,7 +5,7 @@ description: "Welke onderdelen GovChat-NL met Docker Compose start, hoe je kiest
 
 # Deployment: wat er draait
 
-GovChat-NL draait als één Compose-project uit [`docker-compose.yml`](https://github.com/GovChat-NL/GovChat-NL/blob/main/docker-compose.yml) in de hoofdrepository. Deze pagina volgt versie 2027.1.0. De stappen om te installeren staan in de [snelle start](../librechat-pre-release); alle Compose-bestanden en de Kubernetes-variant staan bij [deploymentopties](../../beheer/deployment).
+GovChat-NL draait als één Compose-project uit [`docker-compose.yml`](https://github.com/GovChat-NL/GovChat-NL/blob/main/docker-compose.yml) in de hoofdrepository. Deze pagina volgt versie 2026.10.0. De stappen om te installeren staan in de [snelle start](../librechat-pre-release); alle Compose-bestanden en de Kubernetes-variant staan bij [deploymentopties](../../beheer/deployment).
 
 ## De kern en de profielen
 

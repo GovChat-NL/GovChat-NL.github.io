@@ -11,7 +11,7 @@ Op deze website verschijnt voortaan bij elke versie van GovChat-NL een **release
 
 ## Elk kwartaal een versie
 
-GovChat-NL krijgt vanaf januari 2027 een versienummer, zoals `2027.1.0`. Elk kwartaal komt er een versie uit, in januari, april, juli en oktober. Een beveiligingsfix of een ernstige fout komt er tussendoor. Hoe dat werkt, staat in [Versies en releases](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/releases.md).
+GovChat-NL krijgt een versienummer, zoals `2026.10.0`. Elk kwartaal komt er een versie uit, in januari, april, juli en oktober. Een beveiligingsfix of een ernstige fout komt er tussendoor. Hoe dat werkt, staat in [Versies en releases](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/releases.md).
 
 ## Elk kwartaal een bijeenkomst
 
