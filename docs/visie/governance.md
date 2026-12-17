@@ -23,7 +23,7 @@ De Stuurgroep is verantwoordelijk voor:
 - Het opstellen en toetsen van **kwaliteitsnormen** voor bijdragen aan GovChat-NL
 - Het besluiten over de **toe- en uittreding** van deelnemers
 
-De reguliere, inhoudelijke samenwerking vindt plaats in periodieke overleggen. Voor haar sturende taken en besluitvorming organiseert de Stuurgroep apart haar eigen vergaderingen.
+De reguliere, inhoudelijke samenwerking vindt plaats in periodieke overleggen. Voor haar sturende taken en besluitvorming vergadert de Stuurgroep **elke maand**.
 
 ## Wat de Stuurgroep niet doet
 
@@ -127,7 +127,7 @@ De stuurgroep bepaalt de koers. De dagelijkse ontwikkeling ligt bij de **maintai
 | **Bijdrager** | Werk aanbieden via een pull request, of pull requests beoordelen |
 | **Maintainer** | Pull requests beoordelen en samenvoegen voor een onderdeel, releases uitbrengen, nieuwe bijdragers helpen |
 
-Welke organisatie welk onderdeel onderhoudt, staat in [MAINTAINERS.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/MAINTAINERS.md). Een bijdrager wordt maintainer na minstens drie maanden regelmatig bijdragen, op voordracht van een maintainer en als de andere maintainers binnen twee weken geen bezwaar maken. Een maintainer werkt bij of namens een organisatie in de stuurgroep.
+De maintainers zijn nu Jeannot Damoiseaux (Provincie Limburg), Kevin van Dinther (Provincie Limburg) en Marjolein van Erp (Gemeente Meierijstad). Welke organisatie welk onderdeel onderhoudt, staat in [MAINTAINERS.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/MAINTAINERS.md). Een bijdrager wordt maintainer na minstens drie maanden regelmatig bijdragen, op voordracht van een maintainer en als de andere maintainers binnen twee weken geen bezwaar maken. Een maintainer werkt bij of namens een organisatie in de stuurgroep.
 
 Elke wijziging wordt beoordeeld door een maintainer die het werk niet zelf schreef. Niemand voegt eigen werk samen zonder review.
 
@@ -139,7 +139,7 @@ Het voorstel staat minstens twee weken open voor reacties. Daarna besluiten de m
 
 ## Roadmapoverleg
 
-Elk kwartaal is er een openbaar online roadmapoverleg, in de maand vóór een release: december, maart, juni en september. Alle deelnemende organisaties zijn welkom, en ook andere gebruikers en bijdragers.
+Elk kwartaal is er een openbaar online roadmapoverleg, in de maand vóór een release: december, maart, juni en september. In die maanden is het roadmapoverleg het openbare deel van het maandelijkse stuurgroepoverleg. Alle deelnemende organisaties zijn welkom, en ook andere gebruikers en bijdragers.
 
 - De agenda staat twee weken vooraf in een issue met het label `roadmapoverleg`.
 - We kijken naar wat in het vorige kwartaal klaar is gekomen, bespreken open RFC's en kiezen wat op de [roadmap](roadmap) naar *Nu* en *Hierna* gaat.

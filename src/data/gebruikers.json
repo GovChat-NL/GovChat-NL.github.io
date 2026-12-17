@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "organisatie": "Provincie Flevoland",
+    "soort": "Provincie",
+    "rol": "Stuurgroep",
+    "toestemming": "stuurgroep"
+  },
+  {
+    "organisatie": "Provincie Gelderland",
+    "soort": "Provincie",
+    "rol": "Stuurgroep",
+    "toestemming": "stuurgroep"
+  },
+  {
+    "organisatie": "Provincie Limburg",
+    "soort": "Provincie",
+    "rol": "Stuurgroep",
+    "toestemming": "stuurgroep"
+  },
+  {
+    "organisatie": "Provincie Overijssel",
+    "soort": "Provincie",
+    "rol": "Stuurgroep",
+    "toestemming": "stuurgroep"
+  },
+  {
+    "organisatie": "Provincie Utrecht",
+    "soort": "Provincie",
+    "rol": "Stuurgroep",
+    "toestemming": "stuurgroep"
+  },
+  {
+    "organisatie": "Provincie Zuid-Holland",
+    "soort": "Provincie",
+    "rol": "Stuurgroep",
+    "toestemming": "stuurgroep"
+  },
+  {
+    "organisatie": "Gemeente Meierijstad",
+    "soort": "Gemeente",
+    "rol": "Stuurgroep",
+    "toestemming": "stuurgroep"
+  },
+  {
+    "organisatie": "Gemeente Nijmegen",
+    "soort": "Gemeente",
+    "rol": "Stuurgroep",
+    "toestemming": "stuurgroep"
+  },
+  {
+    "organisatie": "Hoogheemraadschap Hollands Noorderkwartier",
+    "soort": "Waterschap",
+    "rol": "Gebruiker",
+    "toestemming": "opgegeven door de stuurgroep op 2026-12-17"
+  }
+]

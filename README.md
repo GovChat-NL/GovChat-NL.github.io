@@ -54,7 +54,7 @@ Berichten staan in `nieuws/`, als Markdown met de datum voorin de bestandsnaam. 
 
 ## Wie gebruikt GovChat-NL
 
-De pagina leest `src/data/gebruikers.json`. Zet een organisatie er alleen in na een issue met het formulier *Mijn organisatie op de gebruikerspagina*, en vul bij `toestemming` de link naar dat issue in. `npm test` weigert een regel zonder die link, met onbekende velden of met een e-mailadres.
+De pagina leest `src/data/gebruikers.json`. Zet een organisatie er alleen in met toestemming, en vul bij `toestemming` in waar die vandaan komt: `stuurgroep` voor een lid van de stuurgroep (dat moet dan ook op de governancepagina staan), de link naar het issue met het formulier *Mijn organisatie op de gebruikerspagina*, of `opgegeven door de stuurgroep op JJJJ-MM-DD`. `npm test` weigert een regel zonder geldige toestemming, met onbekende velden of met een e-mailadres, en controleert dat elk stuurgroeplid op de pagina staat.
 
 ## Deelkaarten
 
