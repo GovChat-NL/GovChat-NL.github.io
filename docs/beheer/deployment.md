@@ -52,6 +52,10 @@ Zet profielen in `.env` met `COMPOSE_PROFILES=admin-overlay`, of geef ze mee met
 
 Bestanden voor ontwikkelaars en eenmalige tests (`docker-compose.manual-native-build.yml`, `docker-compose.openbesluitvorming-local.yml`, `docker-compose.openbesluitvorming-statistics-state.yml`, `docker-compose.tika-local-app.yml`) staan hier niet; hun document zegt wanneer je ze nodig hebt.
 
+## Kubernetes (Haven)
+
+*Ontwikkelversie.* Voor wie al een Kubernetes-cluster heeft, bijvoorbeeld volgens de [Haven-standaard](https://haven.commonground.nl/), is er een Helm-chart met de kern van GovChat-NL: de chat, de assistent, de modelverbinding en het beheerpaneel. De chart gebruikt dezelfde instellingen, namen en standaardwaarden als Docker Compose; geheimen komen uit een Kubernetes Secret. Optionele onderdelen zoals Tika, de kennisbank en Anonimiseren zitten er nog niet in. Docker Compose blijft de standaard voor één server. De uitleg staat in [Kubernetes](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/kubernetes.md).
+
 ## Wat er na een installatie aan staat
 
 Een functionaliteit hoort na installatie uit te staan, zodat de organisatie haar eerst kan toetsen (zie [hoe het werkt](./hoe-het-werkt)). Voor de huidige versie geldt:
@@ -77,6 +81,7 @@ Alles draait in je eigen omgeving. Deze onderdelen maken verbinding met iets bui
 | Feestdagen | Een openbare API met feestdagen | `N8N_ORCHESTRATOR_ENABLE_HOLIDAYS` |
 | Overheidscrawler | De openbare websites die je zelf toestaat | Geen websites toestaan in het beheerpaneel |
 | OpenBesluitvorming | De openbare API van OpenBesluitvorming, bij het vullen | Het profiel niet starten |
+| Wet- en regelgeving | `zoekservice.overheid.nl` en `repository.officiele-overheidspublicaties.nl`, alleen met de naam van de regeling, het artikel of zoekwoord en de datum | Staat standaard uit (`N8N_ORCHESTRATOR_ENABLE_WETTEN`) |
 | TOPdesk | Je eigen TOPdesk-omgeving | `N8N_ENABLE_TOPDESK_SEARCH=false` |
 | Afbeeldingen maken | Het beeldmodel dat je instelt | Staat standaard uit |
 | Images ophalen | De container-registries, bij het installeren en bijwerken | Gebruik [images uit CI](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/images-uit-ci.md) of een eigen registry |

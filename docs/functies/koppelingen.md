@@ -40,6 +40,14 @@ De assistent doorzoekt raads- en Statenstukken: vergaderstukken, moties en amend
 
 Technische uitleg: [OpenBesluitvorming](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/openbesluitvorming-ingestion.md).
 
+### Wet- en regelgeving
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+De assistent zoekt de geldende tekst van Nederlandse wetten en regelingen op in het Basiswettenbestand, dezelfde bron als wetten.overheid.nl. Een medewerker vraagt bijvoorbeeld *Wat zegt artikel 5.1 van de Woo?* of *Welke artikelen van de Omgevingswet gaan over participatie?*. Het antwoord bevat de letterlijke tekst, een link naar het artikel op wetten.overheid.nl en de datum vanaf wanneer die tekst geldt. Op verzoek zoekt de assistent ook de tekst op een eerdere datum op.
+
+Het is geen juridisch advies, en gemeentelijke en provinciale verordeningen, rechtspraak en beleidsregels zitten er niet in. Naar buiten gaan alleen de naam van de regeling, het artikelnummer of zoekwoord en de datum, niet het gesprek. Technische uitleg: [wetten opzoeken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wetten-opzoeken.md).
+
 ### CBS StatLine
 
 *Status: In review. Staat standaard uit.*
