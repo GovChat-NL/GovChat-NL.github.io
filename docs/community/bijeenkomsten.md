@@ -17,7 +17,7 @@ Een bijeenkomst duurt ongeveer anderhalf uur en heeft twee delen:
 
 ## Wanneer
 
-De bijeenkomst is in de maand vóór een release: in **december, maart, juni en september**. Zo zie je in de demo wat er een paar weken later uitkomt. De datum en de agenda staan twee weken vooraf in een [issue met het label `roadmapoverleg`](https://github.com/GovChat-NL/GovChat-NL/issues?q=label%3Aroadmapoverleg) in de hoofdrepository.
+De bijeenkomst is in de maand vóór een release: in **februari, mei, augustus en november**. Zo zie je in de demo wat er een paar weken later uitkomt. De datum en de agenda staan twee weken vooraf in een [issue met het label `roadmapoverleg`](https://github.com/GovChat-NL/GovChat-NL/issues?q=label%3Aroadmapoverleg) in de hoofdrepository.
 
 | Bijeenkomst | Datum |
 |---|---|

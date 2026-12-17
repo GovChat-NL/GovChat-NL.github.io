@@ -61,7 +61,7 @@ Hoe dat werkt, met een voorbeeld dat je kunt overnemen: [de uitrolrepository](ht
 
 ## Versies, en wanneer je opnieuw toetst
 
-De kern heeft een kalenderversie, `JJJJ.M.patch`, met een release per kwartaal; zie [versies en releases](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/releases.md). Een functionaliteit krijgt, zodra ze een los pakket is, een eigen versie volgens [Semantic Versioning](https://semver.org/lang/nl/).
+De kern heeft een kalenderversie, `JJ.MM.patch`, met een release per kwartaal; zie [versies en releases](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/releases.md). Een functionaliteit krijgt, zodra ze een los pakket is, een eigen versie volgens [Semantic Versioning](https://semver.org/lang/nl/).
 
 | Wijziging | Opnieuw toetsen? |
 | --- | --- |

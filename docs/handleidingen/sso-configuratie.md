@@ -6,7 +6,7 @@ description: "Medewerkers laten inloggen met hun account van de organisatie, voo
 
 # Aanmelden met Microsoft Entra ID
 
-Medewerkers melden zich in GovChat-NL aan met hun bestaande account van de organisatie (single sign-on, SSO). De chat gebruikt daarvoor OpenID Connect met Microsoft Entra ID. Deze pagina volgt versie 2027.1.0; de bronnen staan onderaan.
+Medewerkers melden zich in GovChat-NL aan met hun bestaande account van de organisatie (single sign-on, SSO). De chat gebruikt daarvoor OpenID Connect met Microsoft Entra ID. Deze pagina volgt versie 26.12.0; de bronnen staan onderaan.
 
 ## 1. Registreer de app in Entra ID
 
