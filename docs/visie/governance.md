@@ -127,7 +127,7 @@ De stuurgroep bepaalt de koers. De dagelijkse ontwikkeling ligt bij de **maintai
 | **Bijdrager** | Werk aanbieden via een pull request, of pull requests beoordelen |
 | **Maintainer** | Pull requests beoordelen en samenvoegen voor een onderdeel, releases uitbrengen, nieuwe bijdragers helpen |
 
-De maintainers zijn nu Jeannot Damoiseaux (Provincie Limburg), Kevin van Dinther (Provincie Limburg) en Marjolein van Erp (Gemeente Meierijstad). Welke organisatie welk onderdeel onderhoudt, staat in [MAINTAINERS.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/MAINTAINERS.md). Een bijdrager wordt maintainer na minstens drie maanden regelmatig bijdragen, op voordracht van een maintainer en als de andere maintainers binnen twee weken geen bezwaar maken. Een maintainer werkt bij of namens een organisatie in de stuurgroep.
+De maintainers zijn nu Jeannot Damoiseaux (Provincie Limburg), Kevin van Dinther (Gemeente Meierijstad) en Marjolein van Erp (Gemeente Meierijstad). Welke organisatie welk onderdeel onderhoudt, staat in [MAINTAINERS.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/MAINTAINERS.md). Een bijdrager wordt maintainer na minstens drie maanden regelmatig bijdragen, op voordracht van een maintainer en als de andere maintainers binnen twee weken geen bezwaar maken. Een maintainer werkt bij of namens een organisatie in de stuurgroep.
 
 Elke wijziging wordt beoordeeld door een maintainer die het werk niet zelf schreef. Niemand voegt eigen werk samen zonder review.
 
