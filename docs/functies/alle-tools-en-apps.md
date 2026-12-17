@@ -10,7 +10,7 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 17 december 2026.
+Deze pagina is bijgewerkt op 17 december 2026, 's ochtends.
 
 ## Tools in de chat
 
@@ -31,6 +31,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Landelijk nieuws | De laatste berichten uit de officiële NOS-feeds opvragen, per rubriek | Beschikbaar | |
 | Regionaal nieuws | De laatste berichten van L1 (Limburg) opvragen | Beschikbaar | |
 | OpenBesluitvorming | Raads- en Statenstukken van gemeenten, provincies en waterschappen doorzoeken, en cijfers over die stukken opvragen | Beschikbaar | [Koppelingen](./koppelingen#openbesluitvorming) |
+| Wet- en regelgeving | De geldende tekst van een wet of regeling opzoeken, met link naar wetten.overheid.nl | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
 | CBS StatLine | Officiële cijfers opzoeken en doorgeven aan een grafiek of Excel | In review | [Koppelingen](./koppelingen#cbs-statline) |
 | Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | In review | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
 | PDOK | Adressen en gebieden opzoeken | In review | [Koppelingen](./koppelingen#pdok) |
@@ -101,3 +102,5 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [AVG-verzoeken](../beheer/beheerpaneel#avg-verzoeken) | Alle gegevens van één medewerker exporteren of verwijderen, bij een inzage- of verwijderverzoek | Ontwikkelversie |
 | Voorgestelde openbare bronnen | Met één klik een gecontroleerde openbare bron aan de overheidscrawler toevoegen, te beginnen met het Algoritmekader | Ontwikkelversie |
 | Back-up en herstel | Met `make backup` en `make restore` een volledige back-up maken en terugzetten, met een hersteltest | Ontwikkelversie |
+| Inrichtingsoverzicht | Op het dashboard van het beheerpaneel zien welke onderdelen nog op de standaard staan, met een link naar de plek waar je ze instelt | Ontwikkelversie |
+| Instellingen importeren | Instellingen van de ene server op de andere zetten, met eerst een overzicht van wat verandert en een reservekopie | Ontwikkelversie |

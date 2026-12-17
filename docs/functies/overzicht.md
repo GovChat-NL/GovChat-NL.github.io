@@ -22,7 +22,7 @@ Bij elke functie staat hoe ver ze is.
 
 Staat er *optioneel* bij, dan staat de functie standaard uit en zet de beheerder haar aan.
 
-Deze pagina is bijgewerkt op 17 december 2026. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
+Deze pagina is bijgewerkt op 17 december 2026, 's ochtends. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
 
 ## In de chat
 
@@ -65,6 +65,7 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | Kennisbank van de organisatie | Zoeken en lezen in documenten die de beheerder heeft gepubliceerd | Beschikbaar, optioneel |
 | OpenBesluitvorming | Raads- en Statenstukken doorzoeken | Beschikbaar |
 | TOPdesk | Kennisitems bevragen | Beschikbaar, optioneel |
+| Wet- en regelgeving | De geldende tekst van wetten en regelingen opzoeken | Ontwikkelversie, optioneel |
 | CBS StatLine | Officiële cijfers opzoeken | In review |
 | PDOK | Adressen en gebieden opzoeken | In review |
 | Officiële bekendmakingen | Zoeken in onder meer Gemeenteblad en Staatscourant | In review |
@@ -90,3 +91,6 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen | Ontwikkelversie |
 | Voorgestelde openbare bronnen | Gecontroleerde openbare bronnen aan de crawler toevoegen, zoals het Algoritmekader | Ontwikkelversie |
 | Back-up en herstel | Een volledige back-up maken en terugzetten, met een hersteltest | Ontwikkelversie |
+| Inrichtingsoverzicht | Zien welke onderdelen nog op de standaard staan | Ontwikkelversie |
+| Instellingen importeren | Instellingen van een andere server overnemen, met reservekopie | Ontwikkelversie |
+| Installeren op Kubernetes | GovChat-NL met een Helm-chart op een Kubernetes-cluster volgens de Haven-standaard installeren | Ontwikkelversie |
