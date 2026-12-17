@@ -51,6 +51,8 @@ const config: Config = {
     },
   },
   themes: ['@docusaurus/theme-mermaid'],
+  // Per pagina een eigen afbeelding voor gedeelde links (Teams, WhatsApp, LinkedIn).
+  plugins: ['./plugins/deelkaarten/index.mjs'],
 
   presets: [
     [
@@ -88,7 +90,8 @@ const config: Config = {
   ],
 
   themeConfig: {
-    image: 'img/banner.png',
+    // Terugvaldeelkaart; de plugin deelkaarten zet bij elke pagina een eigen kaart.
+    image: 'img/deelkaart.png',
     mermaid: {
       options: {
         flowchart: {
