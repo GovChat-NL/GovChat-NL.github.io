@@ -1,9 +1,9 @@
 ---
 # Sjabloon voor een releasebericht. Bestanden die met _ beginnen, komen niet op de website.
-# Kopieer naar nieuws/JJJJ-MM-DD-release-JJJJ-M-patch.md en vul in.
+# Kopieer naar nieuws/JJJJ-MM-DD-release-JJ-MM-patch.md en vul in.
 # Neem de samenvatting uit CHANGELOG.md van de hoofdrepository over; schrijf voor functioneel beheerders.
-slug: release-JJJJ-M-patch
-title: "GovChat-NL JJJJ.M.patch"
+slug: release-JJ-MM-patch
+title: "GovChat-NL JJ.MM.patch"
 description: "Eén zin over het belangrijkste dat nieuw is."
 tags: [release]
 ---
@@ -26,5 +26,5 @@ Wat moet een beheerder doen? Noem de migraties en verwijs naar [bijwerken](https
 
 ## Meer lezen
 
-- [Releasenotes op GitHub](https://github.com/GovChat-NL/GovChat-NL/releases/tag/vJJJJ.M.patch)
+- [Releasenotes op GitHub](https://github.com/GovChat-NL/GovChat-NL/releases/tag/vJJ.MM.patch)
 - [Wijzigingsoverzicht](https://github.com/GovChat-NL/GovChat-NL/blob/main/CHANGELOG.md)

@@ -69,4 +69,4 @@ Het startscherm heeft het logo van de organisatie, een begroeting met de voornaa
 
 </details>
 
-De schermafbeeldingen in dit deel zijn gemaakt met versie 2026.10.0 en een verzonnen gebruiker.
+De schermafbeeldingen in dit deel zijn gemaakt met versie 26.12.0 en een verzonnen gebruiker.

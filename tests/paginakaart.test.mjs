@@ -61,7 +61,7 @@ test('een gewijzigd bestand noemt de juiste pagina en afbeeldingen', () => {
 test('een nieuwe functie of release raakt altijd de overzichtspagina\'s', () => {
   const feat = teControleren(kleineKaart, [{ nummer: 5, titel: 'feat(orchestrator): PDOK', base: 'dev', bestanden: ['x/y.js'] }]);
   assert.ok(feat.paginas.has('docs/functies/overzicht.md'));
-  const release = teControleren(kleineKaart, [{ nummer: 6, titel: 'Release 2026.10.0', base: 'main', bestanden: [] }]);
+  const release = teControleren(kleineKaart, [{ nummer: 6, titel: 'Release 26.12.0', base: 'main', bestanden: [] }]);
   assert.match(release.paginas.get('docs/functies/overzicht.md')[0], /release/);
   const fix = teControleren(kleineKaart, [{ nummer: 7, titel: 'fix: iets', base: 'dev', bestanden: ['x/y.js'] }]);
   assert.equal(fix.paginas.size, 0);

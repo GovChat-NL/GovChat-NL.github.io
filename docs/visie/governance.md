@@ -139,7 +139,7 @@ Het voorstel staat minstens twee weken open voor reacties. Daarna besluiten de m
 
 ## Roadmapoverleg
 
-Elk kwartaal is er een openbaar online roadmapoverleg, in de maand vóór een release: december, maart, juni en september. In die maanden is het roadmapoverleg het openbare deel van het maandelijkse stuurgroepoverleg. Alle deelnemende organisaties zijn welkom, en ook andere gebruikers en bijdragers.
+Elk kwartaal is er een openbaar online roadmapoverleg, in de maand vóór een release: februari, mei, augustus en november. In die maanden is het roadmapoverleg het openbare deel van het maandelijkse stuurgroepoverleg. Alle deelnemende organisaties zijn welkom, en ook andere gebruikers en bijdragers.
 
 - De agenda staat twee weken vooraf in een issue met het label `roadmapoverleg`.
 - We kijken naar wat in het vorige kwartaal klaar is gekomen, bespreken open RFC's en kiezen wat op de [roadmap](roadmap) naar *Nu* en *Hierna* gaat.
