@@ -91,6 +91,25 @@ test('controle vindt ontbrekende pagina\'s, afbeeldingen en lege bronnen', () =>
   assert.equal(fouten.length, 3);
 });
 
+test('de README van de hoofdrepository wordt genoemd en bewaakt', () => {
+  const kaart = {
+    ...kleineKaart,
+    buiten_de_website: [
+      { bestand: 'README.md', repository: 'GovChat-NL/GovChat-NL', afbeeldingen: ['static/img/functies/vertaler.png'] },
+    ],
+  };
+  const feat = teControleren(kaart, [{ nummer: 9, titel: 'feat: iets', base: 'dev', bestanden: [] }]);
+  assert.ok(feat.extern.has('GovChat-NL/GovChat-NL: README.md'));
+  const app = teControleren(kaart, [{ nummer: 10, titel: 'fix', base: 'dev', bestanden: ['overlay/src/apps/vertaler/x.js'] }]);
+  assert.match(app.extern.get('GovChat-NL/GovChat-NL: README.md')[0], /afbeelding/);
+  assert.match(rapport(app, kaart), /Ook buiten de website nalopen/);
+  const fouten = controleerKaart(kaart, {
+    paginas: ['docs/functies/overzicht.md', 'docs/apps/vertaler.md', 'docs/visie/roadmap.mdx'],
+    afbeeldingen: ['static/img/beheer/a.png'],
+  });
+  assert.ok(fouten.some((f) => f.includes('gebruikt static/img/functies/vertaler.png')));
+});
+
 test('verweesde bronnen worden gevonden', () => {
   const v = verweesdeBronnen(kleineKaart, ['README.md', 'docs/vertaler.md']);
   assert.ok(v.some((x) => x.patroon === 'overlay/src/apps/vertaler/**'));

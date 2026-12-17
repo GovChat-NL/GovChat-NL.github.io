@@ -87,7 +87,20 @@ export function teControleren(kaart, wijzigingen) {
       }
     }
   }
-  return { paginas, afbeeldingen };
+  // Bestanden buiten de website die overzichtspagina's of afbeeldingen van de website gebruiken.
+  const extern = new Map();
+  for (const e of kaart.buiten_de_website || []) {
+    const sleutel = `${e.repository}: ${e.bestand}`;
+    for (const p of kaart.overzichtspaginas.paginas) {
+      for (const r of paginas.get(p) || []) voegToe(extern, sleutel, r);
+    }
+    for (const [patroon, redenen] of afbeeldingen) {
+      if ((e.afbeeldingen || []).some((a) => past(patroon, a))) {
+        for (const r of redenen) voegToe(extern, sleutel, `${r} (afbeelding ${patroon})`);
+      }
+    }
+  }
+  return { paginas, afbeeldingen, extern };
 }
 
 /**
@@ -120,6 +133,14 @@ export function controleerKaart(kaart, { paginas, afbeeldingen }) {
       fouten.push(`Afbeelding ${a} hoort bij geen groep in de paginakaart; zet erbij hoe je hem maakt.`);
     }
   }
+  const alleAfbeeldingen = new Set(afbeeldingen);
+  for (const e of kaart.buiten_de_website || []) {
+    for (const a of e.afbeeldingen || []) {
+      if (!alleAfbeeldingen.has(a)) {
+        fouten.push(`${e.repository} ${e.bestand} gebruikt ${a}, maar die afbeelding bestaat niet meer op de website.`);
+      }
+    }
+  }
   for (const g of kaart.afbeeldingen) {
     if (!g.maken) fouten.push(`Afbeeldingsgroep ${g.patroon} zegt niet hoe je de afbeeldingen maakt.`);
     if (!['main', 'dev', 'archief', 'website'].includes(g.versie)) {
@@ -147,9 +168,9 @@ export function verweesdeBronnen(kaart, bestandenHoofdrepo) {
   return uit;
 }
 
-export function rapport({ paginas, afbeeldingen }, kaart) {
+export function rapport({ paginas, afbeeldingen, extern = new Map() }, kaart) {
   const regels = [];
-  if (paginas.size === 0 && afbeeldingen.size === 0) {
+  if (paginas.size === 0 && afbeeldingen.size === 0 && extern.size === 0) {
     return 'Geen pagina\'s of afbeeldingen om na te lopen.\n';
   }
   if (paginas.size) {
@@ -169,6 +190,15 @@ export function rapport({ paginas, afbeeldingen }, kaart) {
       regels.push(`- \`${patroon}\` (versie ${g.versie}): ${g.maken}`);
       for (const r of redenen.slice(0, 5)) regels.push(`  - ${r}`);
       if (redenen.length > 5) regels.push(`  - en nog ${redenen.length - 5}`);
+    }
+    regels.push('');
+  }
+  if (extern.size) {
+    regels.push('## Ook buiten de website nalopen', '');
+    for (const [bestand, redenen] of [...extern].sort()) {
+      regels.push(`- \`${bestand}\``);
+      for (const r of redenen.slice(0, 3)) regels.push(`  - ${r}`);
+      if (redenen.length > 3) regels.push(`  - en nog ${redenen.length - 3}`);
     }
     regels.push('');
   }

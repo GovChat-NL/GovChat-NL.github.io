@@ -26,6 +26,10 @@ Voor de schermafbeeldingen staat er per groep bij:
 
 Een paar pagina's vatten alles samen: [Wat kan GovChat-NL?](../functies/overzicht), [Alle tools en apps](../functies/alle-tools-en-apps), [Zo ziet het eruit](../functies/zo-ziet-het-eruit), de introductie en de homepage. Die loop je na bij **elke nieuwe functie** (een PR met `feat` in de titel) en bij **elke release** naar `main`, want dan verandert de status van functies van *Ontwikkelversie* naar *Beschikbaar*.
 
+## De README van de hoofdrepository
+
+De [README](https://github.com/GovChat-NL/GovChat-NL#readme) vat de functies samen en toont schermafbeeldingen die op deze website staan. In de paginakaart staat onder `buiten_de_website` welke afbeeldingen dat zijn. Het script noemt de README daarom ook als een overzichtspagina verandert of als een van die afbeeldingen opnieuw gemaakt moet worden. Een test faalt als een afbeelding die de README gebruikt van de website verdwijnt.
+
 ## Opzoeken wat je moet nalopen
 
 Het script `scripts/paginakaart.mjs` leest de kaart en geeft een lijst met pagina's en afbeeldingen, met per regel de PR en het bestand dat de aanleiding is.

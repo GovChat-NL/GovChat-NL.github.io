@@ -60,13 +60,13 @@ StatLine heeft ruim 6.000 tabellen. De assistent werkt daarom in stappen: tabel 
 
 ### PDOK
 
-*Status: Ontwikkelversie. Staat standaard aan; de beheerder kan haar uitzetten.*
+*Status: Ontwikkelversie. Staat standaard uit; de beheerder zet haar aan.*
 
 De assistent zoekt adressen, postcodes, gemeenten, wijken, buurten, waterschappen en kadastrale percelen op in de Locatieserver van PDOK, een openbare dienst van het Kadaster. Zo beantwoordt hij een vraag als "in welke gemeente, wijk en buurt ligt dit adres?" met gegevens uit de basisregistraties in plaats van uit het geheugen van het taalmodel.
 
 ### Officiële bekendmakingen
 
-*Status: Ontwikkelversie. Staat standaard aan; de beheerder kan haar uitzetten.*
+*Status: Ontwikkelversie. Staat standaard uit; de beheerder zet haar aan.*
 
 De assistent zoekt in de officiële bekendmakingen van de overheid: Gemeenteblad, Provinciaal blad, Waterschapsblad, Staatscourant, Staatsblad, Tractatenblad en de parlementaire stukken. Dat zijn gepubliceerde besluiten, vergunningen en regelingen. Voor de besluitvorming zelf, zoals vergaderstukken en moties, is er OpenBesluitvorming.
 

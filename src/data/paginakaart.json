@@ -12,22 +12,42 @@
   },
   "paginas": {
     "docs/intro.md": {
-      "bronnen": ["README.md"]
+      "bronnen": [
+        "README.md"
+      ]
     },
     "src/pages/index.tsx": {
-      "bronnen": ["README.md", "overlay/src/apps/start/**"]
+      "bronnen": [
+        "README.md",
+        "overlay/src/apps/start/**"
+      ]
     },
     "docs/ai-geletterdheid.md": {
-      "bronnen": ["docs/leeraanbod-ai.md"]
+      "bronnen": [
+        "docs/leeraanbod-ai.md"
+      ]
     },
     "docs/functies/overzicht.md": {
-      "bronnen": ["README.md", "CHANGELOG.md"]
+      "bronnen": [
+        "README.md",
+        "CHANGELOG.md"
+      ]
     },
     "docs/functies/alle-tools-en-apps.md": {
-      "bronnen": ["README.md", "CHANGELOG.md", "functionaliteiten/**", "docs/orchestrator-utility-tools.md"]
+      "bronnen": [
+        "README.md",
+        "CHANGELOG.md",
+        "functionaliteiten/**",
+        "docs/orchestrator-utility-tools.md"
+      ]
     },
     "docs/functies/zo-ziet-het-eruit.md": {
-      "bronnen": ["overlay/src/apps/start/**", "overlay/src/shared/tour*.js", "branding/**", "docker-compose.override.yml"]
+      "bronnen": [
+        "overlay/src/apps/start/**",
+        "overlay/src/shared/tour*.js",
+        "branding/**",
+        "docker-compose.override.yml"
+      ]
     },
     "docs/functies/in-de-chat.md": {
       "bronnen": [
@@ -48,7 +68,12 @@
       ]
     },
     "docs/functies/modellen-kiezen.md": {
-      "bronnen": ["docs/orchestrator-model-choice.md", "litellm/config.yaml", "librechat.yaml", "librechat.kern.yaml"]
+      "bronnen": [
+        "docs/orchestrator-model-choice.md",
+        "litellm/config.yaml",
+        "librechat.yaml",
+        "librechat.kern.yaml"
+      ]
     },
     "docs/functies/koppelingen.md": {
       "bronnen": [
@@ -81,66 +106,154 @@
       ]
     },
     "docs/functies/beheer.md": {
-      "bronnen": ["docs/beheerpaneel.md", "docs/BRANDING.md", "docs/mededelingen.md", "docs/statuspagina.md", "docs/wijzigingslogboek.md", "docs/inzicht-*.md", "docs/instellingen-vergelijken.md", "docs/beheerders-en-rollen.md", "services/admin-overlay/admin/views/**"]
+      "bronnen": [
+        "docs/beheerpaneel.md",
+        "docs/BRANDING.md",
+        "docs/mededelingen.md",
+        "docs/statuspagina.md",
+        "docs/wijzigingslogboek.md",
+        "docs/inzicht-*.md",
+        "docs/instellingen-vergelijken.md",
+        "docs/beheerders-en-rollen.md",
+        "services/admin-overlay/admin/views/**"
+      ]
     },
     "docs/functies/voor-beslissers.md": {
-      "bronnen": ["docs/dpia.md", "docs/kwaliteit-en-beveiliging.md", "docs/compliance/**", "GOVERNANCE.md"]
+      "bronnen": [
+        "docs/dpia.md",
+        "docs/kwaliteit-en-beveiliging.md",
+        "docs/compliance/**",
+        "GOVERNANCE.md"
+      ]
     },
     "docs/apps/overzicht.md": {
-      "bronnen": ["docs/apps-en-startscherm.md", "services/admin-overlay/apps.json", "functionaliteiten/**"]
+      "bronnen": [
+        "docs/apps-en-startscherm.md",
+        "services/admin-overlay/apps.json",
+        "functionaliteiten/**"
+      ]
     },
     "docs/apps/versimpelaar.md": {
-      "bronnen": ["docs/versimpelaar*.md", "overlay/src/apps/versimpelaar/**"]
+      "bronnen": [
+        "docs/versimpelaar*.md",
+        "overlay/src/apps/versimpelaar/**"
+      ]
     },
     "docs/apps/vertaler.md": {
-      "bronnen": ["docs/vertaler.md", "overlay/src/apps/vertaler/**"]
+      "bronnen": [
+        "docs/vertaler.md",
+        "overlay/src/apps/vertaler/**"
+      ]
     },
     "docs/apps/live-transcriptie.md": {
-      "bronnen": ["docs/transcriptie*.md", "overlay/src/apps/transcriptie/**"]
+      "bronnen": [
+        "docs/transcriptie*.md",
+        "overlay/src/apps/transcriptie/**"
+      ]
     },
     "docs/apps/anonimiseren.md": {
-      "bronnen": ["docs/anonimiseren.md", "overlay/src/apps/anonimiseren/**", "services/anonimiseren/**"]
+      "bronnen": [
+        "docs/anonimiseren.md",
+        "overlay/src/apps/anonimiseren/**",
+        "services/anonimiseren/**"
+      ]
     },
     "docs/apps/beleidskompas.md": {
-      "bronnen": ["docs/beleidskompas.md", "overlay/src/apps/beleidskompas/**", "agents/beleidskompas/**"]
+      "bronnen": [
+        "docs/beleidskompas.md",
+        "overlay/src/apps/beleidskompas/**",
+        "agents/beleidskompas/**"
+      ]
     },
     "docs/beheer/hoe-het-werkt.md": {
-      "bronnen": ["docs/hoe-het-werkt.md", "docs/releases.md", "docs/uitrolrepository.md", "CONTRIBUTING.md"]
+      "bronnen": [
+        "docs/hoe-het-werkt.md",
+        "docs/releases.md",
+        "docs/uitrolrepository.md",
+        "CONTRIBUTING.md"
+      ]
     },
     "docs/beheer/instellingen.md": {
-      "bronnen": ["docs/migraties.md", "docs/serverspecifieke-instellingen.md", "UPGRADE.md", "migraties/**"]
+      "bronnen": [
+        "docs/migraties.md",
+        "docs/serverspecifieke-instellingen.md",
+        "UPGRADE.md",
+        "migraties/**"
+      ]
     },
     "docs/beheer/beheerpaneel.md": {
-      "bronnen": ["docs/beheerpaneel.md", "docs/beheerpaneel-instellingen.json", "services/admin-overlay/admin/views/**"],
+      "bronnen": [
+        "docs/beheerpaneel.md",
+        "docs/beheerpaneel-instellingen.json",
+        "services/admin-overlay/admin/views/**"
+      ],
       "gegenereerd": "Wordt bij elke deploy gemaakt door npm run beheer:sync. Pas de generator aan, niet de pagina."
     },
     "docs/beheer/omgevingsvariabelen.mdx": {
-      "bronnen": [".env*.example"],
+      "bronnen": [
+        ".env*.example"
+      ],
       "gegenereerd": "De tabel komt bij elke deploy uit .env.example via npm run beheer:sync."
     },
     "docs/beheer/deployment.md": {
-      "bronnen": ["docs/deployment-configuration.md", "docs/kubernetes.md", "docs/kern-en-profielen.md", "docs/images-uit-ci.md", "docs/nginx-security.md", "docs/services.md", "docker-compose*.yml", "charts/**"]
+      "bronnen": [
+        "docs/deployment-configuration.md",
+        "docs/kubernetes.md",
+        "docs/kern-en-profielen.md",
+        "docs/images-uit-ci.md",
+        "docs/nginx-security.md",
+        "docs/services.md",
+        "docker-compose*.yml",
+        "charts/**"
+      ]
     },
     "docs/beheer/bijwerken.md": {
-      "bronnen": ["docs/bijwerken.md", "docs/releases.md", "UPGRADE.md", "CHANGELOG.md", "releases/**"]
+      "bronnen": [
+        "docs/bijwerken.md",
+        "docs/releases.md",
+        "UPGRADE.md",
+        "CHANGELOG.md",
+        "releases/**"
+      ]
     },
     "docs/handleidingen/librechat-pre-release.md": {
-      "bronnen": ["README.md", "Makefile", "docs/kern-en-profielen.md", "docs/functionaliteiten.md", "docker-compose.yml"]
+      "bronnen": [
+        "README.md",
+        "Makefile",
+        "docs/kern-en-profielen.md",
+        "docs/functionaliteiten.md",
+        "docker-compose.yml"
+      ]
     },
     "docs/handleidingen/sso-configuratie.md": {
-      "bronnen": ["docs/deployment-configuration.md", "docs/beheerders-en-rollen.md", "docker-compose.sso-only.yml", ".env.example"]
+      "bronnen": [
+        "docs/deployment-configuration.md",
+        "docs/beheerders-en-rollen.md",
+        "docker-compose.sso-only.yml",
+        ".env.example"
+      ]
     },
     "docs/handleidingen/deployment/overzicht.md": {
-      "bronnen": ["docker-compose.yml", "docs/kern-en-profielen.md", "docs/deployment-configuration.md"]
+      "bronnen": [
+        "docker-compose.yml",
+        "docs/kern-en-profielen.md",
+        "docs/deployment-configuration.md"
+      ]
     },
     "docs/handleidingen/deployment/generieke-vm.md": {
-      "bronnen": ["README.md"]
+      "bronnen": [
+        "README.md"
+      ]
     },
     "docs/handleidingen/deployment/azure-vm.md": {
-      "bronnen": ["README.md"]
+      "bronnen": [
+        "README.md"
+      ]
     },
     "docs/handleidingen/deployment/aws-ec2.md": {
-      "bronnen": ["README.md"]
+      "bronnen": [
+        "README.md"
+      ]
     },
     "docs/handleidingen/librechat-omgevingsvariabelen.md": {
       "bronnen": [],
@@ -155,41 +268,81 @@
       "geen_bron": "Archief van de vorige versie (OpenWebUI)."
     },
     "docs/architectuur/componenten.md": {
-      "bronnen": ["docker-compose.yml", "docs/kern-en-profielen.md", "docs/services.md"]
+      "bronnen": [
+        "docker-compose.yml",
+        "docs/kern-en-profielen.md",
+        "docs/services.md"
+      ]
     },
     "docs/architectuur/infrastructuur.md": {
-      "bronnen": ["docker-compose.yml", "docs/kubernetes.md", "docs/deployment-configuration.md"]
+      "bronnen": [
+        "docker-compose.yml",
+        "docs/kubernetes.md",
+        "docs/deployment-configuration.md"
+      ]
     },
     "docs/architectuur/librechat.md": {
-      "bronnen": ["librechat.yaml", "docs/librechat-upgrades.md", "docs/retention-policy.md", "overlay/native/**"]
+      "bronnen": [
+        "librechat.yaml",
+        "docs/librechat-upgrades.md",
+        "docs/retention-policy.md",
+        "overlay/native/**"
+      ]
     },
     "docs/architectuur/litellm.md": {
-      "bronnen": ["litellm/**"]
+      "bronnen": [
+        "litellm/**"
+      ]
     },
     "docs/architectuur/live-tool-calling.md": {
-      "bronnen": ["docs/live-tool-calling.md", "bridge/**", "n8n-openai-bridge/**"]
+      "bronnen": [
+        "docs/live-tool-calling.md",
+        "bridge/**",
+        "n8n-openai-bridge/**"
+      ]
     },
     "docs/architectuur/n8n.md": {
-      "bronnen": ["agents/README.md", "agents/CONTRIBUTING.md", "n8n/**"]
+      "bronnen": [
+        "agents/README.md",
+        "agents/CONTRIBUTING.md",
+        "n8n/**"
+      ]
     },
     "docs/architectuur/qdrant.md": {
-      "bronnen": ["docs/kern-en-profielen.md", "services/vector-sync/**"]
+      "bronnen": [
+        "docs/kern-en-profielen.md",
+        "services/vector-sync/**"
+      ]
     },
     "docs/visie/wat-is-govchat-nl.md": {
-      "bronnen": ["README.md"]
+      "bronnen": [
+        "README.md"
+      ]
     },
     "docs/visie/governance.md": {
-      "bronnen": ["GOVERNANCE.md", "MAINTAINERS.md", "CONTRIBUTING.md"]
+      "bronnen": [
+        "GOVERNANCE.md",
+        "MAINTAINERS.md",
+        "CONTRIBUTING.md"
+      ]
     },
     "docs/visie/licenties.md": {
-      "bronnen": ["LICENSE", "LICENSES/**", "REUSE.toml"]
+      "bronnen": [
+        "LICENSE",
+        "LICENSES/**",
+        "REUSE.toml"
+      ]
     },
     "docs/visie/roadmap.mdx": {
       "bronnen": [],
       "geen_bron": "Komt uit het GitHub Project; de deploy ververst src/data/roadmap.json."
     },
     "docs/community/overzicht.md": {
-      "bronnen": ["CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md"]
+      "bronnen": [
+        "CONTRIBUTING.md",
+        "SECURITY.md",
+        "CODE_OF_CONDUCT.md"
+      ]
     },
     "docs/community/bijeenkomsten.md": {
       "bronnen": [],
@@ -204,7 +357,9 @@
       "geen_bron": "Gegevens komen van de organisaties zelf."
     },
     "docs/implementaties/provincie-limburg.md": {
-      "bronnen": ["docs/dpia.md"],
+      "bronnen": [
+        "docs/dpia.md"
+      ],
       "opmerking": "Praktijkverhaal over de vorige versie; alleen de DPIA-link volgt de hoofdrepository."
     },
     "docs/implementaties/gemeente-meierijstad.md": {
@@ -221,49 +376,84 @@
       "patroon": "static/img/beheer/*.png",
       "versie": "dev",
       "maken": "node scripts/beheerpaneel-schermafbeeldingen.js <map> in de hoofdrepository, met verzonnen gegevens. Kopieer de bestanden naar static/img/beheer/.",
-      "bronnen": ["services/admin-overlay/admin/views/**", "scripts/beheerpaneel-schermafbeeldingen.js"]
+      "bronnen": [
+        "services/admin-overlay/admin/views/**",
+        "scripts/beheerpaneel-schermafbeeldingen.js"
+      ]
     },
     {
       "patroon": "static/img/rondleiding/*.png",
       "versie": "main",
       "maken": "Schermafbeeldingen van de chat, het startscherm, het inlogscherm en het appmenu, gemaakt met de testserver van de overlay (tests/app-access/ux-demo-server.cjs) en een verzonnen gebruiker. Nooit een echte naam of echte gesprekken.",
-      "bronnen": ["overlay/src/apps/start/**", "overlay/src/shared/tour*.js", "overlay/src/launcher.*", "branding/**", "docker-compose.override.yml", "overlay/locales/**"]
+      "bronnen": [
+        "overlay/src/apps/start/**",
+        "overlay/src/shared/tour*.js",
+        "overlay/src/launcher.*",
+        "branding/**",
+        "docker-compose.override.yml",
+        "overlay/locales/**"
+      ]
     },
     {
       "patroon": "static/img/home/*.png",
       "versie": "dev",
       "maken": "Uitsneden van het startscherm, de chat en de apps voor de homepage, met een verzonnen gebruiker (Demo).",
-      "bronnen": ["overlay/src/apps/start/**", "overlay/src/apps/beleidskompas/**"]
+      "bronnen": [
+        "overlay/src/apps/start/**",
+        "overlay/src/apps/beleidskompas/**"
+      ]
     },
     {
       "patroon": "static/img/functies/handleiding.png",
       "versie": "dev",
       "maken": "De handleiding uit services/admin-overlay/admin/defaults/manual.json, geopend met tests/manual/browser-fixture.cjs.",
-      "bronnen": ["overlay/src/shared/manual*.js", "overlay/src/shared/manual.css", "services/admin-overlay/admin/defaults/manual.json", "docs/manual-content.json"]
+      "bronnen": [
+        "overlay/src/shared/manual*.js",
+        "overlay/src/shared/manual.css",
+        "services/admin-overlay/admin/defaults/manual.json",
+        "docs/manual-content.json"
+      ]
     },
     {
       "patroon": "static/img/functies/{startscherm-nieuw,startscherm-wat-is-er-nieuw,wat-is-er-nieuw-rondleiding}.png",
       "versie": "dev",
       "maken": "Het startscherm en de rondleiding Wat is er nieuw, met een verzonnen gebruiker.",
-      "bronnen": ["overlay/src/apps/start/**", "overlay/src/shared/tour*.js"]
+      "bronnen": [
+        "overlay/src/apps/start/**",
+        "overlay/src/shared/tour*.js"
+      ]
     },
     {
       "patroon": "static/img/functies/{grafiek-*,procesdiagram,office-*,modelkeuze,kennisbank-*}.png",
       "versie": "main",
       "maken": "Gesprekken met verzonnen vragen in de chat, met de testserver van de overlay.",
-      "bronnen": ["overlay/src/shared/chart*.js", "overlay/src/shared/diagram*.js", "overlay/src/shared/charts.css", "overlay/src/shared/diagrams.css", "services/admin-overlay/admin/lib/office*.js", "librechat.yaml"]
+      "bronnen": [
+        "overlay/src/shared/chart*.js",
+        "overlay/src/shared/diagram*.js",
+        "overlay/src/shared/charts.css",
+        "overlay/src/shared/diagrams.css",
+        "services/admin-overlay/admin/lib/office*.js",
+        "librechat.yaml"
+      ]
     },
     {
       "patroon": "static/img/functies/{versimpelaar,vertaler,transcriptie-*,anonimiseren-*}.png",
       "versie": "main",
       "maken": "De app met een verzonnen voorbeeldtekst of voorbeeldbestand.",
-      "bronnen": ["overlay/src/apps/versimpelaar/**", "overlay/src/apps/vertaler/**", "overlay/src/apps/transcriptie/**", "overlay/src/apps/anonimiseren/**"]
+      "bronnen": [
+        "overlay/src/apps/versimpelaar/**",
+        "overlay/src/apps/vertaler/**",
+        "overlay/src/apps/transcriptie/**",
+        "overlay/src/apps/anonimiseren/**"
+      ]
     },
     {
       "patroon": "static/img/functies/{mededeling,statuspagina,beheer-overzicht}.png",
       "versie": "main",
       "maken": "Schermen van het beheerpaneel en de chat met een verzonnen mededeling.",
-      "bronnen": ["services/admin-overlay/admin/views/**"]
+      "bronnen": [
+        "services/admin-overlay/admin/views/**"
+      ]
     },
     {
       "patroon": "static/img/apps/*",
@@ -288,6 +478,28 @@
       "versie": "website",
       "maken": "Illustraties van de website zelf.",
       "bronnen": []
+    }
+  ],
+  "buiten_de_website": [
+    {
+      "bestand": "README.md",
+      "repository": "GovChat-NL/GovChat-NL",
+      "uitleg": "De README van de hoofdrepository vat de functies samen en toont schermafbeeldingen van deze website. Loop hem na als een overzichtspagina verandert of als een van deze afbeeldingen opnieuw wordt gemaakt. Hernoem of verwijder deze afbeeldingen niet zonder de README aan te passen.",
+      "afbeeldingen": [
+        "static/img/banner.png",
+        "static/img/home/startscherm.png",
+        "static/img/home/chat.png",
+        "static/img/functies/grafiek-kerncijfers.png",
+        "static/img/functies/office-word.png",
+        "static/img/functies/versimpelaar.png",
+        "static/img/functies/vertaler.png",
+        "static/img/functies/transcriptie-notulen.png",
+        "static/img/functies/anonimiseren-beoordelen.png",
+        "static/img/home/beleidskompas-kaart.png",
+        "static/img/functies/handleiding.png",
+        "static/img/functies/startscherm-wat-is-er-nieuw.png",
+        "static/img/beheer/dashboard.png"
+      ]
     }
   ]
 }
