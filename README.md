@@ -20,7 +20,7 @@ Heb je feedback op de documentatie? Je kunt een issue aanmaken via GitHub:
 ```sh
 npm ci
 npm start        # ontwikkelserver
-npm test         # tests van de roadmapverwerking
+npm test         # tests van de roadmap, de beheerpagina's en de paginakaart
 npm run build    # volledige build, faalt op kapotte links
 ```
 
@@ -61,3 +61,7 @@ De pagina leest `src/data/gebruikers.json`. Zet een organisatie er alleen in met
 Deel je een link naar deze website in Teams, WhatsApp of LinkedIn, dan toont de app een afbeelding van de pagina. Die afbeelding maakt de plugin [`plugins/deelkaarten`](plugins/deelkaarten) bij elke build: een kaart van 1200 × 630 pixels met het logo, het onderdeel van de site, de paginatitel en de omschrijving uit de frontmatter (`description`). De kaarten komen in `build/img/deelkaarten/` en de plugin zet ze in `og:image` en `twitter:image` van elke pagina. Een betere omschrijving in de frontmatter geeft dus ook een betere kaart. `static/img/deelkaart.png` is de kaart voor pagina's zonder eigen kaart.
 
 Het lettertype is Inter, onder de SIL Open Font License (zie `plugins/deelkaarten/fonts/OFL.txt`).
+
+## Welke pagina's raakt een wijziging?
+
+`src/data/paginakaart.json` legt per pagina en per groep schermafbeeldingen vast welke bestanden in de hoofdrepository erover gaan, en hoe je een schermafbeelding opnieuw maakt. `npm run paginakaart -- --pr <nummer>` of `--sinds <tijdstip>` geeft de pagina's om na te lopen. Een test controleert dat elke pagina en afbeelding in de kaart staat. Uitleg: [Deze website bijhouden](https://govchat-nl.github.io/docs/community/website-bijhouden).

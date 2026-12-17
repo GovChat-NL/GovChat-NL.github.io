@@ -15,7 +15,8 @@
     "typecheck": "tsc",
     "test": "node --test tests/*.test.mjs",
     "roadmap:sync": "node scripts/sync-roadmap.mjs",
-    "beheer:sync": "node scripts/sync-beheer.mjs"
+    "beheer:sync": "node scripts/sync-beheer.mjs",
+    "paginakaart": "node scripts/paginakaart.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "3.10.1",

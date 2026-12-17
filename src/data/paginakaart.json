@@ -1,0 +1,293 @@
+{
+  "uitleg": "Welke pagina's en afbeeldingen van de website horen bij welke bestanden in de hoofdrepository GovChat-NL/GovChat-NL. Zie docs/community/website-bijhouden.md.",
+  "overzichtspaginas": {
+    "uitleg": "Deze pagina's vatten alle functies samen. Loop ze na bij elke nieuwe functie (een PR met feat in de titel) en bij elke release naar main, want dan veranderen statussen.",
+    "paginas": [
+      "docs/functies/overzicht.md",
+      "docs/functies/alle-tools-en-apps.md",
+      "docs/functies/zo-ziet-het-eruit.md",
+      "docs/intro.md",
+      "src/pages/index.tsx"
+    ]
+  },
+  "paginas": {
+    "docs/intro.md": {
+      "bronnen": ["README.md"]
+    },
+    "src/pages/index.tsx": {
+      "bronnen": ["README.md", "overlay/src/apps/start/**"]
+    },
+    "docs/ai-geletterdheid.md": {
+      "bronnen": ["docs/leeraanbod-ai.md"]
+    },
+    "docs/functies/overzicht.md": {
+      "bronnen": ["README.md", "CHANGELOG.md"]
+    },
+    "docs/functies/alle-tools-en-apps.md": {
+      "bronnen": ["README.md", "CHANGELOG.md", "functionaliteiten/**", "docs/orchestrator-utility-tools.md"]
+    },
+    "docs/functies/zo-ziet-het-eruit.md": {
+      "bronnen": ["overlay/src/apps/start/**", "overlay/src/shared/tour*.js", "branding/**", "docker-compose.override.yml"]
+    },
+    "docs/functies/in-de-chat.md": {
+      "bronnen": [
+        "docs/orchestrator-model-choice.md",
+        "docs/grafieken-in-de-chat.md",
+        "docs/procesdiagrammen-in-de-chat.md",
+        "docs/office-documenten.md",
+        "docs/chat-document-context.md",
+        "docs/tekstherkenning.md",
+        "docs/kennisbank-bronnen-in-chat.md",
+        "docs/orchestrator-utility-tools.md",
+        "docs/orchestrator-tools-combineren.md",
+        "docs/referentiecodes.md",
+        "docs/speech-to-text-language.md",
+        "overlay/src/shared/chart*.js",
+        "overlay/src/shared/diagram*.js",
+        "services/document-extractor/**"
+      ]
+    },
+    "docs/functies/modellen-kiezen.md": {
+      "bronnen": ["docs/orchestrator-model-choice.md", "litellm/config.yaml", "librechat.yaml", "librechat.kern.yaml"]
+    },
+    "docs/functies/koppelingen.md": {
+      "bronnen": [
+        "docs/document-library*.md",
+        "docs/openbesluitvorming-*.md",
+        "docs/topdesk-*.md",
+        "docs/wetten-opzoeken.md",
+        "docs/wettenindex.md",
+        "docs/cbs-statline.md",
+        "docs/pdok-locaties.md",
+        "docs/officiele-bekendmakingen.md",
+        "docs/omgevingsloket.md",
+        "agents/n8n/workflows/govchat-utility-*.json",
+        "docs/overheidscrawler-bronnen.md",
+        "services/wetten-index/**",
+        "services/openbesluitvorming-*/**"
+      ]
+    },
+    "docs/functies/handleiding-en-rondleiding.md": {
+      "bronnen": [
+        "docs/configurable-manual.md",
+        "docs/manual-content.json",
+        "docs/rondleiding.md",
+        "docs/leeraanbod-ai.md",
+        "docs/apps-en-startscherm.md",
+        "overlay/src/shared/tour*.js",
+        "overlay/src/shared/manual*.js",
+        "overlay/src/apps/start/**",
+        "services/admin-overlay/admin/defaults/manual.json"
+      ]
+    },
+    "docs/functies/beheer.md": {
+      "bronnen": ["docs/beheerpaneel.md", "docs/BRANDING.md", "docs/mededelingen.md", "docs/statuspagina.md", "docs/wijzigingslogboek.md", "docs/inzicht-*.md", "docs/instellingen-vergelijken.md", "docs/beheerders-en-rollen.md", "services/admin-overlay/admin/views/**"]
+    },
+    "docs/functies/voor-beslissers.md": {
+      "bronnen": ["docs/dpia.md", "docs/kwaliteit-en-beveiliging.md", "docs/compliance/**", "GOVERNANCE.md"]
+    },
+    "docs/apps/overzicht.md": {
+      "bronnen": ["docs/apps-en-startscherm.md", "services/admin-overlay/apps.json", "functionaliteiten/**"]
+    },
+    "docs/apps/versimpelaar.md": {
+      "bronnen": ["docs/versimpelaar*.md", "overlay/src/apps/versimpelaar/**"]
+    },
+    "docs/apps/vertaler.md": {
+      "bronnen": ["docs/vertaler.md", "overlay/src/apps/vertaler/**"]
+    },
+    "docs/apps/live-transcriptie.md": {
+      "bronnen": ["docs/transcriptie*.md", "overlay/src/apps/transcriptie/**"]
+    },
+    "docs/apps/anonimiseren.md": {
+      "bronnen": ["docs/anonimiseren.md", "overlay/src/apps/anonimiseren/**", "services/anonimiseren/**"]
+    },
+    "docs/apps/beleidskompas.md": {
+      "bronnen": ["docs/beleidskompas.md", "overlay/src/apps/beleidskompas/**", "agents/beleidskompas/**"]
+    },
+    "docs/beheer/hoe-het-werkt.md": {
+      "bronnen": ["docs/hoe-het-werkt.md", "docs/releases.md", "docs/uitrolrepository.md", "CONTRIBUTING.md"]
+    },
+    "docs/beheer/instellingen.md": {
+      "bronnen": ["docs/migraties.md", "docs/serverspecifieke-instellingen.md", "UPGRADE.md", "migraties/**"]
+    },
+    "docs/beheer/beheerpaneel.md": {
+      "bronnen": ["docs/beheerpaneel.md", "docs/beheerpaneel-instellingen.json", "services/admin-overlay/admin/views/**"],
+      "gegenereerd": "Wordt bij elke deploy gemaakt door npm run beheer:sync. Pas de generator aan, niet de pagina."
+    },
+    "docs/beheer/omgevingsvariabelen.mdx": {
+      "bronnen": [".env*.example"],
+      "gegenereerd": "De tabel komt bij elke deploy uit .env.example via npm run beheer:sync."
+    },
+    "docs/beheer/deployment.md": {
+      "bronnen": ["docs/deployment-configuration.md", "docs/kubernetes.md", "docs/kern-en-profielen.md", "docs/images-uit-ci.md", "docs/nginx-security.md", "docs/services.md", "docker-compose*.yml", "charts/**"]
+    },
+    "docs/beheer/bijwerken.md": {
+      "bronnen": ["docs/bijwerken.md", "docs/releases.md", "UPGRADE.md", "CHANGELOG.md", "releases/**"]
+    },
+    "docs/handleidingen/librechat-pre-release.md": {
+      "bronnen": ["README.md", "Makefile", "docs/kern-en-profielen.md", "docs/functionaliteiten.md", "docker-compose.yml"]
+    },
+    "docs/handleidingen/sso-configuratie.md": {
+      "bronnen": ["docs/deployment-configuration.md", "docs/beheerders-en-rollen.md", "docker-compose.sso-only.yml", ".env.example"]
+    },
+    "docs/handleidingen/deployment/overzicht.md": {
+      "bronnen": ["docker-compose.yml", "docs/kern-en-profielen.md", "docs/deployment-configuration.md"]
+    },
+    "docs/handleidingen/deployment/generieke-vm.md": {
+      "bronnen": ["README.md"]
+    },
+    "docs/handleidingen/deployment/azure-vm.md": {
+      "bronnen": ["README.md"]
+    },
+    "docs/handleidingen/deployment/aws-ec2.md": {
+      "bronnen": ["README.md"]
+    },
+    "docs/handleidingen/librechat-omgevingsvariabelen.md": {
+      "bronnen": [],
+      "geen_bron": "Verwijst alleen door naar de beheerdocumentatie."
+    },
+    "docs/handleidingen/omgevingsvariabelen.md": {
+      "bronnen": [],
+      "geen_bron": "Archief van de vorige versie (OpenWebUI)."
+    },
+    "docs/handleidingen/snelle-start.md": {
+      "bronnen": [],
+      "geen_bron": "Archief van de vorige versie (OpenWebUI)."
+    },
+    "docs/architectuur/componenten.md": {
+      "bronnen": ["docker-compose.yml", "docs/kern-en-profielen.md", "docs/services.md"]
+    },
+    "docs/architectuur/infrastructuur.md": {
+      "bronnen": ["docker-compose.yml", "docs/kubernetes.md", "docs/deployment-configuration.md"]
+    },
+    "docs/architectuur/librechat.md": {
+      "bronnen": ["librechat.yaml", "docs/librechat-upgrades.md", "docs/retention-policy.md", "overlay/native/**"]
+    },
+    "docs/architectuur/litellm.md": {
+      "bronnen": ["litellm/**"]
+    },
+    "docs/architectuur/live-tool-calling.md": {
+      "bronnen": ["docs/live-tool-calling.md", "bridge/**", "n8n-openai-bridge/**"]
+    },
+    "docs/architectuur/n8n.md": {
+      "bronnen": ["agents/README.md", "agents/CONTRIBUTING.md", "n8n/**"]
+    },
+    "docs/architectuur/qdrant.md": {
+      "bronnen": ["docs/kern-en-profielen.md", "services/vector-sync/**"]
+    },
+    "docs/visie/wat-is-govchat-nl.md": {
+      "bronnen": ["README.md"]
+    },
+    "docs/visie/governance.md": {
+      "bronnen": ["GOVERNANCE.md", "MAINTAINERS.md", "CONTRIBUTING.md"]
+    },
+    "docs/visie/licenties.md": {
+      "bronnen": ["LICENSE", "LICENSES/**", "REUSE.toml"]
+    },
+    "docs/visie/roadmap.mdx": {
+      "bronnen": [],
+      "geen_bron": "Komt uit het GitHub Project; de deploy ververst src/data/roadmap.json."
+    },
+    "docs/community/overzicht.md": {
+      "bronnen": ["CONTRIBUTING.md", "SECURITY.md", "CODE_OF_CONDUCT.md"]
+    },
+    "docs/community/bijeenkomsten.md": {
+      "bronnen": [],
+      "geen_bron": "Agenda van de community, wordt met de hand bijgehouden."
+    },
+    "docs/community/website-bijhouden.md": {
+      "bronnen": [],
+      "geen_bron": "Uitleg over deze kaart."
+    },
+    "docs/community/wie-gebruikt-govchat-nl.mdx": {
+      "bronnen": [],
+      "geen_bron": "Gegevens komen van de organisaties zelf."
+    },
+    "docs/implementaties/provincie-limburg.md": {
+      "bronnen": ["docs/dpia.md"],
+      "opmerking": "Praktijkverhaal over de vorige versie; alleen de DPIA-link volgt de hoofdrepository."
+    },
+    "docs/implementaties/gemeente-meierijstad.md": {
+      "bronnen": [],
+      "geen_bron": "Praktijkverhaal over de vorige versie."
+    },
+    "docs/implementaties/gemeente-nijmegen.md": {
+      "bronnen": [],
+      "geen_bron": "Praktijkverhaal over de vorige versie."
+    }
+  },
+  "afbeeldingen": [
+    {
+      "patroon": "static/img/beheer/*.png",
+      "versie": "dev",
+      "maken": "node scripts/beheerpaneel-schermafbeeldingen.js <map> in de hoofdrepository, met verzonnen gegevens. Kopieer de bestanden naar static/img/beheer/.",
+      "bronnen": ["services/admin-overlay/admin/views/**", "scripts/beheerpaneel-schermafbeeldingen.js"]
+    },
+    {
+      "patroon": "static/img/rondleiding/*.png",
+      "versie": "main",
+      "maken": "Schermafbeeldingen van de chat, het startscherm, het inlogscherm en het appmenu, gemaakt met de testserver van de overlay (tests/app-access/ux-demo-server.cjs) en een verzonnen gebruiker. Nooit een echte naam of echte gesprekken.",
+      "bronnen": ["overlay/src/apps/start/**", "overlay/src/shared/tour*.js", "overlay/src/launcher.*", "branding/**", "docker-compose.override.yml", "overlay/locales/**"]
+    },
+    {
+      "patroon": "static/img/home/*.png",
+      "versie": "dev",
+      "maken": "Uitsneden van het startscherm, de chat en de apps voor de homepage, met een verzonnen gebruiker (Demo).",
+      "bronnen": ["overlay/src/apps/start/**", "overlay/src/apps/beleidskompas/**"]
+    },
+    {
+      "patroon": "static/img/functies/handleiding.png",
+      "versie": "dev",
+      "maken": "De handleiding uit services/admin-overlay/admin/defaults/manual.json, geopend met tests/manual/browser-fixture.cjs.",
+      "bronnen": ["overlay/src/shared/manual*.js", "overlay/src/shared/manual.css", "services/admin-overlay/admin/defaults/manual.json", "docs/manual-content.json"]
+    },
+    {
+      "patroon": "static/img/functies/{startscherm-nieuw,startscherm-wat-is-er-nieuw,wat-is-er-nieuw-rondleiding}.png",
+      "versie": "dev",
+      "maken": "Het startscherm en de rondleiding Wat is er nieuw, met een verzonnen gebruiker.",
+      "bronnen": ["overlay/src/apps/start/**", "overlay/src/shared/tour*.js"]
+    },
+    {
+      "patroon": "static/img/functies/{grafiek-*,procesdiagram,office-*,modelkeuze,kennisbank-*}.png",
+      "versie": "main",
+      "maken": "Gesprekken met verzonnen vragen in de chat, met de testserver van de overlay.",
+      "bronnen": ["overlay/src/shared/chart*.js", "overlay/src/shared/diagram*.js", "overlay/src/shared/charts.css", "overlay/src/shared/diagrams.css", "services/admin-overlay/admin/lib/office*.js", "librechat.yaml"]
+    },
+    {
+      "patroon": "static/img/functies/{versimpelaar,vertaler,transcriptie-*,anonimiseren-*}.png",
+      "versie": "main",
+      "maken": "De app met een verzonnen voorbeeldtekst of voorbeeldbestand.",
+      "bronnen": ["overlay/src/apps/versimpelaar/**", "overlay/src/apps/vertaler/**", "overlay/src/apps/transcriptie/**", "overlay/src/apps/anonimiseren/**"]
+    },
+    {
+      "patroon": "static/img/functies/{mededeling,statuspagina,beheer-overzicht}.png",
+      "versie": "main",
+      "maken": "Schermen van het beheerpaneel en de chat met een verzonnen mededeling.",
+      "bronnen": ["services/admin-overlay/admin/views/**"]
+    },
+    {
+      "patroon": "static/img/apps/*",
+      "versie": "archief",
+      "maken": "Afbeeldingen uit de vorige versie. Niet meer bijwerken; vervang ze door een nieuwe afbeelding in static/img/functies/.",
+      "bronnen": []
+    },
+    {
+      "patroon": "static/img/{handleidingen,meierijstad}/*",
+      "versie": "archief",
+      "maken": "Afbeeldingen bij de vorige versie en de praktijkverhalen.",
+      "bronnen": []
+    },
+    {
+      "patroon": "static/img/{lego,banner,govchat-logo,logo,deelkaart,docusaurus,favicon*}.*",
+      "versie": "website",
+      "maken": "Illustraties en logo's van de website zelf.",
+      "bronnen": []
+    },
+    {
+      "patroon": "static/img/lego/*",
+      "versie": "website",
+      "maken": "Illustraties van de website zelf.",
+      "bronnen": []
+    }
+  ]
+}

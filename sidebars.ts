@@ -96,6 +96,7 @@ const sidebars: SidebarsConfig = {
         'community/overzicht',
         'community/wie-gebruikt-govchat-nl',
         'community/bijeenkomsten',
+        'community/website-bijhouden',
       ],
     },
     'ai-geletterdheid',
