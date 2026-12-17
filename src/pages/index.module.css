@@ -110,6 +110,57 @@
   transform: translateY(-2px);
 }
 
+.heroSmall {
+  margin-top: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.9rem;
+}
+
+.heroSmall a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.heroLead {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1rem;
+  max-width: 30rem;
+  margin-bottom: 1.5rem;
+}
+
+.heroShots {
+  position: relative;
+  margin: 0;
+  padding-bottom: 18%;
+}
+
+.heroShotMain,
+.heroShotSide {
+  display: block;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.heroShotMain {
+  width: 88%;
+}
+
+.heroShotSide {
+  position: absolute;
+  right: 0;
+  bottom: 2rem;
+  width: 58%;
+}
+
+.heroCaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.8rem;
+}
+
 .heroImageWrapper {
   border-radius: 12px;
   overflow: hidden;
