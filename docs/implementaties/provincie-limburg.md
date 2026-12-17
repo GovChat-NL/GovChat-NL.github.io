@@ -3,6 +3,8 @@ sidebar_position: 1
 title: "Provincie Limburg (LAICA)"
 ---
 
+import PdfVoorbeeld from '@site/src/components/PdfVoorbeeld';
+
 # Provincie Limburg (LAICA)
 
 Provincie Limburg was de eerste organisatie die GovChat-NL in productie nam, onder de naam **LAICA** (Limburgse AI Chat Assistent). Met meer dan 1.000 actieve gebruikers was dit de grootste implementatie van de vorige versie, die op Open WebUI draaide.
@@ -24,6 +26,12 @@ Voor de nieuwe stack heeft de Provincie Limburg een **Data Protection Impact Ass
 | Beoordeelde omgeving | LAICA / GovChat-NL V4 met LibreChat en n8n |
 
 De gepubliceerde versie is geanonimiseerd volgens de Wet open overheid. De naam van de FG en een handtekening zijn weggelakt op grond van artikel 5.1, tweede lid, onder e (eerbiediging van de persoonlijke levenssfeer). De DPIA staat ook in de [GitHub-repository](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/dpia.md).
+
+### Bekijk de DPIA
+
+Je kunt de DPIA hieronder lezen zonder hem te downloaden.
+
+<PdfVoorbeeld src="/documents/dpia/provincie-limburg-dpia.pdf" titel="DPIA LAICA / GovChat-NL V4 van de Provincie Limburg" />
 
 :::warning[Organisatiespecifieke beoordeling]
 Deze DPIA wordt gedeeld als praktijkvoorbeeld. Het document is geen algemene goedkeuring van GovChat-NL en vervangt niet de beoordeling van de eigen gegevensverwerkingen, configuratie, leveranciers en privacyrisico's. Elke organisatie blijft zelf verantwoordelijk voor de eigen AVG-naleving en voor het bepalen of een eigen of geactualiseerde DPIA nodig is.
