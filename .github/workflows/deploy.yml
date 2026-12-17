@@ -58,6 +58,22 @@ jobs:
             git checkout -- src/data/beheer.json docs/beheer/beheerpaneel.md
           fi
 
+      # Bij de geplande run: welke pagina's en afbeeldingen raken de PR's die de
+      # afgelopen zes uur in de hoofdrepository zijn gemerged? Zie
+      # docs/community/website-bijhouden.md. Dit verandert niets aan de website.
+      - name: Pagina's om na te lopen
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          sinds=$(date -u -d '6 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          {
+            echo "# Pagina's om na te lopen sinds $sinds"
+            echo
+            npm run --silent paginakaart -- --sinds "$sinds"
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Bouw website
         run: npm run build
 
