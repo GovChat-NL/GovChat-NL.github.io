@@ -37,6 +37,12 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#pdok) |
 | Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#omgevingsloket-dso) |
+| Rechtspraak | Uitspraken van de Raad van State en andere rechters zoeken, met ECLI en link | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#rechtspraak) |
+| KVK Handelsregister | Rechtsvorm, activiteiten en status van een bedrijf op KVK-nummer | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#kvk-handelsregister) |
+| Ruimtelijke plannen | Bestemmingsplan en bestemming op een adres | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#ruimtelijke-plannen) |
+| KNMI | Gemeten weer- en klimaatgegevens, ook als grafiek of Excel | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#knmi) |
+| Erfgoed | Rijksmonumenten en beschermde gezichten op een adres | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#erfgoed) |
+| TED | Europese aanbestedingen zoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#europese-aanbestedingen-ted) |
 
 ### Bronnen van de eigen organisatie
 
