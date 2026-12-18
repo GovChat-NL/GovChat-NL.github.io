@@ -76,6 +76,12 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel |
 | Officiële bekendmakingen | Zoeken in onder meer Gemeenteblad en Staatscourant | Ontwikkelversie, optioneel |
 | Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie, optioneel |
+| Rechtspraak | Uitspraken van de Raad van State en andere rechters zoeken, met ECLI en link | Ontwikkelversie, optioneel |
+| KVK Handelsregister | Rechtsvorm, activiteiten en status van een bedrijf op KVK-nummer | Ontwikkelversie, optioneel |
+| Ruimtelijke plannen | Bestemmingsplan en bestemming op een adres | Ontwikkelversie, optioneel |
+| KNMI | Gemeten weer- en klimaatgegevens, ook als grafiek of Excel | Ontwikkelversie, optioneel |
+| Erfgoed | Rijksmonumenten en beschermde gezichten op een adres | Ontwikkelversie, optioneel |
+| TED | Europese aanbestedingen zoeken | Ontwikkelversie, optioneel |
 
 ## Handleiding en rondleiding
 
