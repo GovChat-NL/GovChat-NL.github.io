@@ -129,8 +129,8 @@ const FeatureList: FeatureItem[] = [
   {
     title: 'Snel uitproberen',
     Icon: IconBook,
-    description: 'Start GovChat-NL op één server met Docker Compose, met de hulpmiddelen en apps meteen klaar.',
-    link: '/docs/handleidingen/librechat-pre-release',
+    description: 'Zie de chat binnen tien minuten werken op je eigen laptop met make demo: alleen Docker, geen sleutels of modelaanbieder.',
+    link: '/docs/handleidingen/probeer-het',
   },
 ];
 

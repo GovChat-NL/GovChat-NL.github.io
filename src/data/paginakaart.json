@@ -369,6 +369,14 @@
     "docs/implementaties/gemeente-nijmegen.md": {
       "bronnen": [],
       "geen_bron": "Praktijkverhaal over de vorige versie."
+    },
+    "docs/handleidingen/probeer-het.md": {
+      "bronnen": [
+        "docs/demo.md",
+        "scripts/demo.sh",
+        "demo/**",
+        "Makefile"
+      ]
     }
   },
   "afbeeldingen": [
@@ -478,6 +486,16 @@
       "versie": "website",
       "maken": "Illustraties van de website zelf.",
       "bronnen": []
+    },
+    {
+      "patroon": "static/img/probeer-het/*.jpg",
+      "versie": "dev",
+      "maken": "node tests/e2e/demo.js in de hoofdrepository met Playwright geïnstalleerd; de PNG-schermafbeeldingen komen in <DEMO_MAP>-rapport/schermafbeeldingen; sla ze hier op als JPEG. Alleen verzonnen gegevens van het nepmodel.",
+      "bronnen": [
+        "demo/**",
+        "scripts/demo.sh",
+        "tests/e2e/demo.js"
+      ]
     }
   ],
   "buiten_de_website": [
