@@ -4124,6 +4124,32 @@
       "onderdeel": "Taalmodellen (LiteLLM)"
     },
     {
+      "naam": "LITELLM_FALLBACK_RETRIES",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Nieuwe pogingen bij het gevraagde model voordat LiteLLM uitwijkt (0-5). Leeg = 2.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_FALLBACKS",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Uitwijkmodel (docs/uitwijkmodel.md): welk model LiteLLM gebruikt als een model niet reageert of een limiet bereikt. Leeg = nooit uitwijken; er gaat dan nooit ongemerkt een verzoek naar een ander model. Vorm: model=uitwijkmodel, meer modellen gescheiden door puntkomma's, meer uitwijkmodellen door komma's. Voorbeeld: LITELLM_FALLBACKS='govchat-default=govchat-uitwijk; gpt-5.4=govchat-uitwijk' Een keuze in GovChat Admin → Assistent en modellen → Uitwijkmodel gaat voor. Let op privacy en contracten: kies bij voorkeur dezelfde aanbieder en regio.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
       "naam": "LITELLM_LOG_LEVEL",
       "standaard": "WARNING",
       "ingebouwd": "",
@@ -4297,6 +4323,58 @@
       "standaard": "litellmadmin",
       "ingebouwd": "",
       "uitleg": "",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_UITWIJK_API_BASE",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Optioneel: het voorbeeldmodel govchat-uitwijk in litellm/config.yaml (zet daar het blok aan). Bijvoorbeeld azure/<deployment> in dezelfde regio.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_UITWIJK_API_KEY",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Optioneel: het voorbeeldmodel govchat-uitwijk in litellm/config.yaml (zet daar het blok aan). Bijvoorbeeld azure/<deployment> in dezelfde regio.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": true,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_UITWIJK_API_VERSION",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Optioneel: het voorbeeldmodel govchat-uitwijk in litellm/config.yaml (zet daar het blok aan). Bijvoorbeeld azure/<deployment> in dezelfde regio.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_UITWIJK_MODEL",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Optioneel: het voorbeeldmodel govchat-uitwijk in litellm/config.yaml (zet daar het blok aan). Bijvoorbeeld azure/<deployment> in dezelfde regio.",
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
@@ -7836,7 +7914,7 @@
         "pagina": "orchestrator-editor",
         "naam": "Assistent en modellen",
         "groep": "Assistent",
-        "wat": "De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, de hulpmiddelen in de chat en welke workflows bewust uit blijven.",
+        "wat": "De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, het uitwijkmodel voor als een model niet reageert of een limiet bereikt, de hulpmiddelen in de chat en welke workflows bewust uit blijven.",
         "documenten": [
           "docs/orchestrator-display-name.md",
           "docs/orchestrator-model-choice.md",
@@ -7844,7 +7922,8 @@
           "docs/orchestrator-utility-tools.md",
           "docs/officiele-bekendmakingen.md",
           "docs/workflows-gericht-laden.md",
-          "docs/tekstherkenning.md"
+          "docs/tekstherkenning.md",
+          "docs/uitwijkmodel.md"
         ],
         "bestanden": [
           "orchestrator-config.json",
@@ -7852,7 +7931,8 @@
           "private/orchestrator-models.json",
           "private/orchestrator-prompt.json",
           "private/n8n-disabled-workflows.json",
-          "private/document-ocr.json"
+          "private/document-ocr.json",
+          "private/model-fallbacks.json"
         ],
         "omgevingsvariabelen": [
           "N8N_ORCHESTRATOR_DISPLAY_NAME",
@@ -7889,7 +7969,9 @@
           "DOCUMENT_FIGURES_ENABLED",
           "DOCUMENT_FIGURES_MODEL",
           "DOCUMENT_FIGURES_MAX_PAGES",
-          "DOCUMENT_FIGURES_TIMEOUT_MS"
+          "DOCUMENT_FIGURES_TIMEOUT_MS",
+          "LITELLM_FALLBACKS",
+          "LITELLM_FALLBACK_RETRIES"
         ],
         "alleenEnv": [
           {

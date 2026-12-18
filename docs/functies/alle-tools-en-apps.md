@@ -112,6 +112,7 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Vernieuwd startscherm](./handleiding-en-rondleiding#een-vernieuwd-startscherm) | Startscherm met begroeting, accountmenu, Wat is er nieuw en Wat de assistent kan | Beschikbaar |
 | [Meer leren over AI](./handleiding-en-rondleiding#meer-leren-over-ai) | Na de rondleiding en in de handleiding links naar leeraanbod over AI, die de beheerder kiest | Beschikbaar |
 | [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Beschikbaar |
+| [Uitwijkmodel](./beheer#uitwijkmodel) | Een ander, vooraf gekozen model laten invallen als een model niet reageert of een limiet bereikt, zodat de chat en de apps blijven werken | Ontwikkelversie, optioneel |
 | [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Beschikbaar |
 | [Instellingen vergelijken](./beheer#instellingen-vergelijken-tussen-servers) | Controleren of twee servers dezelfde instellingen hebben, bijvoorbeeld test en productie | Beschikbaar |
 | [Functionaliteiten aan- en uitzetten](../beheer/beheerpaneel#functionaliteiten) | Een app of hulpmiddel met één schakelaar helemaal aan of uit zetten: knop, tool en API verdwijnen samen | Beschikbaar |

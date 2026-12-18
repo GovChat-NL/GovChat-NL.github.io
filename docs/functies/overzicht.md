@@ -110,6 +110,7 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Beheerpaneel | Assistent, apps, handleiding en bronnen instellen | Beschikbaar |
 | Apps instellen in het beheerpaneel | Bewaartermijnen en keuzes van Transcriptie, Vertaler en Office-documenten | Beschikbaar |
 | Huisstijl en teksten | Naam, logo, handleiding en de waarschuwing onder de chat aanpassen | Beschikbaar |
+| Uitwijkmodel | Een ander model laten invallen als een model niet reageert of een limiet bereikt. Zie [uitwijkmodel](./beheer#uitwijkmodel) | Ontwikkelversie, optioneel |
 | Nieuwe indeling van het beheerpaneel | Alle pagina's in één stijl, met één navigatie | Beschikbaar |
 | Mededelingen | Een bericht tonen boven de chat en de apps | Beschikbaar |
 | Statuspagina | Zien of alle onderdelen bereikbaar zijn | Beschikbaar |
