@@ -57,8 +57,21 @@ Elke pagina heeft dezelfde zijbalk:
 | Toegang en controle | Wijzigingslogboek | Aanmeldingen en elke wijziging in het paneel |
 | Toegang en controle | Beveiliging (ontwikkelversie) | Mislukte aanmeldingen, actieve sessies, een controle van de instellingen en toegestane netwerken |
 | Toegang en controle | Signalering (ontwikkelversie) | Meldingen per mail of webhook, het logboek naar een SIEM en de leeftijd van sleutels |
+| Toegang en controle | Dashboard en maandrapport (ontwikkelversie) | Een eigen dashboard met blokken over beveiliging, gebruik en kosten, vier voorinstellingen, en een maandrapport dat je als PDF opslaat |
 
 Het paneel is alleen bereikbaar voor beheerders en staat los van de chat. Een beheerder meldt zich aan met één beheerderswachtwoord, of met het eigen account van de organisatie, met vier rollen: volledig beheer, teksten en mededelingen, apps en toegang, en alleen lezen. Een beheerder ziet dan alleen de pagina's die bij zijn rol horen.
+
+## Dashboard en maandrapport
+
+*Status: Ontwikkelversie.*
+
+Naast het overzicht heeft elke beheerder een eigen **dashboard**. Je kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik of Kosten) of stelt zelf samen welke blokken je ziet, in welke volgorde en hoe groot. Een indeling kun je opslaan als standaard voor iedereen, en desgewenst vastzetten. Het dashboard gebruikt de cijfers die het paneel al heeft; er komen geen nieuwe gegevens bij.
+
+![Het dashboard met de voorinstelling Overzicht (verzonnen gegevens)](/img/beheer/mijn-dashboard.png)
+
+Het **maandrapport** zet gebruik, kosten per model, kwaliteit en beveiliging van één maand bij elkaar, met de verandering ten opzichte van de maand ervoor. Met "Afdrukken of opslaan als PDF" bewaar of deel je het. Het rapport bevat alleen aantallen, geen gespreksinhoud en geen namen.
+
+De standaardvoorinstelling, het vastzetten en of het dashboard na het aanmelden opent, stel je in met `GOVCHAT_DASHBOARD_PRESET`, `GOVCHAT_DASHBOARD_LOCKED` en `GOVCHAT_DASHBOARD_HOME`, of in het paneel zelf (dat wint).
 
 ## Mededelingen aan gebruikers
 

@@ -118,5 +118,6 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Gebruik en kwaliteit van apps | Taken, mislukte taken en duur per app, responstijd per model, uploads, en een budgetmeter | Ontwikkelversie |
 | Beveiliging | Mislukte aanmeldingen, actieve sessies, een controle van de beveiligingsinstellingen en toegestane netwerken voor het beheerpaneel | Ontwikkelversie |
 | Signalering | Meldingen per mail of webhook bij bijvoorbeeld veel mislukte aanmeldingen of een kostenpiek, het logboek naar een SIEM, en de leeftijd van sleutels | Ontwikkelversie |
+| Dashboard en maandrapport | Kies zelf welke cijfers over beveiliging, gebruik en kosten je ziet, en bewaar of deel een maandoverzicht als PDF | Ontwikkelversie |
 | Voorbeeldkaart bij gedeelde links | Een gedeelde link toont een kaart met het logo, de naam en de kleur van de organisatie | Ontwikkelversie |
 | Configuratie controleren | Vóór het starten met `make controleer-config` zien welke waarden in `.env` ontbreken of niet kloppen | Ontwikkelversie |

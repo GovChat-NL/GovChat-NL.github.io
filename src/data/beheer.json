@@ -2330,6 +2330,45 @@
       "onderdeel": "Overig"
     },
     {
+      "naam": "GOVCHAT_DASHBOARD_HOME",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Eigen dashboard (GovChat Admin → Dashboard). Zie docs/dashboard.md. Het paneel gaat voor. false: na het aanmelden het dashboard openen in plaats van het overzicht",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Dashboard",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_DASHBOARD_LOCKED",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Eigen dashboard (GovChat Admin → Dashboard). Zie docs/dashboard.md. Het paneel gaat voor. false: iedereen ziet de standaardindeling, geen eigen indeling",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Dashboard",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_DASHBOARD_PRESET",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Eigen dashboard (GovChat Admin → Dashboard). Zie docs/dashboard.md. Het paneel gaat voor. overzicht (of cybersecurity, gebruik, kosten): standaardindeling",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Dashboard",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
       "naam": "GOVCHAT_DATA_ROOT",
       "standaard": "/opt/librechat",
       "ingebouwd": "",
@@ -3412,7 +3451,7 @@
       "naam": "GOVCHAT_START_ENABLED",
       "standaard": "",
       "ingebouwd": "",
-      "uitleg": "Startscherm na het inloggen (/start/). Leeg volgt de standaard uit overlay/defaults/apps.json: aan, met het logo, een begroeting, de titel 'Waarmee kan ik je helpen?', een vraagveld voor de chat zonder voorbeeldvragen en het blok 'Verder waar je was'. Zodra een beheerder in GovChat Admin onder Apps opslaat, geldt wat daar staat. Zie docs/apps-en-startscherm.md.",
+      "uitleg": "Startscherm na het inloggen (/start/). Leeg volgt de standaard uit overlay/defaults/apps.json: aan, met het logo, een begroeting, de titel 'Waarmee kan ik je helpen?', een vraagveld voor de chat zonder voorbeeldvragen en het blok 'Verder waar je was'. Ook een lijst zonder startscherm (een oudere standaardmap of een eerder opgeslagen lijst) krijgt het startscherm; 'false' houdt het uit. Zodra een beheerder in GovChat Admin onder Apps opslaat, geldt wat daar staat. Zie docs/apps-en-startscherm.md.",
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
@@ -3477,7 +3516,7 @@
       "naam": "GOVCHAT_START_SUBTITLE",
       "standaard": "",
       "ingebouwd": "",
-      "uitleg": "Startscherm na het inloggen (/start/). Leeg volgt de standaard uit overlay/defaults/apps.json: aan, met het logo, een begroeting, de titel 'Waarmee kan ik je helpen?', een vraagveld voor de chat zonder voorbeeldvragen en het blok 'Verder waar je was'. Zodra een beheerder in GovChat Admin onder Apps opslaat, geldt wat daar staat. Zie docs/apps-en-startscherm.md.",
+      "uitleg": "Startscherm na het inloggen (/start/). Leeg volgt de standaard uit overlay/defaults/apps.json: aan, met het logo, een begroeting, de titel 'Waarmee kan ik je helpen?', een vraagveld voor de chat zonder voorbeeldvragen en het blok 'Verder waar je was'. Ook een lijst zonder startscherm (een oudere standaardmap of een eerder opgeslagen lijst) krijgt het startscherm; 'false' houdt het uit. Zodra een beheerder in GovChat Admin onder Apps opslaat, geldt wat daar staat. Zie docs/apps-en-startscherm.md.",
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
@@ -3503,7 +3542,7 @@
       "naam": "GOVCHAT_START_TITLE",
       "standaard": "",
       "ingebouwd": "",
-      "uitleg": "Startscherm na het inloggen (/start/). Leeg volgt de standaard uit overlay/defaults/apps.json: aan, met het logo, een begroeting, de titel 'Waarmee kan ik je helpen?', een vraagveld voor de chat zonder voorbeeldvragen en het blok 'Verder waar je was'. Zodra een beheerder in GovChat Admin onder Apps opslaat, geldt wat daar staat. Zie docs/apps-en-startscherm.md.",
+      "uitleg": "Startscherm na het inloggen (/start/). Leeg volgt de standaard uit overlay/defaults/apps.json: aan, met het logo, een begroeting, de titel 'Waarmee kan ik je helpen?', een vraagveld voor de chat zonder voorbeeldvragen en het blok 'Verder waar je was'. Ook een lijst zonder startscherm (een oudere standaardmap of een eerder opgeslagen lijst) krijgt het startscherm; 'false' houdt het uit. Zodra een beheerder in GovChat Admin onder Apps opslaat, geldt wat daar staat. Zie docs/apps-en-startscherm.md.",
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
@@ -7734,6 +7773,38 @@
         ],
         "terug": "Terug naar standaard (bij gedeelde links: Terug naar serverinstellingen)",
         "direct": "Spraaktaal en rondleiding na het herladen van de chatpagina; gedeelde links direct."
+      },
+      {
+        "pagina": "mijn-dashboard",
+        "naam": "Dashboard",
+        "groep": "",
+        "wat": "Een eigen dashboard met blokken over beveiliging, gebruik en kosten. Elke beheerder kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik, Kosten) of stelt zelf blokken, volgorde en grootte samen. Een beheerder kan een indeling opslaan als standaard voor iedereen en die vastzetten. Vanaf hier open je ook het maandrapport, dat je als PDF opslaat.",
+        "documenten": [
+          "docs/dashboard.md"
+        ],
+        "bestanden": [
+          "private/dashboard-settings.json",
+          "private/dashboards.json"
+        ],
+        "omgevingsvariabelen": [
+          "GOVCHAT_DASHBOARD_PRESET",
+          "GOVCHAT_DASHBOARD_LOCKED",
+          "GOVCHAT_DASHBOARD_HOME"
+        ],
+        "terug": "Terug naar de serverinstellingen; Mijn indeling verwijderen; Standaardindeling terug naar de voorinstelling",
+        "direct": "Direct. De startpagina geldt bij de volgende aanmelding."
+      },
+      {
+        "pagina": "maandrapport",
+        "naam": "Maandrapport",
+        "groep": "",
+        "wat": "Een rapport over één maand met gebruik, kosten per model, kwaliteit en beveiliging, dat je via het afdrukvenster als PDF opslaat. Er is niets in te stellen.",
+        "documenten": [
+          "docs/dashboard.md"
+        ],
+        "bestanden": [],
+        "omgevingsvariabelen": [],
+        "alleenLezen": "Alleen-lezen rapport. Het wordt in de browser gemaakt uit dezelfde gegevens als het dashboard en niet op de server bewaard."
       },
       {
         "pagina": "status",
