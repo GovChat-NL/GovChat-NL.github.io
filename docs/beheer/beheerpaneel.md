@@ -90,7 +90,7 @@ Meer: [statuspagina.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/s
 
 ### Assistent en modellen
 
-De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, het uitwijkmodel voor als een model niet reageert of een limiet bereikt, de hulpmiddelen in de chat en welke workflows bewust uit blijven.
+De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, de hulpmiddelen in de chat en welke workflows bewust uit blijven.
 
 ![Het scherm Assistent en modellen in GovChat Admin](/img/beheer/orchestrator-editor.png)
 
@@ -131,8 +131,6 @@ De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de mast
 | GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_MODEL` | leeg (ingebouwde standaard) |
 | GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_MAX_PAGES` | leeg (ingebouwde standaard) |
 | GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_TIMEOUT_MS` | leeg (ingebouwde standaard) |
-| GovChat Admin → Assistent en modellen | `LITELLM_FALLBACKS` | leeg (ingebouwde standaard) |
-| GovChat Admin → Assistent en modellen | `LITELLM_FALLBACK_RETRIES` | leeg (ingebouwde standaard) |
 
 **Alleen in `.env`:** `LITELLM_URL`, `LITELLM_API_KEY`. Adres en sleutel van de modelkoppeling zijn geheim of omgevingsspecifiek en staan nooit in het paneel.
 
@@ -142,9 +140,9 @@ De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de mast
 
 **Alleen in `.env`:** `N8N_MANUAL_TOOL_DESCRIPTION`, `N8N_TOPDESK_TOOL_DESCRIPTION`. Een toolbeschrijving is deel van de prompt van de assistent en wordt bij het laden van de workflows ingebakken. Na een wijziging maak je n8n opnieuw aan.
 
-**Bewaard in** `orchestrator-config.json`, `private/orchestrator-name.json`, `private/orchestrator-models.json`, `private/orchestrator-prompt.json`, `private/n8n-disabled-workflows.json`, `private/document-ocr.json`, `private/model-fallbacks.json` in de datamap. **Terug naar `.env`:** Override verwijderen (modelkeuze en masterprompt), Naamoverride verwijderen (naam). **Werkt:** Vanaf het volgende verzoek; herlaad de chatpagina.
+**Bewaard in** `orchestrator-config.json`, `private/orchestrator-name.json`, `private/orchestrator-models.json`, `private/orchestrator-prompt.json`, `private/n8n-disabled-workflows.json`, `private/document-ocr.json` in de datamap. **Terug naar `.env`:** Override verwijderen (modelkeuze en masterprompt), Naamoverride verwijderen (naam). **Werkt:** Vanaf het volgende verzoek; herlaad de chatpagina.
 
-Meer: [orchestrator-display-name.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-display-name.md), [orchestrator-model-choice.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md), [orchestrator-prompt-management.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-prompt-management.md), [orchestrator-utility-tools.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-utility-tools.md), [officiele-bekendmakingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/officiele-bekendmakingen.md), [workflows-gericht-laden.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/workflows-gericht-laden.md), [tekstherkenning.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/tekstherkenning.md), [uitwijkmodel.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/uitwijkmodel.md).
+Meer: [orchestrator-display-name.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-display-name.md), [orchestrator-model-choice.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md), [orchestrator-prompt-management.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-prompt-management.md), [orchestrator-utility-tools.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-utility-tools.md), [officiele-bekendmakingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/officiele-bekendmakingen.md), [workflows-gericht-laden.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/workflows-gericht-laden.md), [tekstherkenning.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/tekstherkenning.md).
 
 ### Apps
 
