@@ -64,7 +64,9 @@
         "docs/speech-to-text-language.md",
         "overlay/src/shared/chart*.js",
         "overlay/src/shared/diagram*.js",
-        "services/document-extractor/**"
+        "services/document-extractor/**",
+        "docs/archief.md",
+        "overlay/src/shared/archive-export.js"
       ]
     },
     "docs/functies/modellen-kiezen.md": {
@@ -115,7 +117,9 @@
         "docs/inzicht-*.md",
         "docs/instellingen-vergelijken.md",
         "docs/beheerders-en-rollen.md",
-        "services/admin-overlay/admin/views/**"
+        "services/admin-overlay/admin/views/**",
+        "docs/archief.md",
+        "docs/retention-policy.md"
       ]
     },
     "docs/functies/voor-beslissers.md": {
