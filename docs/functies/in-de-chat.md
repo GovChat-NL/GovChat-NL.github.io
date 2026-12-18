@@ -128,6 +128,23 @@ De assistent kan in één bericht meerdere hulpmiddelen na elkaar gebruiken, waa
 
 Daarbij hoort een tweede verbetering, die in de ontwikkelversie zit: een hulpmiddel dat cijfers ophaalt, bewaart de volledige tabel tijdelijk op de server. De grafiek of de werkmap leest de cijfers daar rechtstreeks uit, zodat het taalmodel ze niet hoeft over te typen.
 
+## Feedback voorstellen als een antwoord niet goed ging
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+Een duim omlaag kost één klik, maar een toelichting schrijft bijna niemand. Soms blijkt uit het gesprek al dat een antwoord niet goed was: de gebruiker verbetert de assistent (*nee, ik bedoelde…*), stelt dezelfde vraag opnieuw of reageert geïrriteerd. Of de assistent zegt zelf dat hij het niet weet. Dan verschijnt onder dat antwoord een rustige kaart met een voorgestelde duim omlaag, een reden en een korte toelichting. De gebruiker kan de tekst aanpassen, verzenden of wegklikken.
+
+![Een voorgestelde feedback onder een antwoord dat niet aansloot](/img/functies/feedbacksuggestie.png)
+
+- Er wordt niets verzonden zonder klik op *Feedback verzenden*.
+- De herkenning gebruikt eenvoudige regels in de browser, zonder taalmodel. De voorgestelde toelichting bevat geen tekst uit het gesprek.
+- Hooguit één kaart per gesprek (instelbaar), en na wegklikken geen nieuwe.
+- De verzonden feedback is een gewone waardering en telt mee onder **Inzicht → Waardering** in het beheerpaneel.
+
+De beheerder zet het aan onderaan **Inzicht → Waardering** of met `GOVCHAT_FEEDBACK_SUGGESTIONS_ENABLED`.
+
+Technische uitleg: [feedback voorstellen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/feedbacksuggesties.md).
+
 ## Wat de assistent bewust niet doet
 
 - Hij voert geen code van het taalmodel uit. Grafieken, diagrammen en bestanden worden gebouwd door code uit de repository, op basis van gegevens die eerst worden gecontroleerd.

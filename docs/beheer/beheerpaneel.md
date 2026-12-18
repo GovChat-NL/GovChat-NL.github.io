@@ -194,7 +194,7 @@ Meer: [configurable-manual.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev
 
 ### Rondleiding
 
-De teksten van de rondleiding voor nieuwe gebruikers, de controlevragen over werken met AI en de teksten en voorbeeldvragen van Wat is er nieuw.
+De teksten van de rondleiding voor nieuwe gebruikers, de controlevragen over werken met AI, de teksten en voorbeeldvragen van Wat is er nieuw, en de teksten van de rondleidingen van het startscherm en de apps.
 
 ![Het scherm Rondleiding in GovChat Admin](/img/beheer/tour-editor.png)
 
@@ -436,12 +436,14 @@ Hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per week e
 | GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_INSIGHTS_ENABLED` | leeg (ingebouwde standaard) |
 | GovChat Admin → Waardering | `GOVCHAT_INSIGHTS_MIN_GROUP` | leeg (ingebouwde standaard) |
 | GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_INSIGHTS_WEEKS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_SUGGESTIONS_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_SUGGESTIONS_MAX` | leeg (ingebouwde standaard) |
 
 **Alleen in `.env`:** `GOVCHAT_INSIGHTS_MONGO_URI`. Het adres bevat het wachtwoord van het leesaccount voor de gesprekkendatabase. Dat hoort niet in de datamap; de migratie 20261217-inzicht-leesaccount vult het.
 
 **Bewaard in** `private/insights-settings.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
 
-Meer: [inzicht-waardering.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-waardering.md).
+Meer: [inzicht-waardering.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-waardering.md), [feedbacksuggesties.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/feedbacksuggesties.md).
 
 ### Gebruik
 
