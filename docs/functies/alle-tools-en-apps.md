@@ -43,6 +43,9 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | KNMI | Gemeten weer- en klimaatgegevens, ook als grafiek of Excel | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#knmi) |
 | Erfgoed | Rijksmonumenten en beschermde gezichten op een adres | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#erfgoed) |
 | TED | Europese aanbestedingen zoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#europese-aanbestedingen-ted) |
+| Register van Overheidsorganisaties | Een overheidsorganisatie met adressen opzoeken, of een lijst van organisaties per soort en provincie | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#register-van-overheidsorganisaties) |
+| Algoritmeregister | Opzoeken welke algoritmes overheden hebben geregistreerd, en een registratie lezen | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#algoritmeregister) |
+| Voertuiggegevens (RDW) | De openbare gegevens bij een kenteken opzoeken, zoals emissieklasse en APK | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#voertuiggegevens-rdw) |
 
 ### Bronnen van de eigen organisatie
 

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "Koppelingen"
-description: "Bronnen die de assistent kan raadplegen: de kennisbank, OpenBesluitvorming, TOPdesk, CBS StatLine, PDOK, officiële bekendmakingen, het Omgevingsloket, Rechtspraak, KVK, ruimtelijke plannen, KNMI, erfgoed en TED."
+description: "Bronnen die de assistent kan raadplegen: de kennisbank, OpenBesluitvorming, TOPdesk, CBS StatLine, PDOK, officiële bekendmakingen, het Omgevingsloket, Rechtspraak, KVK, ruimtelijke plannen, KNMI, erfgoed, TED, het Register van Overheidsorganisaties, het Algoritmeregister en de RDW."
 ---
 
 # Koppelingen
@@ -111,6 +111,24 @@ De assistent zoekt of een adres een rijksmonument is of in een beschermd stads- 
 *Status: Ontwikkelversie. Staat standaard uit.*
 
 De assistent zoekt aankondigingen en gunningen van aanbestedingen boven de Europese drempels in Tenders Electronic Daily van de EU, op zoekwoorden, land, CPV-code, soort, periode en koper. Er is geen sleutel nodig. Technische uitleg: [TED-aanbestedingen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/ted-aanbestedingen.md).
+
+### Register van Overheidsorganisaties
+
+*Status: Ontwikkelversie. Staat standaard uit; de beheerder zet haar aan.*
+
+De assistent zoekt overheidsorganisaties op in het Register van Overheidsorganisaties van de Rijksoverheid: gemeenten, provincies, waterschappen, ministeries, zelfstandige bestuursorganen, veiligheidsregio's en andere organisaties. Een medewerker vraagt bijvoorbeeld *Wat is het postadres van de RDW?* of *Welke waterschappen liggen in Limburg?*. Het antwoord bevat de naam, de soort organisatie, de bezoek- en postadressen en een link naar het register. Gegevens van medewerkers geeft de tool niet door. Technische uitleg: [overheidsorganisaties](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/overheidsorganisaties.md).
+
+### Algoritmeregister
+
+*Status: Ontwikkelversie. Staat standaard uit; de beheerder zet haar aan.*
+
+De assistent zoekt in het Algoritmeregister van de Nederlandse overheid welke algoritmes en AI-systemen overheden hebben geregistreerd. Een medewerker vraagt bijvoorbeeld *Welke provincies gebruiken een algoritme voor subsidiebeoordeling?* of zoekt een voorbeeld voor een eigen registratie. Het antwoord noemt per registratie de organisatie, een korte omschrijving en een link naar het register. Het register is niet volledig, dus de assistent concludeert nooit dat een organisatie iets niet gebruikt omdat het register niets vindt. Technische uitleg: [algoritmeregister](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/algoritmeregister.md).
+
+### Voertuiggegevens (RDW)
+
+*Status: Ontwikkelversie. Staat standaard uit; de beheerder zet haar aan.*
+
+De assistent zoekt de openbare gegevens bij een kenteken op in RDW Open Data: merk, handelsbenaming, kleur, brandstof, emissieklasse, de vervaldatum van de APK en of het voertuig WAM-verzekerd is. Dat helpt bijvoorbeeld bij milieuzones, handhaving of het wagenpark. Er gaat alleen het kenteken naar de RDW, en gegevens over de eigenaar staan niet in de open data. Technische uitleg: [voertuiggegevens via de RDW](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/rdw-voertuiggegevens.md).
 
 ## Eigen bronnen aansluiten
 

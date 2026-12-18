@@ -82,6 +82,9 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | KNMI | Gemeten weer- en klimaatgegevens, ook als grafiek of Excel | Ontwikkelversie, optioneel |
 | Erfgoed | Rijksmonumenten en beschermde gezichten op een adres | Ontwikkelversie, optioneel |
 | TED | Europese aanbestedingen zoeken | Ontwikkelversie, optioneel |
+| Register van Overheidsorganisaties | Overheidsorganisaties en hun adressen opzoeken | Ontwikkelversie, optioneel |
+| Algoritmeregister | Geregistreerde algoritmes van overheden opzoeken | Ontwikkelversie, optioneel |
+| Voertuiggegevens (RDW) | Openbare gegevens bij een kenteken opzoeken | Ontwikkelversie, optioneel |
 
 ## Handleiding en rondleiding
 
