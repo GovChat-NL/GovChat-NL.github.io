@@ -122,6 +122,7 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | Inrichtingsoverzicht | Op het dashboard van het beheerpaneel zien welke onderdelen nog op de standaard staan, met een link naar de plek waar je ze instelt | Beschikbaar |
 | Instellingen importeren | Instellingen van de ene server op de andere zetten, met eerst een overzicht van wat verandert en een reservekopie | Beschikbaar |
 | [Waardering van antwoorden](../beheer/beheerpaneel#waardering) | Zien hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per model, app en hulpmiddel, zonder gespreksinhoud | Beschikbaar |
+| [Feedback voorstellen](in-de-chat#feedback-voorstellen-als-een-antwoord-niet-goed-ging) | De chat stelt een duim omlaag met toelichting voor als uit het gesprek blijkt dat een antwoord niet goed ging; verzenden alleen na een klik | Ontwikkelversie |
 | [Gebruik en kosten](../beheer/beheerpaneel#gebruik) | Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en de kosten per model, met CSV-export | Beschikbaar |
 | Monitoring | Meetgegevens in het Prometheus-formaat voor de eigen monitoring van de organisatie | Beschikbaar |
 | Gebruik en kwaliteit van apps | Per app het aantal taken, mislukte taken en de duur, de responstijd per model, uploads per week, en bereik en budget. Alleen tellingen, geen inhoud | Ontwikkelversie |

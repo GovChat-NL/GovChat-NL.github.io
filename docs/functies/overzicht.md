@@ -124,6 +124,7 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Instellingen importeren | Instellingen van een andere server overnemen, met reservekopie | Beschikbaar |
 | Installeren op Kubernetes | GovChat-NL met een Helm-chart op een Kubernetes-cluster volgens de Haven-standaard installeren | Beschikbaar |
 | Waardering van antwoorden | Zien hoe gebruikers antwoorden waarderen, zonder gespreksinhoud | Beschikbaar |
+| Feedback voorstellen | De chat stelt een duim omlaag met toelichting voor als een antwoord niet goed ging; verzenden alleen na een klik | Ontwikkelversie |
 | Gebruik en kosten | Per maand gebruikers, gesprekken, gebruik per app en kosten per model, met CSV-export | Beschikbaar |
 | Monitoring | Meetgegevens voor de eigen monitoring (Prometheus) | Beschikbaar |
 | Gebruik en kwaliteit van apps | Taken, mislukte taken en duur per app, responstijd per model, uploads, en een budgetmeter | Ontwikkelversie |
