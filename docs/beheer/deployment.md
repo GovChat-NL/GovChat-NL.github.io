@@ -63,7 +63,7 @@ Een functionaliteit hoort na installatie uit te staan, zodat de organisatie haar
 | Staat aan | Staat uit |
 | --- | --- |
 | Chat, assistent, modelkeuze | Afbeeldingen maken (`N8N_ENABLE_IMAGE_TOOL`, `IMAGE_JOBS_ENABLED`) |
-| Versimpelaar, Vertaler, Transcriptie (met het profiel `admin-overlay`) | Anonimiseren (`ANONIMISEREN_ENABLED`) |
+| Versimpelaar, Vertaler, Transcriptie (met het profiel `admin-overlay`) | Anonimiseren (`ANONIMISEREN_ENABLED`), Alt-teksten (`ALT_TEKSTEN_ENABLED`) |
 | Hulpmiddelen: rekenmachine, tijd, feestdagen, NOS- en L1-nieuws, grafieken, diagrammen | TOPdesk (`N8N_ENABLE_TOPDESK_SEARCH`) |
 | Office-documenten (Word, PowerPoint, Excel) | De kennisbank en uploads via Tika (eigen Compose-bestand) |
 | | Mededeling, projecten (v0.8.9), SSO-only |

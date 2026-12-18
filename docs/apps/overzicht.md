@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: "Apps"
-description: "De apps van GovChat-NL: Versimpelaar, Transcriptie, Vertaler, Anonimiseren en Beleidskompas."
+description: "De apps van GovChat-NL: Versimpelaar, Transcriptie, Vertaler, Anonimiseren, Alt-teksten en Beleidskompas."
 ---
 
 # Apps
@@ -16,6 +16,7 @@ De statussen (Beschikbaar, Ontwikkelversie, In review) staan uitgelegd in het [o
 | [Transcriptie](./live-transcriptie) | Wie een vergadering wil uitschrijven en notuleren | Beschikbaar |
 | [Vertaler](./vertaler) | Wie een tekst of document in een andere taal nodig heeft | Beschikbaar |
 | [Anonimiseren](./anonimiseren) | Wie persoonsgegevens in een document moet lakken | Beschikbaar, optioneel |
+| [Alt-teksten](./alt-teksten) | Wie alt-teksten bij afbeeldingen, een Word-document of een PDF moet schrijven | Beschikbaar, optioneel |
 | [Beleidskompas](./beleidskompas) | Wie een beleidsafweging stap voor stap wil maken | Beschikbaar; stap 1 is uitgewerkt |
 | Afbeeldingen maken | Wie een illustratie nodig heeft | Beschikbaar, optioneel |
 

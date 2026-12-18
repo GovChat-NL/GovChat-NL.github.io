@@ -91,6 +91,7 @@ Elke app heeft een eigen scherm voor één taak. Op de pagina's over de apps sta
 - [Transcriptie](../apps/live-transcriptie): een vergadering opnemen en notuleren
 - [Vertaler](../apps/vertaler): een tekst of document vertalen
 - [Anonimiseren](../apps/anonimiseren): een document lakken voor openbaarmaking
+- [Alt-teksten](../apps/alt-teksten): alt-teksten bij afbeeldingen laten voorstellen en beoordelen
 - [Beleidskompas](../apps/beleidskompas): een beleidsafweging in vier stappen
 
 ## Het beheerpaneel
