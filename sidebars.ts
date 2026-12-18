@@ -69,6 +69,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: 'Handleidingen',
       items: [
+        'handleidingen/probeer-het',
         'handleidingen/librechat-pre-release',
         {
           type: 'category',

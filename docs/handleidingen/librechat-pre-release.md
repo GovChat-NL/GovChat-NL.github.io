@@ -8,6 +8,10 @@ description: "Van een lege server naar een werkende GovChat-NL met Docker Compos
 
 Deze handleiding brengt je van een lege Linux-server naar een werkende chat met Docker Compose. Ze volgt de stappen uit de [README van de hoofdrepository](https://github.com/GovChat-NL/GovChat-NL#hoe-installeer-je-het), versie 26.12.0. Draait je organisatie Kubernetes volgens Haven, kijk dan bij [deploymentopties](../beheer/deployment#kubernetes-haven).
 
+:::tip[Eerst even kijken?]
+Met `make demo` draait de chat binnen tien minuten op je laptop, zonder taalmodel of sleutels. Zie [Probeer het in tien minuten](./probeer-het).
+:::
+
 :::warning[Productie]
 Dit is een referentie-installatie. Voor productie komen er keuzes bij over HTTPS, aanmelden, back-ups en bewaartermijnen; zie [voordat je in productie gaat](#voordat-je-in-productie-gaat). Zet geheimen nooit in versiebeheer.
 :::
