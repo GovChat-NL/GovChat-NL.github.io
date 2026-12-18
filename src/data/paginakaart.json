@@ -62,8 +62,10 @@
         "docs/orchestrator-tools-combineren.md",
         "docs/referentiecodes.md",
         "docs/speech-to-text-language.md",
+        "docs/feedbacksuggesties.md",
         "overlay/src/shared/chart*.js",
         "overlay/src/shared/diagram*.js",
+        "overlay/src/shared/feedback*.js",
         "services/document-extractor/**"
       ]
     },
@@ -421,6 +423,15 @@
       "bronnen": [
         "overlay/src/apps/start/**",
         "overlay/src/shared/tour*.js"
+      ]
+    },
+    {
+      "patroon": "static/img/functies/feedbacksuggestie.png",
+      "versie": "dev",
+      "maken": "De browsercontrole van de feedbacksuggestie in de hoofdrepository: node tests/overlay/feedback-suggestion-browser.cjs --shots <map>, met een verzonnen gesprek.",
+      "bronnen": [
+        "overlay/src/shared/feedback*.js",
+        "overlay/src/shared/feedback-suggestion.css"
       ]
     },
     {
