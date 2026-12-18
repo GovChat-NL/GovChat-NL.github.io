@@ -403,38 +403,6 @@ De app aanzetten, welke gegevens worden voorgesteld om te lakken, tekstherkennin
 
 Meer: [anonimiseren.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/anonimiseren.md).
 
-### Alt-teksten
-
-De app aanzetten, het model en de schrijfwijzer, welke bestanden zijn toegestaan, de limieten en de bewaartermijn.
-
-![Het scherm Alt-teksten in GovChat Admin](/img/beheer/alt-teksten-editor.png)
-
-| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
-| --- | --- | --- |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_ENABLED` | leeg, ingebouwd: `false` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_ORCHESTRATOR_HINT` | leeg, ingebouwd: `true` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MODEL` | leeg, ingebouwd: `govchat-default` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_EXTERNAL_MODEL` | leeg, ingebouwd: `true` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_INSTRUCTION` | leeg (ingebouwde standaard) |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_DEFAULT_CONTEXT` | leeg, ingebouwd: `website` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MAX_ALT_CHARS` | leeg, ingebouwd: `150` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_DOCX_ENABLED` | leeg, ingebouwd: `true` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_PDF_ENABLED` | leeg, ingebouwd: `true` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MAX_UPLOAD_BYTES` | leeg, ingebouwd: `26214400` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MAX_IMAGES` | leeg, ingebouwd: `100` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MAX_PAGES` | leeg, ingebouwd: `300` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_CONCURRENCY` | leeg, ingebouwd: `2` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_IMAGE_CONCURRENCY` | leeg, ingebouwd: `3` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_TIMEOUT_MS` | leeg, ingebouwd: `90000` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_RETENTION_DAYS` | leeg, ingebouwd: `7` |
-| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_HISTORY_LIMIT` | leeg, ingebouwd: `25` |
-
-**Alleen in `.env`:** `ALT_TEKSTEN_LITELLM_URL`, `ALT_TEKSTEN_LITELLM_API_KEY`. Adressen en sleutels staan nooit in het paneel.
-
-**Bewaard in** `private/alt-teksten-settings.json` in de datamap. **Terug naar `.env`:** Alles terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
-
-Meer: [alt-teksten.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/alt-teksten.md).
-
 ### Office-documenten
 
 Of de assistent Word, PowerPoint en Excel mag maken, met welke sjablonen, en hoe lang een gemaakt bestand te downloaden is.
@@ -468,14 +436,12 @@ Hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per week e
 | GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_INSIGHTS_ENABLED` | leeg (ingebouwde standaard) |
 | GovChat Admin → Waardering | `GOVCHAT_INSIGHTS_MIN_GROUP` | leeg (ingebouwde standaard) |
 | GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_INSIGHTS_WEEKS` | leeg (ingebouwde standaard) |
-| GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_SUGGESTIONS_ENABLED` | leeg (ingebouwde standaard) |
-| GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_SUGGESTIONS_MAX` | leeg (ingebouwde standaard) |
 
 **Alleen in `.env`:** `GOVCHAT_INSIGHTS_MONGO_URI`. Het adres bevat het wachtwoord van het leesaccount voor de gesprekkendatabase. Dat hoort niet in de datamap; de migratie 20261217-inzicht-leesaccount vult het.
 
 **Bewaard in** `private/insights-settings.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
 
-Meer: [inzicht-waardering.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-waardering.md), [feedbacksuggesties.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/feedbacksuggesties.md).
+Meer: [inzicht-waardering.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-waardering.md).
 
 ### Gebruik
 
