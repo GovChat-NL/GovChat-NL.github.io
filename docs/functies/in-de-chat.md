@@ -94,6 +94,8 @@ Technische uitleg: [documenten in de chat](https://github.com/GovChat-NL/GovChat
 
 Een scan heeft geen tekstlaag. Standaard leest Tesseract zo'n pagina op de eigen server (tekstherkenning of OCR). Dat gaat goed bij nette, rechte scans van getypte tekst, maar minder bij vage kopieën, tabellen, stempels en handschrift. De beheerder kan daarom een OCR-model via LiteLLM aansluiten, zoals Azure Document Intelligence of Mistral OCR. Tesseract blijft dan de terugval. Dit staat standaard uit, want een document met scans verlaat dan de eigen server. Het geldt ook voor uploads in de Versimpelaar, de Vertaler en bij Transcriptie.
 
+In de ontwikkelversie beschrijft een visionmodel ook grafieken en afbeeldingen in een PDF, met het paginanummer erbij. Dat staat standaard aan en gebruikt het visionmodel van de assistent. De beschrijving staat onder de documenttekst, met de waarschuwing dat belangrijke getallen in het origineel gecontroleerd moeten worden. De beheerder kan het uitzetten.
+
 Om de kwaliteit van OCR-modellen te vergelijken zijn er openbare benchmarks:
 
 - [OmniDocBench](https://github.com/opendatalab/OmniDocBench): de meest gebruikte benchmark voor het lezen van documenten, met tekst, tabellen, formules en leesvolgorde. Scores per model staan onder meer op [llm-stats](https://llm-stats.com/benchmarks/omnidocbench).

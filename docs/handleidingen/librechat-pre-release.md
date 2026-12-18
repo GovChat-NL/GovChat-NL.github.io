@@ -64,7 +64,7 @@ docker compose --env-file .env config --quiet
 docker compose --env-file .env --profile admin-overlay up -d
 ```
 
-Het eerste commando controleert alleen of de Compose-bestanden geldig zijn, niet of een geheim leeg is.
+Het eerste commando controleert alleen of de Compose-bestanden geldig zijn, niet of een geheim leeg is. In de ontwikkelversie is er daarvoor `make controleer-config`: dat meldt welke waarden uit stap 2 ontbreken, nog op de voorbeeldwaarde staan of een ongeldig formaat hebben, zonder de waarden te tonen. `make up` draait die controle dan eerst.
 
 Het profiel `admin-overlay` start GovChat Admin mee. Daarop draaien de apps en een deel van de hulpmiddelen van de assistent, zoals grafieken, diagrammen en Office-documenten. Zonder dat profiel werken die niet; `make up` start zonder.
 

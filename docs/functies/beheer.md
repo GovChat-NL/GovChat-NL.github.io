@@ -49,12 +49,14 @@ Elke pagina heeft dezelfde zijbalk:
 | Kennis en bronnen | Beleidskompas | Stappen, documenten, versies en publicatie |
 | Toepassingen | Functionaliteiten | Een app of hulpmiddel met één schakelaar helemaal aan of uit |
 | Toepassingen | Transcriptie, Vertaler, Anonimiseren, Office-documenten | De instellingen per app, zoals bewaartermijnen, talen en sjablonen |
-| Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel |
+| Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel. In de ontwikkelversie ook de kwaliteit van apps, de responstijd per model en een budgetmeter |
 | Inzicht | Foutmeldingen | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft |
 | Toegang en controle | Toegang tot apps | Per app welke groepen of gebruikers hem mogen gebruiken |
 | Toegang en controle | Beheerders en rollen | Welke groepen welke beheerrol krijgen |
 | Toegang en controle | AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen |
 | Toegang en controle | Wijzigingslogboek | Aanmeldingen en elke wijziging in het paneel |
+| Toegang en controle | Beveiliging (ontwikkelversie) | Mislukte aanmeldingen, actieve sessies, een controle van de instellingen en toegestane netwerken |
+| Toegang en controle | Signalering (ontwikkelversie) | Meldingen per mail of webhook, het logboek naar een SIEM en de leeftijd van sleutels |
 
 Het paneel is alleen bereikbaar voor beheerders en staat los van de chat. Een beheerder meldt zich aan met één beheerderswachtwoord, of met het eigen account van de organisatie, met vier rollen: volledig beheer, teksten en mededelingen, apps en toegang, en alleen lezen. Een beheerder ziet dan alleen de pagina's die bij zijn rol horen.
 

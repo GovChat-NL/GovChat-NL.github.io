@@ -24,20 +24,25 @@ De schermafbeeldingen zijn gemaakt met een lege datamap en zonder draaiende stac
 
 ### Overzicht
 
-Startpagina met het inrichtingsoverzicht (per onderdeel ingesteld, nog standaard of bewust standaard gelaten), een tegel per onderdeel, en twee snelle instellingen: de standaardtaal van de microfoonknop en of de rondleiding en de controlevragen aan staan.
+Startpagina met het inrichtingsoverzicht (per onderdeel ingesteld, nog standaard of bewust standaard gelaten), een tegel per onderdeel, en drie snelle instellingen: de standaardtaal van de microfoonknop, wat apps laten zien bij een gedeelde link (omschrijving, afbeelding en kleur) en of de rondleiding, de controlevragen en Wat is er nieuw aan staan.
 
 ![Het scherm Overzicht in GovChat Admin](/img/beheer/dashboard.png)
 
 | Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
 | --- | --- | --- |
+| GovChat Admin → Overzicht | `APP_DESCRIPTION` | leeg (ingebouwde standaard) |
+| GovChat Admin → Overzicht | `APP_IMAGE_URL` | leeg (ingebouwde standaard) |
+| GovChat Admin → Overzicht | `APP_PREVIEW_COLOR` | leeg (ingebouwde standaard) |
+| GovChat Admin → Overzicht | `APP_PREVIEW_IMAGE` | leeg (ingebouwde standaard) |
 | GovChat Admin → Overzicht | `GOVCHAT_ADMIN_SETUP_ACCEPTED` | leeg (ingebouwde standaard) |
 | GovChat Admin → Overzicht | `GOVCHAT_STT_DEFAULT_LANGUAGE` | leeg (ingebouwde standaard) |
 | GovChat Admin → Overzicht | `GOVCHAT_TOUR_MODE` | leeg (ingebouwde standaard) |
 | GovChat Admin → Overzicht | `GOVCHAT_TOUR_QUIZ` | leeg (ingebouwde standaard) |
+| GovChat Admin → Overzicht | `GOVCHAT_TOUR_WHATS_NEW` | leeg (ingebouwde standaard) |
 
-**Bewaard in** `admin-setup.json`, `private/speech-language.json`, `private/tour.json` in de datamap. **Terug naar `.env`:** Terug naar standaard. **Werkt:** Na het herladen van de chatpagina.
+**Bewaard in** `admin-setup.json`, `private/speech-language.json`, `private/link-preview.json`, `private/tour.json` in de datamap. **Terug naar `.env`:** Terug naar standaard (bij gedeelde links: Terug naar serverinstellingen). **Werkt:** Spraaktaal en rondleiding na het herladen van de chatpagina; gedeelde links direct.
 
-Meer: [beheerpaneel.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/beheerpaneel.md), [speech-to-text-language.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/speech-to-text-language.md), [rondleiding.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/rondleiding.md).
+Meer: [beheerpaneel.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/beheerpaneel.md), [speech-to-text-language.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/speech-to-text-language.md), [LINK_PREVIEWS.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/LINK_PREVIEWS.md), [rondleiding.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/rondleiding.md).
 
 ### Status
 
@@ -83,15 +88,35 @@ De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de mast
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_CHART` | `true` |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_DIAGRAM` | `true` |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_WETTEN` | `false` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_WETTEN_INDEX` | `false` |
 | GovChat Admin → Assistent en modellen | `N8N_DISABLED_WORKFLOWS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_BEKENDMAKINGEN` | `false` |
+| GovChat Admin → Assistent en modellen | `N8N_BEKENDMAKINGEN_OWN_ORGANISATIONS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `N8N_BEKENDMAKINGEN_EXCLUDED_TYPES` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `N8N_BEKENDMAKINGEN_DEFAULT_MONTHS` | `12` |
+| GovChat Admin → Assistent en modellen | `N8N_BEKENDMAKINGEN_MAX_RESULTS` | `10` |
+| GovChat Admin → Assistent en modellen | `N8N_BEKENDMAKINGEN_MAX_READ_CHARS` | `20000` |
+| GovChat Admin → Assistent en modellen | `N8N_BEKENDMAKINGEN_CACHE_SECONDS` | `300` |
+| GovChat Admin → Assistent en modellen | `DOCUMENT_OCR_PROVIDER` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `DOCUMENT_OCR_MODEL` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `DOCUMENT_OCR_MAX_PAGES` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `DOCUMENT_OCR_TIMEOUT_MS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_MODEL` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_MAX_PAGES` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_TIMEOUT_MS` | leeg (ingebouwde standaard) |
 
 **Alleen in `.env`:** `LITELLM_URL`, `LITELLM_API_KEY`. Adres en sleutel van de modelkoppeling zijn geheim of omgevingsspecifiek en staan nooit in het paneel.
 
+**Alleen in `.env`:** `DOCUMENT_OCR_LITELLM_URL`, `DOCUMENT_OCR_LITELLM_API_KEY`. Adres en sleutel waarmee de uitleesdienst het OCR-model via LiteLLM aanroept. Leeg betekent LITELLM_URL en LITELLM_API_KEY.
+
+**Alleen in `.env`:** `WETTEN_INDEX_EMBEDDING_MODEL`, `WETTEN_INDEX_QDRANT_API_KEY`, `WETTEN_INDEX_TYPES`, `WETTEN_INDEX_INTERVAL_HOURS`, `WETTEN_INDEX_PAUSE_SECONDS`, `WETTEN_INDEX_MAX_LAWS_PER_RUN`. Instellingen van de dienst wetten-index, die buiten het paneel draait. Het embeddingmodel moet in de dienst en het paneel gelijk zijn; een wissel bouwt de index opnieuw op.
+
 **Alleen in `.env`:** `N8N_MANUAL_TOOL_DESCRIPTION`, `N8N_TOPDESK_TOOL_DESCRIPTION`. Een toolbeschrijving is deel van de prompt van de assistent en wordt bij het laden van de workflows ingebakken. Na een wijziging maak je n8n opnieuw aan.
 
-**Bewaard in** `orchestrator-config.json`, `private/orchestrator-name.json`, `private/orchestrator-models.json`, `private/orchestrator-prompt.json`, `private/n8n-disabled-workflows.json` in de datamap. **Terug naar `.env`:** Override verwijderen (modelkeuze en masterprompt), Naamoverride verwijderen (naam). **Werkt:** Vanaf het volgende verzoek; herlaad de chatpagina.
+**Bewaard in** `orchestrator-config.json`, `private/orchestrator-name.json`, `private/orchestrator-models.json`, `private/orchestrator-prompt.json`, `private/n8n-disabled-workflows.json`, `private/document-ocr.json` in de datamap. **Terug naar `.env`:** Override verwijderen (modelkeuze en masterprompt), Naamoverride verwijderen (naam). **Werkt:** Vanaf het volgende verzoek; herlaad de chatpagina.
 
-Meer: [orchestrator-display-name.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-display-name.md), [orchestrator-model-choice.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md), [orchestrator-prompt-management.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-prompt-management.md), [orchestrator-utility-tools.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-utility-tools.md), [workflows-gericht-laden.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/workflows-gericht-laden.md).
+Meer: [orchestrator-display-name.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-display-name.md), [orchestrator-model-choice.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md), [orchestrator-prompt-management.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-prompt-management.md), [orchestrator-utility-tools.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-utility-tools.md), [officiele-bekendmakingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/officiele-bekendmakingen.md), [workflows-gericht-laden.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/workflows-gericht-laden.md), [tekstherkenning.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/tekstherkenning.md).
 
 ### Apps
 
@@ -104,6 +129,8 @@ Welke apps in het app-menu en op het startscherm staan, in welke volgorde, en wa
 | GovChat Admin → Apps | `GOVCHAT_START_ENABLED` | leeg (ingebouwde standaard) |
 | GovChat Admin → Apps | `GOVCHAT_START_TITLE` | leeg (ingebouwde standaard) |
 | GovChat Admin → Apps | `GOVCHAT_START_SUBTITLE` | leeg (ingebouwde standaard) |
+| GovChat Admin → Apps | `GOVCHAT_START_GREETING_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Apps | `GOVCHAT_START_TOOLS_ENABLED` | leeg (ingebouwde standaard) |
 | GovChat Admin → Apps | `GOVCHAT_START_PROMPT_ENABLED` | leeg (ingebouwde standaard) |
 | GovChat Admin → Apps | `GOVCHAT_START_SUGGESTIONS` | leeg (ingebouwde standaard) |
 | GovChat Admin → Apps | `GOVCHAT_START_RECENT_ENABLED` | leeg (ingebouwde standaard) |
@@ -141,11 +168,11 @@ Meer: [configurable-manual.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev
 
 ### Rondleiding
 
-De teksten van de rondleiding voor nieuwe gebruikers en de controlevragen over werken met AI.
+De teksten van de rondleiding voor nieuwe gebruikers, de controlevragen over werken met AI en de teksten en voorbeeldvragen van Wat is er nieuw.
 
 ![Het scherm Rondleiding in GovChat Admin](/img/beheer/tour-editor.png)
 
-**Alleen in het beheerpaneel.** De teksten zijn te lang voor een omgevingsvariabele; de standaardteksten komen uit de repository. Of de rondleiding aan staat, stel je in op het Overzicht of met GOVCHAT_TOUR_MODE en GOVCHAT_TOUR_QUIZ.
+**Alleen in het beheerpaneel.** De teksten zijn te lang voor een omgevingsvariabele; de standaardteksten komen uit de repository. Of de rondleiding aan staat, stel je in op het Overzicht of met GOVCHAT_TOUR_MODE, GOVCHAT_TOUR_QUIZ en GOVCHAT_TOUR_WHATS_NEW.
 
 **Bewaard in** `private/tour-content.json` in de datamap. **Werkt:** Na het herladen van de chatpagina.
 
@@ -214,6 +241,27 @@ Wat er 's nachts aan bronnen is verwerkt, per run.
 *Alleen lezen.* Alleen-lezen overzicht. Het verschijnt alleen met de overlay docker-compose.ingest-history.yml.
 
 Meer: [ingest-history-insights.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/ingest-history-insights.md).
+
+### Vectordatabases
+
+Gevulde Qdrant-collecties delen tussen prod en dev via releases in een private GitHub-repository. Toont de rol van deze server, de laatste ronde en de actieve versie, start een ronde met de hand, zet op dev terug naar de vorige versie, en stelt het schema en de bewaartermijnen in.
+
+![Het scherm Vectordatabases in GovChat Admin](/img/beheer/vector-sync.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Vectordatabases | `VECTOR_SYNC_SCHEDULE` | `off` |
+| GovChat Admin → Vectordatabases | `VECTOR_SYNC_HOUR` | `5` |
+| GovChat Admin → Vectordatabases | `VECTOR_SYNC_WEEKDAY` | `7` |
+| GovChat Admin → Vectordatabases | `VECTOR_SYNC_KEEP_RELEASES` | `4` |
+| GovChat Admin → Vectordatabases | `VECTOR_SYNC_KEEP_COLLECTIONS` | `1` |
+| GovChat Admin → Vectordatabases | `VECTOR_SYNC_PIN_TAG` | leeg (ingebouwde standaard) |
+
+**Alleen in `.env`:** `VECTOR_SYNC_MODE`, `VECTOR_SYNC_REPO`, `VECTOR_SYNC_GITHUB_TOKEN`, `VECTOR_SYNC_COLLECTIONS`, `VECTOR_SYNC_STATE_ACCESS`, `VECTOR_SYNC_REPLACE_EXISTING`. Deze bepalen welke data de server verlaat of overschrijft, en het token is een geheim. Ze staan daarom alleen in .env. De dienst vector-sync bewaart de paneelinstellingen in zijn eigen volume (settings.json), niet in de datamap van het paneel.
+
+**Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct: de dienst kijkt elke minuut of er een ronde moet starten.
+
+Meer: [vectordatabases-synchroniseren.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/vectordatabases-synchroniseren.md).
 
 ### Beleidskompas
 
@@ -371,7 +419,7 @@ Meer: [inzicht-waardering.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/
 
 ### Gebruik
 
-Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en hulpmiddel, en tokens en geschatte kosten per model uit LiteLLM, te downloaden als CSV. Alleen totalen, zonder gespreksinhoud.
+Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en hulpmiddel, en tokens en geschatte kosten per model uit LiteLLM, te downloaden als CSV. Daarnaast adoptie, kosten per actieve gebruiker en het maandbudget, het gebruik van de apps buiten de chat (taken, mislukt, duur), de responstijd per model met een waarschuwing als een model trager wordt, en uploads per week en soort. Alleen totalen, zonder gespreksinhoud.
 
 ![Het scherm Gebruik in GovChat Admin](/img/beheer/gebruik.png)
 
@@ -380,10 +428,13 @@ Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per a
 | GovChat Admin → Gebruik | `GOVCHAT_USAGE_INSIGHTS_ENABLED` | leeg (ingebouwde standaard) |
 | GovChat Admin → Gebruik | `GOVCHAT_USAGE_INSIGHTS_MONTHS` | leeg (ingebouwde standaard) |
 | GovChat Admin → Gebruik | `GOVCHAT_INSIGHTS_MIN_GROUP` | leeg (ingebouwde standaard) |
+| GovChat Admin → Gebruik | `GOVCHAT_USAGE_SLOW_FACTOR` | leeg (ingebouwde standaard) |
+| GovChat Admin → Gebruik | `GOVCHAT_USAGE_TARGET_USERS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Gebruik | `GOVCHAT_USAGE_MONTHLY_BUDGET` | leeg (ingebouwde standaard) |
 
 **Alleen in `.env`:** `GOVCHAT_INSIGHTS_MONGO_URI`, `GOVCHAT_USAGE_LITELLM_KEY`. Het adres van de gesprekkendatabase en de leessleutel voor LiteLLM zijn geheimen; die horen niet in de datamap. De migraties 20261217-inzicht-leesaccount en 20261218-gebruik-kostensleutel vullen ze.
 
-**Bewaard in** `private/insights-settings.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
+**Bewaard in** `private/insights-settings.json`, `private/app-usage.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
 
 Meer: [inzicht-gebruik.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-gebruik.md).
 
@@ -403,6 +454,56 @@ Een fout terugvinden met de referentiecode die een gebruiker bij een melding noe
 Meer: [referentiecodes.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/referentiecodes.md).
 
 ## Toegang en controle
+
+### Beveiliging
+
+Aanmeldingen op het beheerpaneel (ook mislukte en vanaf nieuwe adressen), een kaart per plaats van aanmeldingen en bezoek, een controle van de beveiligingsinstellingen, gevoelige wijzigingen van de laatste 30 dagen en de actieve sessies, met een knop om een sessie af te melden. Hier stel je ook in vanaf welke netwerken het paneel bereikbaar is.
+
+![Het scherm Beveiliging in GovChat Admin](/img/beheer/beveiliging.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Beveiliging | `GOVCHAT_SECURITY_OVERVIEW_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Beveiliging | `GOVCHAT_SECURITY_MAP_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Beveiliging | `GOVCHAT_SECURITY_MAP_MIN_GROUP` | leeg (ingebouwde standaard) |
+| GovChat Admin → Beveiliging | `GOVCHAT_SECURITY_MAP_ADMIN_FAILURE_CITIES` | leeg (ingebouwde standaard) |
+| GovChat Admin → Beveiliging | `GOVCHAT_SECURITY_MAP_RETENTION_DAYS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Beveiliging | `GOVCHAT_ADMIN_ALLOWED_NETWORKS` | leeg (ingebouwde standaard) |
+
+**Alleen in `.env`:** `GOVCHAT_ADMIN_TRUSTED_PROXIES`, `GOVCHAT_VISIT_LOG_PORT`, `GOVCHAT_VISIT_LOG_ENABLED`, `GOVCHAT_VISIT_LOG_TARGET`. Deze waarden bepalen hoe de server en de proxy zijn opgebouwd. Een verkeerd ingestelde vertrouwde proxy laat bezoekers hun adres vervalsen, en nginx leest zijn instellingen alleen bij het starten.
+
+**Bewaard in** `private/security-settings.json` in de datamap. **Terug naar `.env`:** Serverwaarde gebruiken. Het paneel weigert een lijst met netwerken waar je eigen adres niet in staat.. **Werkt:** Direct. Een nieuwe lijst met netwerken geldt meteen, ook voor wie al is aangemeld.
+
+Meer: [beveiliging.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/beveiliging.md).
+
+### Signalering
+
+Signalen die aandacht vragen (mislukte aanmeldingen, geweigerde toegang, fouten, teksten die het filter van de AI-aanbieder tegenhield, kostenpieken, de back-up), de leeftijd en vervaldatum van sleutels en tokens, de meldkanalen (mail, webhook, SIEM) met een knop voor een testmelding, en de geschiedenis van meldingen. Hier stel je de grenzen, de ontvangers en de vervaldatums in.
+
+![Het scherm Signalering in GovChat Admin](/img/beheer/signalering.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Signalering | `GOVCHAT_ALERTS_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_ALERT_RECIPIENTS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_ALERT_MIN_SEVERITY` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_ALERT_FAILED_LOGINS_PER_HOUR` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_ALERT_NEW_COUNTRY_LOGIN` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_ALERT_SENSITIVE_CHANGES` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_ALERT_ERRORS_PER_HOUR` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_ALERT_FILTER_BLOCKS_PER_DAY` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_ALERT_COST_FACTOR` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_ALERT_COOLDOWN_MINUTES` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_SECRET_MAX_AGE_DAYS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_SECRET_EXPIRY_WARN_DAYS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_SECRET_EXPIRY` | leeg (ingebouwde standaard) |
+| GovChat Admin → Signalering | `GOVCHAT_SIEM_ENABLED` | leeg (ingebouwde standaard) |
+
+**Alleen in `.env`:** `GOVCHAT_ALERT_WEBHOOK_URL`, `GOVCHAT_SMTP_HOST`, `GOVCHAT_SMTP_PORT`, `GOVCHAT_SMTP_SECURE`, `GOVCHAT_SMTP_FROM`, `GOVCHAT_SMTP_USER`, `GOVCHAT_SMTP_PASSWORD`, `GOVCHAT_SMTP_ALLOW_PLAIN`, `GOVCHAT_SIEM_SYSLOG`, `GOVCHAT_SIEM_PROTOCOL`. Waar meldingen en het logboek naartoe gaan, staat bewust alleen in de serverinstellingen. Zo kan niemand die het paneel overneemt meldingen of het wijzigingslogboek naar een eigen adres omleiden, en blijft het wachtwoord van de mailserver uit het paneel.
+
+**Bewaard in** `private/alert-settings.json` in de datamap. **Terug naar `.env`:** Serverwaarde gebruiken.. **Werkt:** Direct. Nieuwe grenzen gelden bij de volgende berekening (elke vijf minuten) en bij de volgende gebeurtenis in het logboek.
+
+Meer: [signalering.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/signalering.md).
 
 ### Toegang tot apps
 
