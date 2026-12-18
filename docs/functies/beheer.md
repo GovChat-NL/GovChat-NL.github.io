@@ -48,7 +48,7 @@ Elke pagina heeft dezelfde zijbalk:
 | Kennis en bronnen | Ingesthistorie | Wat er 's nachts aan bronnen is verwerkt |
 | Kennis en bronnen | Beleidskompas | Stappen, documenten, versies en publicatie |
 | Toepassingen | Functionaliteiten | Een app of hulpmiddel met één schakelaar helemaal aan of uit |
-| Toepassingen | Transcriptie, Vertaler, Anonimiseren, Office-documenten | De instellingen per app, zoals bewaartermijnen, talen en sjablonen |
+| Toepassingen | Transcriptie, Vertaler, Anonimiseren, Alt-teksten, Office-documenten | De instellingen per app, zoals bewaartermijnen, talen en sjablonen |
 | Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel. In de ontwikkelversie ook de kwaliteit van apps, de responstijd per model en een budgetmeter |
 | Inzicht | Foutmeldingen | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft |
 | Toegang en controle | Toegang tot apps | Per app welke groepen of gebruikers hem mogen gebruiken |
@@ -120,6 +120,7 @@ Elke app bewaart het werk standaard alleen voor de gebruiker zelf, en verwijdert
 | Transcriptie | 30 dagen. Audio wordt niet blijvend bewaard. |
 | Vertaler | 30 dagen, hooguit 50 vertalingen per gebruiker |
 | Anonimiseren | 14 dagen |
+| Alt-teksten | 7 dagen |
 
 Tekst die naar een taalmodel gaat, loopt via LiteLLM naar de aanbieder die de organisatie zelf heeft gekozen. De afspraken met die aanbieder over logboeken en bewaartermijnen regelt de organisatie zelf.
 

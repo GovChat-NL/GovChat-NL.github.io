@@ -224,6 +224,253 @@
       "onderdeel": "Aanmelden (SSO)"
     },
     {
+      "naam": "ALT_TEKSTEN_CONCURRENCY",
+      "standaard": "",
+      "ingebouwd": "2",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_DEFAULT_CONTEXT",
+      "standaard": "",
+      "ingebouwd": "website",
+      "uitleg": "Plek die vooraf gekozen staat: website, nieuwsbericht, rapport of social",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_DOCX_ENABLED",
+      "standaard": "",
+      "ingebouwd": "true",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_ENABLED",
+      "standaard": "",
+      "ingebouwd": "false",
+      "uitleg": "Alt-teksten-app (/alt-teksten/): voorstellen voor alt-teksten bij afbeeldingen, ook in Word en PDF. Zie docs/alt-teksten.md. De app staat standaard uit. Leeg = de ingebouwde standaard (staat erachter). Wat een beheerder opslaat in GovChat Admin → Alt-teksten gaat vóór deze waarden en werkt zonder herstart.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_EXTERNAL_MODEL",
+      "standaard": "",
+      "ingebouwd": "true",
+      "uitleg": "true: het model draait buiten de eigen omgeving; de app waarschuwt dan gebruikers om geen afbeeldingen met herkenbare personen of vertrouwelijke inhoud te uploaden. Zet op false als het model in de eigen omgeving draait.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_HISTORY_LIMIT",
+      "standaard": "",
+      "ingebouwd": "25",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_IMAGE_CONCURRENCY",
+      "standaard": "",
+      "ingebouwd": "3",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_INSTRUCTION",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Eigen schrijfwijzer voor het model. Leeg = de ingebouwde regels (zie docs/alt-teksten.md).",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_LITELLM_API_KEY",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Alleen via de omgeving in te stellen (niet in het adminpaneel). Leeg valt terug op LITELLM_URL en LITELLM_API_KEY.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": true,
+      "alleenEnvReden": "Adressen en sleutels staan nooit in het paneel.",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_LITELLM_URL",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Alleen via de omgeving in te stellen (niet in het adminpaneel). Leeg valt terug op LITELLM_URL en LITELLM_API_KEY.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "Adressen en sleutels staan nooit in het paneel.",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_MAX_ALT_CHARS",
+      "standaard": "",
+      "ingebouwd": "150",
+      "uitleg": "Maximale lengte van een korte alt-tekst (50 tot 500)",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_MAX_IMAGES",
+      "standaard": "",
+      "ingebouwd": "100",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_MAX_PAGES",
+      "standaard": "",
+      "ingebouwd": "300",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_MAX_UPLOAD_BYTES",
+      "standaard": "",
+      "ingebouwd": "26214400",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_MODEL",
+      "standaard": "",
+      "ingebouwd": "govchat-default",
+      "uitleg": "LiteLLM-alias van een model dat afbeeldingen kan bekijken (vision).",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_ORCHESTRATOR_HINT",
+      "standaard": "",
+      "ingebouwd": "true",
+      "uitleg": "De orkestrator verwijst in de chat met een link naar de app (alleen als de app aan staat)",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_PDF_ENABLED",
+      "standaard": "",
+      "ingebouwd": "true",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "ALT_TEKSTEN_RETENTION_DAYS",
+      "standaard": "",
+      "ingebouwd": "7",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Bewaarbeleid"
+    },
+    {
+      "naam": "ALT_TEKSTEN_TIMEOUT_MS",
+      "standaard": "",
+      "ingebouwd": "90000",
+      "uitleg": "Word-documenten (.docx) en PDF-bestanden aannemen",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Alt-teksten",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
       "naam": "ANONIMISEREN_BAR_STYLE",
       "standaard": "",
       "ingebouwd": "zwart",
@@ -7982,7 +8229,7 @@
         "pagina": "tour-editor",
         "naam": "Rondleiding",
         "groep": "Voor gebruikers",
-        "wat": "De teksten van de rondleiding voor nieuwe gebruikers, de controlevragen over werken met AI en de teksten en voorbeeldvragen van Wat is er nieuw.",
+        "wat": "De teksten van de rondleiding voor nieuwe gebruikers, de controlevragen over werken met AI, de teksten en voorbeeldvragen van Wat is er nieuw, en de teksten van de rondleidingen van het startscherm en de apps.",
         "documenten": [
           "docs/rondleiding.md"
         ],
@@ -8282,6 +8529,48 @@
               "ANONIMISEREN_LITELLM_API_KEY"
             ],
             "reden": "Adressen en sleutels van de detectieservice en het taalmodel staan nooit in het paneel."
+          }
+        ],
+        "terug": "Alles terug naar de serverinstellingen",
+        "direct": "Direct na opslaan."
+      },
+      {
+        "pagina": "alt-teksten-editor",
+        "naam": "Alt-teksten",
+        "groep": "Toepassingen",
+        "wat": "De app aanzetten, het model en de schrijfwijzer, welke bestanden zijn toegestaan, de limieten en de bewaartermijn.",
+        "documenten": [
+          "docs/alt-teksten.md"
+        ],
+        "bestanden": [
+          "private/alt-teksten-settings.json"
+        ],
+        "omgevingsvariabelen": [
+          "ALT_TEKSTEN_ENABLED",
+          "ALT_TEKSTEN_ORCHESTRATOR_HINT",
+          "ALT_TEKSTEN_MODEL",
+          "ALT_TEKSTEN_EXTERNAL_MODEL",
+          "ALT_TEKSTEN_INSTRUCTION",
+          "ALT_TEKSTEN_DEFAULT_CONTEXT",
+          "ALT_TEKSTEN_MAX_ALT_CHARS",
+          "ALT_TEKSTEN_DOCX_ENABLED",
+          "ALT_TEKSTEN_PDF_ENABLED",
+          "ALT_TEKSTEN_MAX_UPLOAD_BYTES",
+          "ALT_TEKSTEN_MAX_IMAGES",
+          "ALT_TEKSTEN_MAX_PAGES",
+          "ALT_TEKSTEN_CONCURRENCY",
+          "ALT_TEKSTEN_IMAGE_CONCURRENCY",
+          "ALT_TEKSTEN_TIMEOUT_MS",
+          "ALT_TEKSTEN_RETENTION_DAYS",
+          "ALT_TEKSTEN_HISTORY_LIMIT"
+        ],
+        "alleenEnv": [
+          {
+            "variabelen": [
+              "ALT_TEKSTEN_LITELLM_URL",
+              "ALT_TEKSTEN_LITELLM_API_KEY"
+            ],
+            "reden": "Adressen en sleutels staan nooit in het paneel."
           }
         ],
         "terug": "Alles terug naar de serverinstellingen",
