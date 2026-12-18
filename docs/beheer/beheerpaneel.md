@@ -44,6 +44,32 @@ Startpagina met het inrichtingsoverzicht (per onderdeel ingesteld, nog standaard
 
 Meer: [beheerpaneel.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/beheerpaneel.md), [speech-to-text-language.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/speech-to-text-language.md), [LINK_PREVIEWS.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/LINK_PREVIEWS.md), [rondleiding.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/rondleiding.md).
 
+### Dashboard
+
+Een eigen dashboard met blokken over beveiliging, gebruik en kosten. Elke beheerder kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik, Kosten) of stelt zelf blokken, volgorde en grootte samen. Een beheerder kan een indeling opslaan als standaard voor iedereen en die vastzetten. Vanaf hier open je ook het maandrapport, dat je als PDF opslaat.
+
+![Het scherm Dashboard in GovChat Admin](/img/beheer/mijn-dashboard.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Dashboard | `GOVCHAT_DASHBOARD_PRESET` | leeg (ingebouwde standaard) |
+| GovChat Admin → Dashboard | `GOVCHAT_DASHBOARD_LOCKED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Dashboard | `GOVCHAT_DASHBOARD_HOME` | leeg (ingebouwde standaard) |
+
+**Bewaard in** `private/dashboard-settings.json`, `private/dashboards.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen; Mijn indeling verwijderen; Standaardindeling terug naar de voorinstelling. **Werkt:** Direct. De startpagina geldt bij de volgende aanmelding.
+
+Meer: [dashboard.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/dashboard.md).
+
+### Maandrapport
+
+Een rapport over één maand met gebruik, kosten per model, kwaliteit en beveiliging, dat je via het afdrukvenster als PDF opslaat. Er is niets in te stellen.
+
+![Het scherm Maandrapport in GovChat Admin](/img/beheer/maandrapport.png)
+
+*Alleen lezen.* Alleen-lezen rapport. Het wordt in de browser gemaakt uit dezelfde gegevens als het dashboard en niet op de server bewaard.
+
+Meer: [dashboard.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/dashboard.md).
+
 ### Status
 
 Of de chat, de taalmodellen, de workflows, de documentverwerking en de kennisbank bereikbaar zijn, en welke versie van GovChat-NL draait. Onder Eigen monitoring zet je de metrics voor Prometheus aan of uit.
