@@ -120,6 +120,10 @@ Technische uitleg: [hulpmiddelen van de assistent](https://github.com/GovChat-NL
 
 Met de microfoonknop dicteert de gebruiker een bericht. De herkenning staat standaard op Nederlands; de beheerder kan een andere standaardtaal kiezen. Voor het opnemen van een hele vergadering is er de app [Transcriptie](../apps/live-transcriptie).
 
+## Een gesprek bewaren voor het archief
+
+In de ontwikkelversie staat bovenaan een gesprek de knop **Bewaar voor archief**. Die geeft een zip met het gesprek als tekst, de metagegevens volgens de standaard MDTO van het Nationaal Archief en een korte uitleg. De gebruiker legt dat bestand vast in het eigen documentmanagementsysteem. De beheerder kan de knop uitzetten. Zie [de Archiefwet](./beheer#de-archiefwet).
+
 ## Hulpmiddelen combineren in één bericht
 
 *Status: Beschikbaar.*

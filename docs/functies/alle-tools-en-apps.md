@@ -119,6 +119,7 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Foutmeldingen opzoeken](../beheer/beheerpaneel#foutmeldingen) | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft | Beschikbaar |
 | [Beheerders en rollen](../beheer/beheerpaneel#beheerders-en-rollen) | Inloggen in het beheerpaneel met het eigen organisatieaccount, met vier rollen van volledig beheer tot alleen lezen | Beschikbaar |
 | [AVG-verzoeken](../beheer/beheerpaneel#avg-verzoeken) | Alle gegevens van één medewerker exporteren of verwijderen, bij een inzage- of verwijderverzoek | Beschikbaar |
+| [Archief en bewaartermijnen](./beheer#de-archiefwet) | Een gesprek, casus of transcriptie met metagegevens (MDTO) bewaren voor het DMS, bewaartermijnen van de chat instellen en de vernietiging verantwoorden | Ontwikkelversie |
 | Voorgestelde openbare bronnen | Met één klik een gecontroleerde openbare bron aan de overheidscrawler toevoegen, te beginnen met het Algoritmekader | Beschikbaar |
 | Back-up en herstel | Met `make backup` en `make restore` een volledige back-up maken en terugzetten, met een hersteltest | Beschikbaar |
 | Inrichtingsoverzicht | Op het dashboard van het beheerpaneel zien welke onderdelen nog op de standaard staan, met een link naar de plek waar je ze instelt | Beschikbaar |

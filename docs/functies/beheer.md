@@ -54,6 +54,7 @@ Elke pagina heeft dezelfde zijbalk:
 | Toegang en controle | Toegang tot apps | Per app welke groepen of gebruikers hem mogen gebruiken |
 | Toegang en controle | Beheerders en rollen | Welke groepen welke beheerrol krijgen |
 | Toegang en controle | AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen |
+| Toegang en controle | Archief en bewaartermijnen (ontwikkelversie) | Hoe lang gesprekken, uploads, prompts en afbeeldingen blijven staan, de gegevens die mee gaan naar het archief, en de verantwoording van wat is vernietigd |
 | Toegang en controle | Wijzigingslogboek | Aanmeldingen en elke wijziging in het paneel |
 | Toegang en controle | Beveiliging (ontwikkelversie) | Mislukte aanmeldingen, actieve sessies, een controle van de instellingen en toegestane netwerken |
 | Toegang en controle | Signalering (ontwikkelversie) | Meldingen per mail of webhook, het logboek naar een SIEM en de leeftijd van sleutels |
@@ -131,6 +132,17 @@ Elke app bewaart het werk standaard alleen voor de gebruiker zelf, en verwijdert
 | Vertaler | 30 dagen, hooguit 50 vertalingen per gebruiker |
 | Anonimiseren | 14 dagen |
 | Alt-teksten | 7 dagen |
+
+In de ontwikkelversie stelt de beheerder ook de termijnen van de chat zelf in, onder **Archief en bewaartermijnen**: gesprekken (standaard 30 dagen), uploads (30 dagen), opgeslagen prompts (2 jaar) en gemaakte afbeeldingen (30 dagen). Een waarde in het paneel gaat voor de waarde in `.env`.
+
+### De Archiefwet
+
+GovChat-NL is een werkomgeving, geen archief. Wat bewaard moet blijven, gaat naar het eigen documentmanagementsysteem (DMS). Daarvoor is er in de ontwikkelversie:
+
+- een knop **Bewaar voor archief** bij een gesprek in de chat en een casus in Beleidskompas, en de exportkeuze **Voor het archief** in Transcriptie. Die geven een zip met het document en metagegevens volgens de standaard MDTO van het Nationaal Archief;
+- een **verantwoording van vernietiging**: elke opruimronde legt vast hoeveel gesprekken, uploads, prompts en afbeeldingen zijn verwijderd, met welke termijn. De beheerder downloadt dat per maand of jaar als CSV of JSON, zonder namen of inhoud.
+
+Welke informatie archiefwaardig is en welke selectielijst geldt, bepaalt de organisatie zelf. Meer staat in [archief en bewaartermijnen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/archief.md) en de [toelichting op de Archiefwet](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/compliance/archiefwet.md).
 
 Tekst die naar een taalmodel gaat, loopt via LiteLLM naar de aanbieder die de organisatie zelf heeft gekozen. De afspraken met die aanbieder over logboeken en bewaartermijnen regelt de organisatie zelf.
 
