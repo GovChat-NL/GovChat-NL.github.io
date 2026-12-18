@@ -76,6 +76,9 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel |
 | Officiële bekendmakingen | Zoeken in onder meer Gemeenteblad en Staatscourant | Ontwikkelversie, optioneel |
 | Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie, optioneel |
+| Register van Overheidsorganisaties | Overheidsorganisaties en hun adressen opzoeken | Ontwikkelversie, optioneel |
+| Algoritmeregister | Geregistreerde algoritmes van overheden opzoeken | Ontwikkelversie, optioneel |
+| Voertuiggegevens (RDW) | Openbare gegevens bij een kenteken opzoeken | Ontwikkelversie, optioneel |
 
 ## Handleiding en rondleiding
 

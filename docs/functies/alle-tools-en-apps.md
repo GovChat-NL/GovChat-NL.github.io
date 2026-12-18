@@ -37,6 +37,9 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#pdok) |
 | Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#omgevingsloket-dso) |
+| Register van Overheidsorganisaties | Een overheidsorganisatie met adressen opzoeken, of een lijst van organisaties per soort en provincie | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#register-van-overheidsorganisaties) |
+| Algoritmeregister | Opzoeken welke algoritmes overheden hebben geregistreerd, en een registratie lezen | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#algoritmeregister) |
+| Voertuiggegevens (RDW) | De openbare gegevens bij een kenteken opzoeken, zoals emissieklasse en APK | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#voertuiggegevens-rdw) |
 
 ### Bronnen van de eigen organisatie
 
