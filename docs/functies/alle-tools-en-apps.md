@@ -66,6 +66,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Watermerk op Word en PowerPoint | Een document of presentatie laten maken met een watermerk, zoals *Concept*. De beheerder kiest de standaardtekst en of het standaard aan staat | Beschikbaar | |
 | Afbeeldingen in PDF's beschrijven | Grafieken en afbeeldingen in een geüploade PDF laten beschrijven door een visionmodel, zodat de assistent ze meeneemt. Staat standaard aan; de beheerder kan het uitzetten | Ontwikkelversie | [In de chat](./in-de-chat#gescande-documenten) |
 | Geüploade Office-bestanden aanpassen | Een eigen Word-, Excel- of PowerPoint-bestand laten bewerken; de opmaak blijft staan en het origineel verandert niet | Ontwikkelversie | |
+| Persoonsgegevens verbergen | Namen, adressen en nummers in een bericht vervangen door placeholders zoals `[PERSOON_1]` voordat het naar het taalmodel gaat; de medewerker ziet zelf de echte waarden. De beheerder kiest: uit, de medewerker kiest zelf, of altijd aan | Ontwikkelversie, optioneel | [Toelichting](../apps/anonimiseren#persoonsgegevens-verbergen-in-de-chat) |
 | Versimpelaar | Een tekst in de chat herschrijven naar B1 of B2 | Beschikbaar | [Versimpelaar](../apps/versimpelaar) |
 | Afbeeldingen maken | Een illustratie laten maken van een beschrijving | Beschikbaar, optioneel | |
 
