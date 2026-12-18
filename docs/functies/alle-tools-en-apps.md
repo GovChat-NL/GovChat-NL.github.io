@@ -10,7 +10,7 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 17 december 2026, na het uitkomen van versie 26.12.0.
+Deze pagina is bijgewerkt op 18 december 2026; de huidige versie is 26.12.0.
 
 ## Tools in de chat
 
@@ -55,6 +55,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Procesdiagrammen | Een beschreven proces of beslisboom laten tekenen | Beschikbaar | [Schermafbeelding](./in-de-chat#procesdiagrammen-en-beslisbomen) |
 | Word, PowerPoint en Excel | Een bestand laten maken in de huisstijl van de organisatie | Beschikbaar | [Schermafbeelding](./in-de-chat#word-powerpoint-en-excel-laten-maken) |
 | Watermerk op Word en PowerPoint | Een document of presentatie laten maken met een watermerk, zoals *Concept*. De beheerder kiest de standaardtekst en of het standaard aan staat | Beschikbaar | |
+| Afbeeldingen in PDF's beschrijven | Grafieken en afbeeldingen in een geüploade PDF laten beschrijven door een visionmodel, zodat de assistent ze meeneemt. Staat standaard aan; de beheerder kan het uitzetten | Ontwikkelversie | [In de chat](./in-de-chat#gescande-documenten) |
 | Geüploade Office-bestanden aanpassen | Een eigen Word-, Excel- of PowerPoint-bestand laten bewerken; de opmaak blijft staan en het origineel verandert niet | Ontwikkelversie | |
 | Versimpelaar | Een tekst in de chat herschrijven naar B1 of B2 | Beschikbaar | [Versimpelaar](../apps/versimpelaar) |
 | Afbeeldingen maken | Een illustratie laten maken van een beschrijving | Beschikbaar, optioneel | |
@@ -112,3 +113,8 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Waardering van antwoorden](../beheer/beheerpaneel#waardering) | Zien hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per model, app en hulpmiddel, zonder gespreksinhoud | Beschikbaar |
 | [Gebruik en kosten](../beheer/beheerpaneel#gebruik) | Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en de kosten per model, met CSV-export | Beschikbaar |
 | Monitoring | Meetgegevens in het Prometheus-formaat voor de eigen monitoring van de organisatie | Beschikbaar |
+| Gebruik en kwaliteit van apps | Per app het aantal taken, mislukte taken en de duur, de responstijd per model, uploads per week, en bereik en budget. Alleen tellingen, geen inhoud | Ontwikkelversie |
+| Beveiliging | Mislukte aanmeldingen, nieuwe adressen, actieve sessies afmelden, een controle van de beveiligingsinstellingen met advies, toegestane netwerken voor het beheerpaneel en een optionele kaart per plaats | Ontwikkelversie |
+| Signalering | Signalen zoals veel mislukte aanmeldingen, fouten of een kostenpiek, met meldingen per mail of webhook, het logboek als syslog naar een SIEM, en de leeftijd van sleutels en tokens | Ontwikkelversie |
+| Voorbeeldkaart bij gedeelde links | Een link naar de chat toont in Teams of mail een kaart met het logo, de naam en de kleur van de organisatie | Ontwikkelversie |
+| Configuratie controleren | Met `make controleer-config` vóór het starten zien welke waarden in `.env` ontbreken, nog op de voorbeeldwaarde staan of een ongeldig formaat hebben, zonder dat waarden worden getoond | Ontwikkelversie |

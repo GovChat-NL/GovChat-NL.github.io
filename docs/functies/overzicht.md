@@ -22,7 +22,7 @@ Bij elke functie staat hoe ver ze is.
 
 Staat er *optioneel* bij, dan staat de functie standaard uit en zet de beheerder haar aan.
 
-Deze pagina is bijgewerkt op 17 december 2026, na het uitkomen van versie 26.12.0. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
+Deze pagina is bijgewerkt op 18 december 2026; de huidige versie is 26.12.0. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
 
 ## In de chat
 
@@ -43,6 +43,7 @@ De assistent beantwoordt vragen en kan daarbij hulpmiddelen inzetten. Lees meer 
 | Watermerk op Word en PowerPoint | Een document laten maken met een watermerk, zoals *Concept* | Beschikbaar |
 | Hulpmiddelen combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | Beschikbaar |
 | Eigen Office-bestand aanpassen | Een geüpload Word-, PowerPoint- of Excel-bestand laten aanpassen; de opmaak blijft staan en het origineel verandert niet | Ontwikkelversie |
+| Afbeeldingen in PDF's beschrijven | Een visionmodel beschrijft grafieken en afbeeldingen in een geüploade PDF, zodat de assistent ze meeneemt. Staat standaard aan | Ontwikkelversie |
 | Gescande documenten beter lezen | Tekstherkenning via een OCR-model naar keuze, met de eigen server als terugval | Ontwikkelversie, optioneel |
 | Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | Beschikbaar |
 | Doorvragen bij twijfel | Bij een dubbelzinnige verwijzing vraagt de assistent kort door, en als iets niet kan biedt hij een alternatief | Beschikbaar |
@@ -114,3 +115,8 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Waardering van antwoorden | Zien hoe gebruikers antwoorden waarderen, zonder gespreksinhoud | Beschikbaar |
 | Gebruik en kosten | Per maand gebruikers, gesprekken, gebruik per app en kosten per model, met CSV-export | Beschikbaar |
 | Monitoring | Meetgegevens voor de eigen monitoring (Prometheus) | Beschikbaar |
+| Gebruik en kwaliteit van apps | Taken, mislukte taken en duur per app, responstijd per model, uploads, en een budgetmeter | Ontwikkelversie |
+| Beveiliging | Mislukte aanmeldingen, actieve sessies, een controle van de beveiligingsinstellingen en toegestane netwerken voor het beheerpaneel | Ontwikkelversie |
+| Signalering | Meldingen per mail of webhook bij bijvoorbeeld veel mislukte aanmeldingen of een kostenpiek, het logboek naar een SIEM, en de leeftijd van sleutels | Ontwikkelversie |
+| Voorbeeldkaart bij gedeelde links | Een gedeelde link toont een kaart met het logo, de naam en de kleur van de organisatie | Ontwikkelversie |
+| Configuratie controleren | Vóór het starten met `make controleer-config` zien welke waarden in `.env` ontbreken of niet kloppen | Ontwikkelversie |
