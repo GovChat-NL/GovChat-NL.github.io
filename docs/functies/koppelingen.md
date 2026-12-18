@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "Koppelingen"
-description: "Bronnen die de assistent kan raadplegen: de kennisbank, OpenBesluitvorming, TOPdesk, CBS StatLine, PDOK, officiële bekendmakingen, het Omgevingsloket, Rechtspraak, KVK, ruimtelijke plannen, KNMI, erfgoed, TED, het Register van Overheidsorganisaties, het Algoritmeregister en de RDW."
+description: "Bronnen die de assistent kan raadplegen: de kennisbank, OpenBesluitvorming, TOPdesk, CBS StatLine, PDOK, wet- en regelgeving, lokale regelgeving, officiële bekendmakingen, het Omgevingsloket, Rechtspraak, KVK, ruimtelijke plannen, KNMI, erfgoed, TED, het Register van Overheidsorganisaties, het Algoritmeregister en de RDW."
 ---
 
 # Koppelingen
@@ -46,9 +46,17 @@ Technische uitleg: [OpenBesluitvorming](https://github.com/GovChat-NL/GovChat-NL
 
 De assistent zoekt de geldende tekst van Nederlandse wetten en regelingen op in het Basiswettenbestand, dezelfde bron als wetten.overheid.nl. Een medewerker vraagt bijvoorbeeld *Wat zegt artikel 5.1 van de Woo?* of *Welke artikelen van de Omgevingswet gaan over participatie?*. Het antwoord bevat de letterlijke tekst, een link naar het artikel op wetten.overheid.nl en de datum vanaf wanneer die tekst geldt. Op verzoek zoekt de assistent ook de tekst op een eerdere datum op.
 
-Het is geen juridisch advies, en gemeentelijke en provinciale verordeningen, rechtspraak en beleidsregels zitten er niet in. Naar buiten gaan alleen de naam van de regeling, het artikelnummer of zoekwoord en de datum, niet het gesprek. Technische uitleg: [wetten opzoeken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wetten-opzoeken.md).
+Het is geen juridisch advies, en rechtspraak zit er niet in. Verordeningen en beleidsregels van gemeenten, provincies en waterschappen zoekt de assistent op met [lokale regelgeving](#lokale-regelgeving). Naar buiten gaan alleen de naam van de regeling, het artikelnummer of zoekwoord en de datum, niet het gesprek. Technische uitleg: [wetten opzoeken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wetten-opzoeken.md).
 
 Met de **wettenindex** vindt de assistent ook artikelen als de gebruiker niet weet in welke wet iets staat, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?*. Een aparte dienst zet elke nacht de geldende tekst van alle wetten, rijkswetten en AMvB's per artikel in een zoekindex. De index wijst alleen aan welke artikelen passen; de tekst die de assistent aanhaalt, haalt hij daarna altijd live uit de officiële bron. De wettenindex staat standaard uit. Technische uitleg: [wettenindex](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/wettenindex.md).
+
+### Lokale regelgeving
+
+*Status: Ontwikkelversie. Staat standaard uit; de beheerder zet haar aan.*
+
+De assistent zoekt de geldende tekst op van verordeningen, beleidsregels en mandaatbesluiten van gemeenten, provincies en waterschappen. De bron is de Centrale Voorziening Decentrale Regelgeving van de overheid, dezelfde bron als lokaleregelgeving.overheid.nl. Een medewerker vraagt bijvoorbeeld *Wat zegt onze subsidieverordening over voorschotten?* of *Wat staat er in de afvalstoffenverordening van Maastricht over grofvuil?*. Het antwoord bevat de letterlijke tekst van het artikel, de naam van de regeling en de organisatie, een link naar lokaleregelgeving.overheid.nl en de datum vanaf wanneer die tekst geldt.
+
+De beheerder stelt de eigen organisatie in. Zegt een medewerker *onze* of *bij ons*, dan zoekt de assistent daar; een andere gemeente, provincie of een waterschap noemen kan ook. Het is geen juridisch advies. Naar buiten gaan alleen woorden uit de titel, het zoekwoord, de naam van de organisatie en het artikelnummer, niet het gesprek. Technische uitleg: [lokale regelgeving opzoeken](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/lokale-regelgeving.md).
 
 ### CBS StatLine
 
