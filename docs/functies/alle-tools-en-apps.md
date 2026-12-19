@@ -105,6 +105,7 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Beheerpaneel](./beheer#het-beheerpaneel) | De assistent, apps, teksten, bronnen en toegang instellen zonder op de server te werken, met een overzicht van wat nog op de standaard staat | Beschikbaar |
 | [Handleiding](./handleiding-en-rondleiding#de-handleiding) | Een ingebouwde handleiding openen, doorzoeken en er vragen over stellen aan de assistent | Beschikbaar, optioneel |
 | [Rondleiding](./handleiding-en-rondleiding#de-rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Beschikbaar |
+| [Rondleidingen voor startscherm en apps](./handleiding-en-rondleiding#rondleidingen-voor-het-startscherm-en-de-apps) | Een korte rondleiding op het startscherm en in de Vertaler, Versimpelaar, Anonimiseren, Transcriptie en het Beleidskompas | Ontwikkelversie |
 | Toegang per app | Per app bepalen welke groepen hem zien | Beschikbaar |
 | [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Beschikbaar |
 | Referentiecode bij een fout | Bij een fout in de chat of een app een korte code zien om aan de helpdesk door te geven; de beheerder zoekt de fout ermee op | Beschikbaar |
