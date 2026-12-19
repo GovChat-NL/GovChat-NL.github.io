@@ -33,10 +33,20 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | OpenBesluitvorming | Raads- en Statenstukken van gemeenten, provincies en waterschappen doorzoeken, en cijfers over die stukken opvragen | Beschikbaar | [Koppelingen](./koppelingen#openbesluitvorming) |
 | Wet- en regelgeving | De geldende tekst van een wet of regeling opzoeken, met link naar wetten.overheid.nl | Beschikbaar, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
 | Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?* | Beschikbaar, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
+| Lokale regelgeving | De geldende tekst van een verordening of beleidsregel van een gemeente, provincie of waterschap opzoeken, met link naar lokaleregelgeving.overheid.nl | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#lokale-regelgeving) |
 | CBS StatLine | Officiële cijfers opzoeken en doorgeven aan een grafiek of Excel | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#cbs-statline) |
 | Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#pdok) |
 | Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#omgevingsloket-dso) |
+| Rechtspraak | Uitspraken van de Raad van State en andere rechters zoeken, met ECLI en link | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#rechtspraak) |
+| KVK Handelsregister | Rechtsvorm, activiteiten en status van een bedrijf op KVK-nummer | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#kvk-handelsregister) |
+| Ruimtelijke plannen | Bestemmingsplan en bestemming op een adres | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#ruimtelijke-plannen) |
+| KNMI | Gemeten weer- en klimaatgegevens, ook als grafiek of Excel | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#knmi) |
+| Erfgoed | Rijksmonumenten en beschermde gezichten op een adres | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#erfgoed) |
+| TED | Europese aanbestedingen zoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#europese-aanbestedingen-ted) |
+| Register van Overheidsorganisaties | Een overheidsorganisatie met adressen opzoeken, of een lijst van organisaties per soort en provincie | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#register-van-overheidsorganisaties) |
+| Algoritmeregister | Opzoeken welke algoritmes overheden hebben geregistreerd, en een registratie lezen | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#algoritmeregister) |
+| Voertuiggegevens (RDW) | De openbare gegevens bij een kenteken opzoeken, zoals emissieklasse en APK | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#voertuiggegevens-rdw) |
 
 ### Bronnen van de eigen organisatie
 
@@ -57,6 +67,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Watermerk op Word en PowerPoint | Een document of presentatie laten maken met een watermerk, zoals *Concept*. De beheerder kiest de standaardtekst en of het standaard aan staat | Beschikbaar | |
 | Afbeeldingen in PDF's beschrijven | Grafieken en afbeeldingen in een geüploade PDF laten beschrijven door een visionmodel, zodat de assistent ze meeneemt. Staat standaard aan; de beheerder kan het uitzetten | Ontwikkelversie | [In de chat](./in-de-chat#gescande-documenten) |
 | Geüploade Office-bestanden aanpassen | Een eigen Word-, Excel- of PowerPoint-bestand laten bewerken; de opmaak blijft staan en het origineel verandert niet | Ontwikkelversie | |
+| Persoonsgegevens verbergen | Namen, adressen en nummers in een bericht vervangen door placeholders zoals `[PERSOON_1]` voordat het naar het taalmodel gaat; de medewerker ziet zelf de echte waarden. De beheerder kiest: uit, de medewerker kiest zelf, of altijd aan | Ontwikkelversie, optioneel | [Toelichting](../apps/anonimiseren#persoonsgegevens-verbergen-in-de-chat) |
 | Versimpelaar | Een tekst in de chat herschrijven naar B1 of B2 | Beschikbaar | [Versimpelaar](../apps/versimpelaar) |
 | Afbeeldingen maken | Een illustratie laten maken van een beschrijving | Beschikbaar, optioneel | |
 
@@ -80,6 +91,7 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen of uploaden, en notulen, actiepunten en besluiten laten maken. Optioneel toont de browser al voorlopige tekst tijdens het opnemen | Beschikbaar |
 | [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen en vaste woorden | Beschikbaar |
 | [Anonimiseren](../apps/anonimiseren) | Een PDF, Word-document, e-mail of scan lakken voor openbaarmaking, bijvoorbeeld bij een Woo-verzoek | Beschikbaar, optioneel |
+| [Alt-teksten](../apps/alt-teksten) | Alt-teksten laten voorstellen bij afbeeldingen, een Word-document of een PDF, en ze na beoordeling terugzetten | Beschikbaar, optioneel |
 | [Versimpelaar voor agents](../apps/versimpelaar#de-versimpelaar-in-andere-chats-en-agents) | De Versimpelaar gebruiken vanuit agents en andere chatprogramma's via MCP | Beschikbaar, optioneel |
 
 ## Rondom de chat en de apps
@@ -93,6 +105,7 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Beheerpaneel](./beheer#het-beheerpaneel) | De assistent, apps, teksten, bronnen en toegang instellen zonder op de server te werken, met een overzicht van wat nog op de standaard staat | Beschikbaar |
 | [Handleiding](./handleiding-en-rondleiding#de-handleiding) | Een ingebouwde handleiding openen, doorzoeken en er vragen over stellen aan de assistent | Beschikbaar, optioneel |
 | [Rondleiding](./handleiding-en-rondleiding#de-rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Beschikbaar |
+| [Rondleidingen voor startscherm en apps](./handleiding-en-rondleiding#rondleidingen-voor-het-startscherm-en-de-apps) | Een korte rondleiding op het startscherm en in de Vertaler, Versimpelaar, Anonimiseren, Transcriptie en het Beleidskompas | Ontwikkelversie |
 | Toegang per app | Per app bepalen welke groepen hem zien | Beschikbaar |
 | [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Beschikbaar |
 | Referentiecode bij een fout | Bij een fout in de chat of een app een korte code zien om aan de helpdesk door te geven; de beheerder zoekt de fout ermee op | Beschikbaar |
@@ -100,17 +113,20 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Vernieuwd startscherm](./handleiding-en-rondleiding#een-vernieuwd-startscherm) | Startscherm met begroeting, accountmenu, Wat is er nieuw en Wat de assistent kan | Beschikbaar |
 | [Meer leren over AI](./handleiding-en-rondleiding#meer-leren-over-ai) | Na de rondleiding en in de handleiding links naar leeraanbod over AI, die de beheerder kiest | Beschikbaar |
 | [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Beschikbaar |
+| [Uitwijkmodel](./beheer#uitwijkmodel) | Een ander, vooraf gekozen model laten invallen als een model niet reageert of een limiet bereikt, zodat de chat en de apps blijven werken | Ontwikkelversie, optioneel |
 | [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Beschikbaar |
 | [Instellingen vergelijken](./beheer#instellingen-vergelijken-tussen-servers) | Controleren of twee servers dezelfde instellingen hebben, bijvoorbeeld test en productie | Beschikbaar |
 | [Functionaliteiten aan- en uitzetten](../beheer/beheerpaneel#functionaliteiten) | Een app of hulpmiddel met één schakelaar helemaal aan of uit zetten: knop, tool en API verdwijnen samen | Beschikbaar |
 | [Foutmeldingen opzoeken](../beheer/beheerpaneel#foutmeldingen) | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft | Beschikbaar |
 | [Beheerders en rollen](../beheer/beheerpaneel#beheerders-en-rollen) | Inloggen in het beheerpaneel met het eigen organisatieaccount, met vier rollen van volledig beheer tot alleen lezen | Beschikbaar |
 | [AVG-verzoeken](../beheer/beheerpaneel#avg-verzoeken) | Alle gegevens van één medewerker exporteren of verwijderen, bij een inzage- of verwijderverzoek | Beschikbaar |
+| [Archief en bewaartermijnen](./beheer#de-archiefwet) | Een gesprek, casus of transcriptie met metagegevens (MDTO) bewaren voor het DMS, bewaartermijnen van de chat instellen en de vernietiging verantwoorden | Ontwikkelversie |
 | Voorgestelde openbare bronnen | Met één klik een gecontroleerde openbare bron aan de overheidscrawler toevoegen, te beginnen met het Algoritmekader | Beschikbaar |
 | Back-up en herstel | Met `make backup` en `make restore` een volledige back-up maken en terugzetten, met een hersteltest | Beschikbaar |
 | Inrichtingsoverzicht | Op het dashboard van het beheerpaneel zien welke onderdelen nog op de standaard staan, met een link naar de plek waar je ze instelt | Beschikbaar |
 | Instellingen importeren | Instellingen van de ene server op de andere zetten, met eerst een overzicht van wat verandert en een reservekopie | Beschikbaar |
 | [Waardering van antwoorden](../beheer/beheerpaneel#waardering) | Zien hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per model, app en hulpmiddel, zonder gespreksinhoud | Beschikbaar |
+| [Feedback voorstellen](in-de-chat#feedback-voorstellen-als-een-antwoord-niet-goed-ging) | De chat stelt een duim omlaag met toelichting voor als uit het gesprek blijkt dat een antwoord niet goed ging; verzenden alleen na een klik | Ontwikkelversie |
 | [Gebruik en kosten](../beheer/beheerpaneel#gebruik) | Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per app en de kosten per model, met CSV-export | Beschikbaar |
 | Monitoring | Meetgegevens in het Prometheus-formaat voor de eigen monitoring van de organisatie | Beschikbaar |
 | Gebruik en kwaliteit van apps | Per app het aantal taken, mislukte taken en de duur, de responstijd per model, uploads per week, en bereik en budget. Alleen tellingen, geen inhoud | Ontwikkelversie |
@@ -119,3 +135,4 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | Dashboard en maandrapport | Een eigen dashboard met 22 blokken in vier onderwerpen (algemeen, cybersecurity, gebruik en kosten), vier voorinstellingen en een standaardindeling voor iedereen. Het maandrapport zet gebruik, kosten, kwaliteit en beveiliging van één maand bij elkaar en sla je op als PDF | Ontwikkelversie |
 | Voorbeeldkaart bij gedeelde links | Een link naar de chat toont in Teams of mail een kaart met het logo, de naam en de kleur van de organisatie | Ontwikkelversie |
 | Configuratie controleren | Met `make controleer-config` vóór het starten zien welke waarden in `.env` ontbreken, nog op de voorbeeldwaarde staan of een ongeldig formaat hebben, zonder dat waarden worden getoond | Ontwikkelversie |
+| Demo zonder sleutels | Met `make demo` de chat binnen tien minuten op een laptop zien werken, met een nepmodel en zonder sleutels of modelaanbieder. Zie [Probeer het](../handleidingen/probeer-het) | Ontwikkelversie |

@@ -14,7 +14,7 @@ GovChat-NL is een open-source AI-platform voor Nederlandse overheden. Medewerker
 - [Zo ziet het eruit](functies/zo-ziet-het-eruit) — een rondleiding in beeld, van inloggen tot het appmenu
 - [Alle tools en apps](functies/alle-tools-en-apps) — elk hulpmiddel en elke app, met status
 - [In de chat](functies/in-de-chat) — modelkeuze, grafieken, procesdiagrammen, Office-documenten en klikbare bronnen
-- [Apps](apps/overzicht) — Versimpelaar, Transcriptie, Vertaler, Anonimiseren en Beleidskompas
+- [Apps](apps/overzicht) — Versimpelaar, Transcriptie, Vertaler, Anonimiseren, Alt-teksten en Beleidskompas
 - [Koppelingen](functies/koppelingen) — de kennisbank, OpenBesluitvorming, CBS StatLine en andere bronnen
 - [Beheer](functies/beheer) — wat een beheerder instelt en waar
 - [Roadmap](visie/roadmap) — waar de community nu aan werkt

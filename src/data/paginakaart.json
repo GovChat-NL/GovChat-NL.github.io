@@ -62,9 +62,13 @@
         "docs/orchestrator-tools-combineren.md",
         "docs/referentiecodes.md",
         "docs/speech-to-text-language.md",
+        "docs/feedbacksuggesties.md",
         "overlay/src/shared/chart*.js",
         "overlay/src/shared/diagram*.js",
-        "services/document-extractor/**"
+        "overlay/src/shared/feedback*.js",
+        "services/document-extractor/**",
+        "docs/archief.md",
+        "overlay/src/shared/archive-export.js"
       ]
     },
     "docs/functies/modellen-kiezen.md": {
@@ -82,10 +86,21 @@
         "docs/topdesk-*.md",
         "docs/wetten-opzoeken.md",
         "docs/wettenindex.md",
+        "docs/lokale-regelgeving.md",
         "docs/cbs-statline.md",
         "docs/pdok-locaties.md",
         "docs/officiele-bekendmakingen.md",
         "docs/omgevingsloket.md",
+        "docs/externe-koppelingen.md",
+        "docs/rechtspraak.md",
+        "docs/kvk-handelsregister.md",
+        "docs/ruimtelijke-plannen.md",
+        "docs/knmi.md",
+        "docs/erfgoed.md",
+        "docs/ted-aanbestedingen.md",
+        "docs/overheidsorganisaties.md",
+        "docs/algoritmeregister.md",
+        "docs/rdw-voertuiggegevens.md",
         "agents/n8n/workflows/govchat-utility-*.json",
         "docs/overheidscrawler-bronnen.md",
         "services/wetten-index/**",
@@ -115,7 +130,9 @@
         "docs/inzicht-*.md",
         "docs/instellingen-vergelijken.md",
         "docs/beheerders-en-rollen.md",
-        "services/admin-overlay/admin/views/**"
+        "services/admin-overlay/admin/views/**",
+        "docs/archief.md",
+        "docs/retention-policy.md"
       ]
     },
     "docs/functies/voor-beslissers.md": {
@@ -156,6 +173,13 @@
         "docs/anonimiseren.md",
         "overlay/src/apps/anonimiseren/**",
         "services/anonimiseren/**"
+      ]
+    },
+    "docs/apps/alt-teksten.md": {
+      "bronnen": [
+        "docs/alt-teksten.md",
+        "overlay/src/apps/alt-teksten/**",
+        "services/admin-overlay/admin/lib/alt-teksten*.js"
       ]
     },
     "docs/apps/beleidskompas.md": {
@@ -369,6 +393,14 @@
     "docs/implementaties/gemeente-nijmegen.md": {
       "bronnen": [],
       "geen_bron": "Praktijkverhaal over de vorige versie."
+    },
+    "docs/handleidingen/probeer-het.md": {
+      "bronnen": [
+        "docs/demo.md",
+        "scripts/demo.sh",
+        "demo/**",
+        "Makefile"
+      ]
     }
   },
   "afbeeldingen": [
@@ -424,6 +456,15 @@
       ]
     },
     {
+      "patroon": "static/img/functies/feedbacksuggestie.png",
+      "versie": "dev",
+      "maken": "De browsercontrole van de feedbacksuggestie in de hoofdrepository: node tests/overlay/feedback-suggestion-browser.cjs --shots <map>, met een verzonnen gesprek.",
+      "bronnen": [
+        "overlay/src/shared/feedback*.js",
+        "overlay/src/shared/feedback-suggestion.css"
+      ]
+    },
+    {
       "patroon": "static/img/functies/{grafiek-*,procesdiagram,office-*,modelkeuze,kennisbank-*}.png",
       "versie": "main",
       "maken": "Gesprekken met verzonnen vragen in de chat, met de testserver van de overlay.",
@@ -437,14 +478,15 @@
       ]
     },
     {
-      "patroon": "static/img/functies/{versimpelaar,vertaler,transcriptie-*,anonimiseren-*}.png",
+      "patroon": "static/img/functies/{versimpelaar,vertaler,transcriptie-*,anonimiseren-*,alt-teksten-*}.png",
       "versie": "main",
       "maken": "De app met een verzonnen voorbeeldtekst of voorbeeldbestand.",
       "bronnen": [
         "overlay/src/apps/versimpelaar/**",
         "overlay/src/apps/vertaler/**",
         "overlay/src/apps/transcriptie/**",
-        "overlay/src/apps/anonimiseren/**"
+        "overlay/src/apps/anonimiseren/**",
+        "overlay/src/apps/alt-teksten/**"
       ]
     },
     {
@@ -478,6 +520,16 @@
       "versie": "website",
       "maken": "Illustraties van de website zelf.",
       "bronnen": []
+    },
+    {
+      "patroon": "static/img/probeer-het/*.jpg",
+      "versie": "dev",
+      "maken": "node tests/e2e/demo.js in de hoofdrepository met Playwright geïnstalleerd; de PNG-schermafbeeldingen komen in <DEMO_MAP>-rapport/schermafbeeldingen; sla ze hier op als JPEG. Alleen verzonnen gegevens van het nepmodel.",
+      "bronnen": [
+        "demo/**",
+        "scripts/demo.sh",
+        "tests/e2e/demo.js"
+      ]
     }
   ],
   "buiten_de_website": [

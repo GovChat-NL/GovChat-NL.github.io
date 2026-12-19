@@ -1,5 +1,5 @@
 ---
-sidebar_position: 6
+sidebar_position: 7
 title: "Beleidskompas"
 description: "Het Beleidskompas helpt een beleidsmedewerker stap voor stap bij een beleidsafweging, met bronvermelding."
 ---

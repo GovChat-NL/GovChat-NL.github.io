@@ -58,6 +58,12 @@ Namen die openbaar blijven, zoals die van bestuurders, zet de beheerder op een l
 - Het ongelakte document staat alleen in de eigen omgeving en wordt standaard na 14 dagen verwijderd, of eerder als de gebruiker dat doet.
 - Alleen de gebruiker zelf ziet zijn documenten. In de logboeken staat geen inhoud.
 
+## Persoonsgegevens verbergen in de chat
+
+Dezelfde herkenning werkt ook in de chat, met de schakelaar **Persoonsgegevens verbergen** boven het invoerveld. Vlak voor het versturen vervangt de browser namen, adressen, telefoonnummers en andere persoonsgegevens door placeholders zoals `[PERSOON_1]` en `[EMAIL_1]`. Het taalmodel krijgt alleen de placeholders; de medewerker ziet in het eigen bericht, het antwoord en bij kopiëren weer de echte waarden. Welke waarde bij welke placeholder hoort, blijft alleen in het geopende tabblad.
+
+De beheerder kiest het beleid: uit (de standaard), de medewerker kiest zelf, of altijd aan. Welke soorten gegevens verborgen worden en welke namen leesbaar blijven, zoals die van bestuurders, is dezelfde instelling als voor de app. Herkenning is nooit volledig en bijlagen worden niet aangepast; de schakelaar is een vangnet, geen vrijbrief. Deze functie zit in de ontwikkelversie. De uitleg staat in de repository: [Persoonsgegevens verbergen in de chat](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/persoonsgegevens-verbergen.md).
+
 ## Voor beheerders
 
 De app staat standaard uit en heeft een eigen container nodig, de detectieservice. De beheerder zet haar aan in het beheerpaneel of met `ANONIMISEREN_ENABLED`, en kan de app openzetten voor alleen bepaalde groepen, bijvoorbeeld de Woo-coördinatoren. Tekstherkenning, Word-documenten en de legendapagina zijn apart aan of uit te zetten. De volledige uitleg staat in de repository: [Anonimiseren](https://github.com/GovChat-NL/GovChat-NL/blob/main/docs/anonimiseren.md).

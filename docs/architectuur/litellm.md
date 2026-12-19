@@ -43,9 +43,9 @@ Verdeel verkeer over meerdere endpoints van dezelfde provider:
 
 Dit verhoogt de beschikbaarheid en voorkomt rate limiting bij één endpoint.
 
-### Fallback
+### Uitwijken bij een storing
 
-Wanneer een provider tijdelijk onbereikbaar is, schakelt LiteLLM automatisch over naar een alternatief:
+Heeft één modelnaam meer dan één deployment, dan verdeelt LiteLLM het verkeer en slaat het tijdelijk een deployment over die steeds faalt:
 
 ```yaml
 model_list:
@@ -59,7 +59,9 @@ model_list:
       api_base: https://eu-north.openai.azure.com
 ```
 
-Meerdere entries met dezelfde `model_name` worden automatisch gebruikt voor load balancing en fallback.
+Meerdere entries met dezelfde `model_name` worden automatisch gebruikt voor load balancing.
+
+Naar een **ander** model uitwijken doet GovChat-NL alleen als de organisatie dat kiest. Een kleine callback in LiteLLM (`litellm/govchat_uitwijkmodel.py`) geeft een verzoek dan de LiteLLM-instellingen `fallbacks` en `num_retries` mee, en legt vast wanneer er is uitgeweken. De statuspagina van het beheerpaneel toont dat. Je stelt het in met `LITELLM_FALLBACKS` of in het beheerpaneel; standaard staat het uit. Zie [uitwijkmodel](../functies/beheer#uitwijkmodel).
 
 ### Monitoring
 
