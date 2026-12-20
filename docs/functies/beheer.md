@@ -38,7 +38,7 @@ Elke pagina heeft dezelfde zijbalk:
 | Groep | Pagina | Wat stel je er in |
 | --- | --- | --- |
 | | Overzicht en Status | De startpagina, en of alle onderdelen bereikbaar zijn |
-| Assistent | Assistent en modellen | Naam in de chat, modelkeuze, de vaste instructie voor de assistent, limieten en de hulpmiddelen in de chat |
+| Assistent | Assistent en modellen | Naam in de chat, modelkeuze, de vaste instructie voor de assistent, limieten, het [uitwijkmodel](#uitwijkmodel) en de hulpmiddelen in de chat |
 | Assistent | Apps | De apps in het appmenu en wat het startscherm toont |
 | Voor gebruikers | Handleiding | De [handleiding](./handleiding-en-rondleiding#de-handleiding) en de transparantieverklaring, met concept en publicatie |
 | Voor gebruikers | Rondleiding | De teksten van de [rondleiding](./handleiding-en-rondleiding#de-rondleiding-voor-nieuwe-gebruikers) en de controlevragen |
@@ -88,6 +88,16 @@ Een beheerder toont een korte mededeling aan alle gebruikers, bijvoorbeeld bij g
 De statuspagina laat zien of de onderdelen waar GovChat-NL op draait bereikbaar zijn: de chat, de taalmodellen, de workflows, de documentverwerking en de kennisbank. Het is de eerste plek om te kijken als een gebruiker meldt dat iets niet werkt.
 
 ![De statuspagina met alle onderdelen in orde](/img/functies/statuspagina.png)
+
+Is er een [uitwijkmodel](#uitwijkmodel) ingesteld, dan staat er ook een regel **Uitwijkmodel**. Die staat op *Uitgeweken* als een model de afgelopen 24 uur niet reageerde of zijn limiet bereikte en LiteLLM het uitwijkmodel gebruikte, met hoe vaak en van welk naar welk model.
+
+## Uitwijkmodel
+
+*Status: Ontwikkelversie, optioneel.*
+
+Reageert een taalmodel niet, of zit het aan zijn limiet, dan krijgen gebruikers normaal een foutmelding: in de chat, bij de assistent en in de apps. Met een uitwijkmodel stuurt LiteLLM het verzoek dan naar een ander model dat de organisatie vooraf heeft gekozen, zodat het werk doorgaat. Standaard staat dit uit: er gaat nooit ongemerkt een verzoek naar een ander model of een andere aanbieder.
+
+Je kiest het uitwijkmodel per model in het beheerpaneel onder **Assistent en modellen → Uitwijkmodel**, of met de omgevingsvariabele `LITELLM_FALLBACKS`. Het paneel gaat voor. Een uitwijkmodel verwerkt dezelfde gesprekken als het hoofdmodel. Kies daarom bij voorkeur dezelfde aanbieder in dezelfde regio, en leg de keuze vast in de DPIA. Embeddings van de kennisbank, spraak en tekstherkenning wijken nooit uit. Zie [uitwijkmodel](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/uitwijkmodel.md).
 
 ## Wijzigingslogboek
 

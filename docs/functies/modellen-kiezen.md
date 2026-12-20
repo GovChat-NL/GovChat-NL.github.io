@@ -16,6 +16,10 @@ Gebruikers zien in de chat drie keuzes: **Luna**, **Terra** en **Sol** (zie [een
 
 De standaardinstellingen in de repository gaan uit van modellen via Azure OpenAI. Een ander model, ook een open model dat je zelf draait, sluit je aan via de configuratie van LiteLLM. Test zo'n model wel eerst met je eigen vragen, want niet elk model gaat even goed om met de hulpmiddelen van de assistent.
 
+## Als een model niet reageert
+
+Valt de aanbieder uit of bereikt een model zijn limiet, dan kan LiteLLM uitwijken naar een ander model dat je vooraf kiest. Standaard staat dat uit. Kies voor het uitwijkmodel bij voorkeur hetzelfde model bij dezelfde aanbieder, in dezelfde regio maar met een eigen quotum, zodat dezelfde afspraken over gegevens gelden. Zie [uitwijkmodel](./beheer#uitwijkmodel).
+
 ## Open of gesloten?
 
 - **Gesloten modellen** (zoals die van OpenAI, Anthropic en Google) gebruik je via een clouddienst van de aanbieder. Je maakt afspraken over waar de gegevens worden verwerkt en wat er wordt bewaard.
