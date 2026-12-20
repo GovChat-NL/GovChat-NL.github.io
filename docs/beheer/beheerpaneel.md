@@ -90,7 +90,7 @@ Meer: [statuspagina.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/s
 
 ### Assistent en modellen
 
-De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, de hulpmiddelen in de chat en welke workflows bewust uit blijven.
+De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, het uitwijkmodel voor als een model niet reageert of een limiet bereikt, de hulpmiddelen in de chat en welke workflows bewust uit blijven.
 
 ![Het scherm Assistent en modellen in GovChat Admin](/img/beheer/orchestrator-editor.png)
 
@@ -131,6 +131,26 @@ De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de mast
 | GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_MODEL` | leeg (ingebouwde standaard) |
 | GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_MAX_PAGES` | leeg (ingebouwde standaard) |
 | GovChat Admin → Assistent en modellen | `DOCUMENT_FIGURES_TIMEOUT_MS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_RECHTSPRAAK` | `false` |
+| GovChat Admin → Assistent en modellen | `RECHTSPRAAK_MAX_RESULTS` | `10` |
+| GovChat Admin → Assistent en modellen | `RECHTSPRAAK_DEFAULT_MONTHS` | `24` |
+| GovChat Admin → Assistent en modellen | `RECHTSPRAAK_MAX_TEXT_CHARS` | `8000` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_KVK` | `false` |
+| GovChat Admin → Assistent en modellen | `KVK_MAX_RESULTS` | `10` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_RUIMTELIJKE_PLANNEN` | `false` |
+| GovChat Admin → Assistent en modellen | `RUIMTELIJKE_PLANNEN_MAX_RESULTS` | `10` |
+| GovChat Admin → Assistent en modellen | `RUIMTELIJKE_PLANNEN_ADDRESS_LOOKUP` | `true` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_KNMI` | `false` |
+| GovChat Admin → Assistent en modellen | `KNMI_DEFAULT_STATION` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `KNMI_MAX_YEARS` | `30` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_ERFGOED` | `false` |
+| GovChat Admin → Assistent en modellen | `ERFGOED_MAX_RESULTS` | `20` |
+| GovChat Admin → Assistent en modellen | `ERFGOED_ADDRESS_LOOKUP` | `true` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_TED` | `false` |
+| GovChat Admin → Assistent en modellen | `TED_MAX_RESULTS` | `10` |
+| GovChat Admin → Assistent en modellen | `TED_DEFAULT_COUNTRY` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `LITELLM_FALLBACKS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `LITELLM_FALLBACK_RETRIES` | leeg (ingebouwde standaard) |
 
 **Alleen in `.env`:** `LITELLM_URL`, `LITELLM_API_KEY`. Adres en sleutel van de modelkoppeling zijn geheim of omgevingsspecifiek en staan nooit in het paneel.
 
@@ -140,9 +160,11 @@ De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de mast
 
 **Alleen in `.env`:** `N8N_MANUAL_TOOL_DESCRIPTION`, `N8N_TOPDESK_TOOL_DESCRIPTION`. Een toolbeschrijving is deel van de prompt van de assistent en wordt bij het laden van de workflows ingebakken. Na een wijziging maak je n8n opnieuw aan.
 
-**Bewaard in** `orchestrator-config.json`, `private/orchestrator-name.json`, `private/orchestrator-models.json`, `private/orchestrator-prompt.json`, `private/n8n-disabled-workflows.json`, `private/document-ocr.json` in de datamap. **Terug naar `.env`:** Override verwijderen (modelkeuze en masterprompt), Naamoverride verwijderen (naam). **Werkt:** Vanaf het volgende verzoek; herlaad de chatpagina.
+**Alleen in `.env`:** `KVK_API_KEY`, `RUIMTELIJKE_PLANNEN_API_KEY`, `KNMI_API_KEY`, `RECHTSPRAAK_API_BASE_URL`, `KVK_OPEN_DATA_BASE_URL`, `KVK_API_BASE_URL`, `RUIMTELIJKE_PLANNEN_API_BASE_URL`, `KNMI_EDR_BASE_URL`, `KNMI_EDR_COLLECTION`, `ERFGOED_API_BASE_URL`, `TED_API_BASE_URL`, `KOPPELINGEN_GEOCODER_URL`. Sleutels en bronadressen van de externe koppelingen zijn geheim of omgevingsspecifiek. Het paneel toont alleen of een sleutel is ingesteld en kan de verbinding testen.
 
-Meer: [orchestrator-display-name.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-display-name.md), [orchestrator-model-choice.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md), [orchestrator-prompt-management.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-prompt-management.md), [orchestrator-utility-tools.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-utility-tools.md), [officiele-bekendmakingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/officiele-bekendmakingen.md), [workflows-gericht-laden.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/workflows-gericht-laden.md), [tekstherkenning.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/tekstherkenning.md).
+**Bewaard in** `orchestrator-config.json`, `private/orchestrator-name.json`, `private/orchestrator-models.json`, `private/orchestrator-prompt.json`, `private/n8n-disabled-workflows.json`, `private/document-ocr.json`, `private/model-fallbacks.json` in de datamap. **Terug naar `.env`:** Override verwijderen (modelkeuze en masterprompt), Naamoverride verwijderen (naam). **Werkt:** Vanaf het volgende verzoek; herlaad de chatpagina.
+
+Meer: [orchestrator-display-name.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-display-name.md), [orchestrator-model-choice.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md), [orchestrator-prompt-management.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-prompt-management.md), [orchestrator-utility-tools.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-utility-tools.md), [officiele-bekendmakingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/officiele-bekendmakingen.md), [workflows-gericht-laden.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/workflows-gericht-laden.md), [tekstherkenning.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/tekstherkenning.md), [externe-koppelingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/externe-koppelingen.md), [rechtspraak.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/rechtspraak.md), [kvk-handelsregister.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/kvk-handelsregister.md), [ruimtelijke-plannen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/ruimtelijke-plannen.md), [knmi.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/knmi.md), [erfgoed.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/erfgoed.md), [ted-aanbestedingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/ted-aanbestedingen.md), [uitwijkmodel.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/uitwijkmodel.md).
 
 ### Apps
 
@@ -194,7 +216,7 @@ Meer: [configurable-manual.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev
 
 ### Rondleiding
 
-De teksten van de rondleiding voor nieuwe gebruikers, de controlevragen over werken met AI en de teksten en voorbeeldvragen van Wat is er nieuw.
+De teksten van de rondleiding voor nieuwe gebruikers, de controlevragen over werken met AI, de teksten en voorbeeldvragen van Wat is er nieuw, en de teksten van de rondleidingen van het startscherm en de apps.
 
 ![Het scherm Rondleiding in GovChat Admin](/img/beheer/tour-editor.png)
 
@@ -372,13 +394,16 @@ Meer: [vertaler.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/verta
 
 ### Anonimiseren
 
-De app aanzetten, welke gegevens worden voorgesteld om te lakken, tekstherkenning, de vorm van de gelakte PDF en de bewaartermijn.
+De app aanzetten, persoonsgegevens verbergen in de chat, welke gegevens worden voorgesteld om te lakken, tekstherkenning, de vorm van de gelakte PDF en de bewaartermijn.
 
 ![Het scherm Anonimiseren in GovChat Admin](/img/beheer/anonimiseren-editor.png)
 
 | Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
 | --- | --- | --- |
 | GovChat Admin → Anonimiseren | `ANONIMISEREN_ENABLED` | leeg, ingebouwd: `false` |
+| GovChat Admin → Anonimiseren | `ANONIMISEREN_CHAT_MASK_ENABLED` | leeg, ingebouwd: `false` |
+| GovChat Admin → Anonimiseren | `ANONIMISEREN_CHAT_MASK_DEFAULT_ON` | leeg, ingebouwd: `true` |
+| GovChat Admin → Anonimiseren | `ANONIMISEREN_CHAT_MASK_ALWAYS_ON` | leeg, ingebouwd: `false` |
 | GovChat Admin → Anonimiseren | `ANONIMISEREN_DETECT_KINDS` | leeg, ingebouwd: `naam,adres,telefoon,email,bsn,iban,kenteken,geboortedatum,nummer` |
 | GovChat Admin → Anonimiseren | `ANONIMISEREN_KEEP_TERMS` | leeg, ingebouwd: `[]` |
 | GovChat Admin → Anonimiseren | `ANONIMISEREN_OCR_ENABLED` | leeg, ingebouwd: `true` |
@@ -402,6 +427,38 @@ De app aanzetten, welke gegevens worden voorgesteld om te lakken, tekstherkennin
 **Bewaard in** `private/anonimiseren-settings.json` in de datamap. **Terug naar `.env`:** Alles terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
 
 Meer: [anonimiseren.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/anonimiseren.md).
+
+### Alt-teksten
+
+De app aanzetten, het model en de schrijfwijzer, welke bestanden zijn toegestaan, de limieten en de bewaartermijn.
+
+![Het scherm Alt-teksten in GovChat Admin](/img/beheer/alt-teksten-editor.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_ENABLED` | leeg, ingebouwd: `false` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_ORCHESTRATOR_HINT` | leeg, ingebouwd: `true` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MODEL` | leeg, ingebouwd: `govchat-default` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_EXTERNAL_MODEL` | leeg, ingebouwd: `true` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_INSTRUCTION` | leeg (ingebouwde standaard) |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_DEFAULT_CONTEXT` | leeg, ingebouwd: `website` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MAX_ALT_CHARS` | leeg, ingebouwd: `150` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_DOCX_ENABLED` | leeg, ingebouwd: `true` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_PDF_ENABLED` | leeg, ingebouwd: `true` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MAX_UPLOAD_BYTES` | leeg, ingebouwd: `26214400` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MAX_IMAGES` | leeg, ingebouwd: `100` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_MAX_PAGES` | leeg, ingebouwd: `300` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_CONCURRENCY` | leeg, ingebouwd: `2` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_IMAGE_CONCURRENCY` | leeg, ingebouwd: `3` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_TIMEOUT_MS` | leeg, ingebouwd: `90000` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_RETENTION_DAYS` | leeg, ingebouwd: `7` |
+| GovChat Admin → Alt-teksten | `ALT_TEKSTEN_HISTORY_LIMIT` | leeg, ingebouwd: `25` |
+
+**Alleen in `.env`:** `ALT_TEKSTEN_LITELLM_URL`, `ALT_TEKSTEN_LITELLM_API_KEY`. Adressen en sleutels staan nooit in het paneel.
+
+**Bewaard in** `private/alt-teksten-settings.json` in de datamap. **Terug naar `.env`:** Alles terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
+
+Meer: [alt-teksten.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/alt-teksten.md).
 
 ### Office-documenten
 
@@ -576,6 +633,28 @@ Een medewerker opzoeken, zien wat GovChat-NL van die persoon bewaart, en een exp
 *Alleen lezen.* Geen instelling maar een handeling. Verzoeken en uitkomsten staan tijdelijk in $\{GOVCHAT_DATA_ROOT\}/privacy en worden na een uur opgeruimd; elke export en verwijdering komt in het wijzigingslogboek.
 
 Meer: [avg-verzoeken.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/avg-verzoeken.md).
+
+### Archief en bewaartermijnen
+
+De bewaartermijnen van gesprekken, uploads, prompts en gemaakte afbeeldingen, de gegevens voor de MDTO-metagegevens van een pakket voor het archief (archiefvormer, selectielijst en categorie), de knop Bewaren voor het archief, en de verantwoording van vernietiging per opruimronde, te downloaden als CSV of JSON.
+
+![Het scherm Archief en bewaartermijnen in GovChat Admin](/img/beheer/archief.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Archief en bewaartermijnen | `GOVCHAT_CHAT_RETENTION_HOURS` | `720` |
+| GovChat Admin → Archief en bewaartermijnen | `GOVCHAT_UPLOAD_RETENTION_DAYS` | `30` |
+| GovChat Admin → Archief en bewaartermijnen | `GOVCHAT_PROMPT_RETENTION_DAYS` | `730` |
+| GovChat Admin → Archief en bewaartermijnen | `GOVCHAT_GENERATED_IMAGE_RETENTION_DAYS` | `30` |
+| GovChat Admin → Archief en bewaartermijnen | `GOVCHAT_ARCHIEF_KNOP` | leeg (ingebouwde standaard) |
+| GovChat Admin → Archief en bewaartermijnen | `GOVCHAT_ARCHIEF_ARCHIEFVORMER` | leeg (ingebouwde standaard) |
+| GovChat Admin → Archief en bewaartermijnen | `GOVCHAT_ARCHIEF_ARCHIEFVORMER_ID` | leeg (ingebouwde standaard) |
+| GovChat Admin → Archief en bewaartermijnen | `GOVCHAT_ARCHIEF_SELECTIELIJST` | leeg (ingebouwde standaard) |
+| GovChat Admin → Archief en bewaartermijnen | `GOVCHAT_ARCHIEF_CATEGORIE` | leeg (ingebouwde standaard) |
+
+**Bewaard in** `private/archief-settings.json` in de datamap. **Terug naar `.env`:** Serverwaarde gebruiken (één keuze) of Alles terug naar de serverinstellingen. **Werkt:** Bewaartermijnen bij de volgende opruimronde (standaard binnen een uur); de gegevens voor het archief en de knop direct.
+
+Meer: [archief.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/archief.md), [compliance/archiefwet.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/compliance/archiefwet.md), [retention-policy.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/retention-policy.md).
 
 ### Wijzigingslogboek
 

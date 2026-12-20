@@ -10,7 +10,7 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 18 december 2026; de huidige versie is 26.12.0.
+Deze pagina is bijgewerkt op 20 december 2026; de huidige versie is 26.12.0.
 
 ## Tools in de chat
 
@@ -37,6 +37,12 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#pdok) |
 | Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#omgevingsloket-dso) |
+| Rechtspraak | Uitspraken van de Raad van State en andere rechters zoeken, met ECLI en link | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#rechtspraak) |
+| KVK Handelsregister | Rechtsvorm, activiteiten en status van een bedrijf op KVK-nummer | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#kvk-handelsregister) |
+| Ruimtelijke plannen | Bestemmingsplan en bestemming op een adres | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#ruimtelijke-plannen) |
+| KNMI | Gemeten weer- en klimaatgegevens, ook als grafiek of Excel | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#knmi) |
+| Erfgoed | Rijksmonumenten en beschermde gezichten op een adres | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#erfgoed) |
+| TED | Europese aanbestedingen zoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#europese-aanbestedingen-ted) |
 
 ### Bronnen van de eigen organisatie
 
@@ -57,6 +63,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | Watermerk op Word en PowerPoint | Een document of presentatie laten maken met een watermerk, zoals *Concept*. De beheerder kiest de standaardtekst en of het standaard aan staat | Beschikbaar | |
 | Afbeeldingen in PDF's beschrijven | Grafieken en afbeeldingen in een geüploade PDF laten beschrijven door een visionmodel, zodat de assistent ze meeneemt. Staat standaard aan; de beheerder kan het uitzetten | Ontwikkelversie | [In de chat](./in-de-chat#gescande-documenten) |
 | Geüploade Office-bestanden aanpassen | Een eigen Word-, Excel- of PowerPoint-bestand laten bewerken; de opmaak blijft staan en het origineel verandert niet | Ontwikkelversie | |
+| Persoonsgegevens verbergen | Namen, adressen en nummers in een bericht vervangen door placeholders zoals `[PERSOON_1]` voordat het naar het taalmodel gaat; de medewerker ziet zelf de echte waarden. De beheerder kiest: uit, de medewerker kiest zelf, of altijd aan | Ontwikkelversie, optioneel | [Toelichting](../apps/anonimiseren#persoonsgegevens-verbergen-in-de-chat) |
 | Versimpelaar | Een tekst in de chat herschrijven naar B1 of B2 | Beschikbaar | [Versimpelaar](../apps/versimpelaar) |
 | Afbeeldingen maken | Een illustratie laten maken van een beschrijving | Beschikbaar, optioneel | |
 
@@ -80,6 +87,7 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen of uploaden, en notulen, actiepunten en besluiten laten maken. Optioneel toont de browser al voorlopige tekst tijdens het opnemen | Beschikbaar |
 | [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen en vaste woorden | Beschikbaar |
 | [Anonimiseren](../apps/anonimiseren) | Een PDF, Word-document, e-mail of scan lakken voor openbaarmaking, bijvoorbeeld bij een Woo-verzoek | Beschikbaar, optioneel |
+| [Alt-teksten](../apps/alt-teksten) | Alt-teksten laten voorstellen bij afbeeldingen, een Word-document of een PDF, en ze na beoordeling terugzetten | Beschikbaar, optioneel |
 | [Versimpelaar voor agents](../apps/versimpelaar#de-versimpelaar-in-andere-chats-en-agents) | De Versimpelaar gebruiken vanuit agents en andere chatprogramma's via MCP | Beschikbaar, optioneel |
 
 ## Rondom de chat en de apps
@@ -93,6 +101,7 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Beheerpaneel](./beheer#het-beheerpaneel) | De assistent, apps, teksten, bronnen en toegang instellen zonder op de server te werken, met een overzicht van wat nog op de standaard staat | Beschikbaar |
 | [Handleiding](./handleiding-en-rondleiding#de-handleiding) | Een ingebouwde handleiding openen, doorzoeken en er vragen over stellen aan de assistent | Beschikbaar, optioneel |
 | [Rondleiding](./handleiding-en-rondleiding#de-rondleiding-voor-nieuwe-gebruikers) | Nieuwe gebruikers in tien stappen wegwijs maken; teksten en controlevragen aanpasbaar in het beheerpaneel | Beschikbaar |
+| [Rondleidingen voor startscherm en apps](./handleiding-en-rondleiding#rondleidingen-voor-het-startscherm-en-de-apps) | Een korte rondleiding op het startscherm en in de Vertaler, Versimpelaar, Anonimiseren, Transcriptie en het Beleidskompas | Ontwikkelversie |
 | Toegang per app | Per app bepalen welke groepen hem zien | Beschikbaar |
 | [Mededelingen](./beheer#mededelingen-aan-gebruikers) | Een bericht tonen boven de chat en de apps | Beschikbaar |
 | Referentiecode bij een fout | Bij een fout in de chat of een app een korte code zien om aan de helpdesk door te geven; de beheerder zoekt de fout ermee op | Beschikbaar |
@@ -100,12 +109,14 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Vernieuwd startscherm](./handleiding-en-rondleiding#een-vernieuwd-startscherm) | Startscherm met begroeting, accountmenu, Wat is er nieuw en Wat de assistent kan | Beschikbaar |
 | [Meer leren over AI](./handleiding-en-rondleiding#meer-leren-over-ai) | Na de rondleiding en in de handleiding links naar leeraanbod over AI, die de beheerder kiest | Beschikbaar |
 | [Statuspagina](./beheer#statuspagina) | Laten zien of alle onderdelen werken | Beschikbaar |
+| [Uitwijkmodel](./beheer#uitwijkmodel) | Een ander, vooraf gekozen model laten invallen als een model niet reageert of een limiet bereikt, zodat de chat en de apps blijven werken | Ontwikkelversie, optioneel |
 | [Wijzigingslogboek](./beheer#wijzigingslogboek) | Zien wanneer iemand in het beheerpaneel heeft ingelogd of iets heeft gewijzigd | Beschikbaar |
 | [Instellingen vergelijken](./beheer#instellingen-vergelijken-tussen-servers) | Controleren of twee servers dezelfde instellingen hebben, bijvoorbeeld test en productie | Beschikbaar |
 | [Functionaliteiten aan- en uitzetten](../beheer/beheerpaneel#functionaliteiten) | Een app of hulpmiddel met één schakelaar helemaal aan of uit zetten: knop, tool en API verdwijnen samen | Beschikbaar |
 | [Foutmeldingen opzoeken](../beheer/beheerpaneel#foutmeldingen) | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft | Beschikbaar |
 | [Beheerders en rollen](../beheer/beheerpaneel#beheerders-en-rollen) | Inloggen in het beheerpaneel met het eigen organisatieaccount, met vier rollen van volledig beheer tot alleen lezen | Beschikbaar |
 | [AVG-verzoeken](../beheer/beheerpaneel#avg-verzoeken) | Alle gegevens van één medewerker exporteren of verwijderen, bij een inzage- of verwijderverzoek | Beschikbaar |
+| [Archief en bewaartermijnen](./beheer#de-archiefwet) | Een gesprek, casus of transcriptie met metagegevens (MDTO) bewaren voor het DMS, bewaartermijnen van de chat instellen en de vernietiging verantwoorden | Ontwikkelversie |
 | Voorgestelde openbare bronnen | Met één klik een gecontroleerde openbare bron aan de overheidscrawler toevoegen, te beginnen met het Algoritmekader | Beschikbaar |
 | Back-up en herstel | Met `make backup` en `make restore` een volledige back-up maken en terugzetten, met een hersteltest | Beschikbaar |
 | Inrichtingsoverzicht | Op het dashboard van het beheerpaneel zien welke onderdelen nog op de standaard staan, met een link naar de plek waar je ze instelt | Beschikbaar |

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 3
 title: "Koppelingen"
-description: "Bronnen die de assistent kan raadplegen: de kennisbank, OpenBesluitvorming, TOPdesk, CBS StatLine, PDOK, officiële bekendmakingen en het Omgevingsloket."
+description: "Bronnen die de assistent kan raadplegen: de kennisbank, OpenBesluitvorming, TOPdesk, CBS StatLine, PDOK, officiële bekendmakingen, het Omgevingsloket, Rechtspraak, KVK, ruimtelijke plannen, KNMI, erfgoed en TED."
 ---
 
 # Koppelingen
@@ -75,6 +75,42 @@ De assistent zoekt in de officiële bekendmakingen van de overheid: Gemeenteblad
 *Status: Ontwikkelversie. Staat standaard uit.*
 
 De assistent zoekt omgevingsdocumenten op in het Omgevingsloket: omgevingsvisies, omgevingsverordeningen en omgevingsplannen, op naam, bestuurslaag of adres. Het antwoord bevat de titel, de organisatie, de status en een link naar de officiële publicatie. De organisatie heeft hiervoor een gratis API-sleutel van het DSO nodig.
+
+### Rechtspraak
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+De assistent zoekt uitspraken in de open data van de Rechtspraak, standaard die van de Afdeling bestuursrechtspraak van de Raad van State. Een medewerker vraagt bijvoorbeeld naar recente uitspraken over de Woo of over een dwangsom. Elk antwoord noemt de ECLI en linkt naar de uitspraak op uitspraken.rechtspraak.nl. Van één uitspraak haalt de assistent de inhoudsindicatie en de beslissing op. Het is geen juridisch advies. Er is geen sleutel nodig. Technische uitleg: [rechtspraak](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/rechtspraak.md).
+
+### KVK Handelsregister
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+Op KVK-nummer haalt de assistent de rechtsvorm, de activiteiten (SBI) en de status van een rechtspersoon op uit de gratis open dataset van de KVK. Namen van eigenaars en eenmanszaken staan daar niet in. Zoeken op bedrijfsnaam en het volledige profiel kunnen alleen met een eigen, betaalde KVK-sleutel van de organisatie. Bij een eenmanszaak toont de assistent dan alleen de plaats, omdat het adres vaak een woonadres is. Technische uitleg, met de afweging over privacy en doelbinding: [KVK Handelsregister](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/kvk-handelsregister.md).
+
+### Ruimtelijke plannen
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+De assistent zoekt op een adres welk bestemmingsplan geldt en welke bestemming, functieaanduidingen en maatvoeringen daar liggen, via de Ruimtelijke Plannen API van het DSO. Het antwoord linkt naar de planregels op ruimtelijkeplannen.nl. De organisatie heeft hiervoor een gratis API-sleutel nodig. Technische uitleg: [ruimtelijke plannen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/ruimtelijke-plannen.md).
+
+### KNMI
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+De assistent haalt gemeten dagwaarden van KNMI-weerstations op: neerslag, temperatuur, zonneschijn en wind, per dag, maand of jaar, en een klimaatgemiddelde. De cijfers kunnen door naar een [grafiek](./in-de-chat#grafieken-en-kerncijfers) of een [Excel-werkmap](./in-de-chat#word-powerpoint-en-excel-laten-maken). De organisatie heeft hiervoor een gratis sleutel van het KNMI Data Platform nodig. Technische uitleg: [KNMI](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/knmi.md).
+
+### Erfgoed
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+De assistent zoekt of een adres een rijksmonument is of in een beschermd stads- of dorpsgezicht of werelderfgoed ligt, met de open data van de Rijksdienst voor het Cultureel Erfgoed via PDOK. Het antwoord linkt naar het monumentenregister. Er is geen sleutel nodig. Welke andere leefomgevingsbronnen (zoals Waterinfo en de Klimaatmonitor) zijn afgewogen, staat in [externe koppelingen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/externe-koppelingen.md).
+
+### Europese aanbestedingen (TED)
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+De assistent zoekt aankondigingen en gunningen van aanbestedingen boven de Europese drempels in Tenders Electronic Daily van de EU, op zoekwoorden, land, CPV-code, soort, periode en koper. Er is geen sleutel nodig. Technische uitleg: [TED-aanbestedingen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/ted-aanbestedingen.md).
 
 ## Eigen bronnen aansluiten
 

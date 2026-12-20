@@ -16,7 +16,7 @@ De volledige handleiding staat in [bijwerken](https://github.com/GovChat-NL/GovC
 4. **Vergelijk de configuratie**: neem nieuwe variabelen uit `.env.example` over en draai `make migraties FASE=voor-start`.
 5. **Werk de containers bij** met `docker compose up -d --build` (of `--no-build` met images uit CI).
 6. **Laad de workflows** opnieuw. Wijzigingen die je rechtstreeks in n8n hebt gemaakt, gaan daarbij verloren.
-7. **Controleer** op de statuspagina van het beheerpaneel en met een paar vragen in de chat.
+7. **Controleer** dat `docker compose ps` bij elke dienst `healthy` toont, en daarna op de statuspagina van het beheerpaneel en met een paar vragen in de chat.
 
 ## Terug naar de vorige versie
 

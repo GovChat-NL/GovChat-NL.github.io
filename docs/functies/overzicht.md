@@ -22,7 +22,7 @@ Bij elke functie staat hoe ver ze is.
 
 Staat er *optioneel* bij, dan staat de functie standaard uit en zet de beheerder haar aan.
 
-Deze pagina is bijgewerkt op 18 december 2026; de huidige versie is 26.12.0. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
+Deze pagina is bijgewerkt op 20 december 2026; de huidige versie is 26.12.0. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
 
 ## In de chat
 
@@ -43,6 +43,7 @@ De assistent beantwoordt vragen en kan daarbij hulpmiddelen inzetten. Lees meer 
 | Watermerk op Word en PowerPoint | Een document laten maken met een watermerk, zoals *Concept* | Beschikbaar |
 | Hulpmiddelen combineren | In één bericht cijfers ophalen, een grafiek maken en een document vullen | Beschikbaar |
 | Eigen Office-bestand aanpassen | Een geüpload Word-, PowerPoint- of Excel-bestand laten aanpassen; de opmaak blijft staan en het origineel verandert niet | Ontwikkelversie |
+| Persoonsgegevens verbergen | Namen, adressen en nummers gaan als placeholder naar het taalmodel; de gebruiker ziet de echte waarden. De beheerder kiest: uit, de gebruiker kiest zelf, of altijd aan | Ontwikkelversie, optioneel |
 | Afbeeldingen in PDF's beschrijven | Een visionmodel beschrijft grafieken en afbeeldingen in een geüploade PDF, zodat de assistent ze meeneemt. Staat standaard aan | Ontwikkelversie |
 | Gescande documenten beter lezen | Tekstherkenning via een OCR-model naar keuze, met de eigen server als terugval | Ontwikkelversie, optioneel |
 | Doorverwijzen naar een app | De assistent wijst op de Vertaler of Anonimiseren als die beter past | Beschikbaar |
@@ -58,6 +59,7 @@ Een app is een eigen pagina naast de chat, voor één taak. Lees meer op [Apps](
 | [Transcriptie](../apps/live-transcriptie) | Een vergadering opnemen, uitschrijven en notuleren | Beschikbaar |
 | [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen | Beschikbaar |
 | [Anonimiseren](../apps/anonimiseren) | Een PDF, Word-document, e-mail of scan lakken, bijvoorbeeld voor een Woo-verzoek | Beschikbaar, optioneel |
+| [Alt-teksten](../apps/alt-teksten) | Alt-teksten bij afbeeldingen, een Word-document of een PDF laten voorstellen en beoordelen | Beschikbaar, optioneel |
 | [Beleidskompas](../apps/beleidskompas) | Stap voor stap een beleidsafweging maken | Beschikbaar; stap 1 is uitgewerkt, de andere stappen zijn in ontwikkeling |
 | Afbeeldingen maken | Een illustratie laten maken | Beschikbaar, optioneel |
 
@@ -76,6 +78,12 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel |
 | Officiële bekendmakingen | Zoeken in onder meer Gemeenteblad en Staatscourant | Ontwikkelversie, optioneel |
 | Omgevingsloket (DSO) | Omgevingsdocumenten opzoeken | Ontwikkelversie, optioneel |
+| Rechtspraak | Uitspraken van de Raad van State en andere rechters zoeken, met ECLI en link | Ontwikkelversie, optioneel |
+| KVK Handelsregister | Rechtsvorm, activiteiten en status van een bedrijf op KVK-nummer | Ontwikkelversie, optioneel |
+| Ruimtelijke plannen | Bestemmingsplan en bestemming op een adres | Ontwikkelversie, optioneel |
+| KNMI | Gemeten weer- en klimaatgegevens, ook als grafiek of Excel | Ontwikkelversie, optioneel |
+| Erfgoed | Rijksmonumenten en beschermde gezichten op een adres | Ontwikkelversie, optioneel |
+| TED | Europese aanbestedingen zoeken | Ontwikkelversie, optioneel |
 
 ## Handleiding en rondleiding
 
@@ -85,6 +93,7 @@ Zie [Handleiding en rondleiding](./handleiding-en-rondleiding).
 | --- | --- | --- |
 | Handleiding | Een ingebouwde handleiding lezen, doorzoeken en er vragen over stellen | Beschikbaar, optioneel |
 | Rondleiding | Als nieuwe gebruiker langs de knoppen geleid worden, met controlevragen over werken met AI | Beschikbaar |
+| Rondleidingen voor startscherm en apps | Een korte rondleiding op het startscherm en in de apps met een eigen scherm | Ontwikkelversie |
 | Meer leren over AI | Links naar leeraanbod over AI na de rondleiding en in de handleiding | Beschikbaar |
 | Wat is er nieuw | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | Beschikbaar |
 | Vernieuwd startscherm | Begroeting, accountmenu en blokken met nieuwe functies en hulpmiddelen | Beschikbaar |
@@ -98,6 +107,7 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Beheerpaneel | Assistent, apps, handleiding en bronnen instellen | Beschikbaar |
 | Apps instellen in het beheerpaneel | Bewaartermijnen en keuzes van Transcriptie, Vertaler en Office-documenten | Beschikbaar |
 | Huisstijl en teksten | Naam, logo, handleiding en de waarschuwing onder de chat aanpassen | Beschikbaar |
+| Uitwijkmodel | Een ander model laten invallen als een model niet reageert of een limiet bereikt. Zie [uitwijkmodel](./beheer#uitwijkmodel) | Ontwikkelversie, optioneel |
 | Nieuwe indeling van het beheerpaneel | Alle pagina's in één stijl, met één navigatie | Beschikbaar |
 | Mededelingen | Een bericht tonen boven de chat en de apps | Beschikbaar |
 | Statuspagina | Zien of alle onderdelen bereikbaar zijn | Beschikbaar |

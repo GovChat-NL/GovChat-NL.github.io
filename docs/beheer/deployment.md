@@ -19,7 +19,7 @@ COMPOSE_FILE=docker-compose.yml:docker-compose.override.yml:docker-compose.local
 | --- | --- |
 | `docker-compose.yml` | De kern: chat, assistent, taalmodellen, opslag, documentverwerking. Welke containers erin zitten, staat in [containers](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/services.md). |
 | `docker-compose.override.yml` | De huisstijl, de Nederlandse vertalingen en de zichtbaarheid van instellingen in LibreChat. Compose leest dit bestand vanzelf, tenzij je `-f` of `COMPOSE_FILE` gebruikt; zet het dan zelf in de lijst. |
-| `docker-compose.local.yml` | Jouw serverspecifieke aanvullingen, zoals een geheugenlimiet. Staat niet in Git. Voorbeeld: `docker-compose.local.example.yml`. |
+| `docker-compose.local.yml` | Jouw serverspecifieke aanvullingen, zoals een extra volume. Staat niet in Git. Voorbeeld: `docker-compose.local.example.yml`. Geheugengrenzen zet je niet hier maar in `.env`; zie hieronder. |
 
 ## Profielen
 
@@ -52,6 +52,16 @@ Zet profielen in `.env` met `COMPOSE_PROFILES=admin-overlay`, of geef ze mee met
 
 Bestanden voor ontwikkelaars en eenmalige tests (`docker-compose.manual-native-build.yml`, `docker-compose.openbesluitvorming-local.yml`, `docker-compose.openbesluitvorming-statistics-state.yml`, `docker-compose.tika-local-app.yml`) staan hier niet; hun document zegt wanneer je ze nodig hebt.
 
+## Gezondheid, logboeken en geheugen
+
+Elke dienst die blijft draaien heeft een **healthcheck**. `docker compose ps` toont dan `healthy` of `unhealthy` in plaats van alleen `running`, en een dienst die op een andere wacht, start pas als die gezond is: de proxy wacht bijvoorbeeld op een gezonde chat. Controleer na installeren en bijwerken dat alles `healthy` is.
+
+Alle containers delen één **logconfiguratie** met een vaste grootte en een vast aantal bestanden, zodat containerlogs de schijf niet vullen. Standaard is dat hooguit 50 MB per container (`GOVCHAT_LOG_MAX_SIZE`, `GOVCHAT_LOG_MAX_FILES`).
+
+Elke dienst heeft een **geheugengrens** (`GOVCHAT_MEM_<DIENST>` in `.env`, `0` is geen grens). Zo kan één dienst, bijvoorbeeld Tika bij een groot document, de rest van de server niet vertragen. De standaarden passen bij een server met 16 GB geheugen of meer. Kijk met `docker stats --no-stream` wat elke dienst gebruikt en zet de grens ruim daarboven. Bij het bijwerken kijkt een migratie of een dienst al dicht bij zijn nieuwe grens zit, en neemt een grens uit je eigen `docker-compose.local.yml` over in `.env`.
+
+Alle variabelen, de standaard per dienst en wanneer een dienst meer nodig heeft, staan in [gezondheid, logboeken en geheugen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen) en in [alle omgevingsvariabelen](./omgevingsvariabelen).
+
 ## Kubernetes (Haven)
 
 Voor wie al een Kubernetes-cluster heeft, bijvoorbeeld volgens de [Haven-standaard](https://haven.commonground.nl/), is er een Helm-chart met de kern van GovChat-NL: de chat, de assistent, de modelverbinding en het beheerpaneel. De chart gebruikt dezelfde instellingen, namen en standaardwaarden als Docker Compose; geheimen komen uit een Kubernetes Secret. Optionele onderdelen zoals Tika, de kennisbank en Anonimiseren zitten er nog niet in. Docker Compose blijft de standaard voor één server. De uitleg staat in [Kubernetes](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/kubernetes.md).
@@ -63,7 +73,7 @@ Een functionaliteit hoort na installatie uit te staan, zodat de organisatie haar
 | Staat aan | Staat uit |
 | --- | --- |
 | Chat, assistent, modelkeuze | Afbeeldingen maken (`N8N_ENABLE_IMAGE_TOOL`, `IMAGE_JOBS_ENABLED`) |
-| Versimpelaar, Vertaler, Transcriptie (met het profiel `admin-overlay`) | Anonimiseren (`ANONIMISEREN_ENABLED`) |
+| Versimpelaar, Vertaler, Transcriptie (met het profiel `admin-overlay`) | Anonimiseren (`ANONIMISEREN_ENABLED`), Alt-teksten (`ALT_TEKSTEN_ENABLED`) |
 | Hulpmiddelen: rekenmachine, tijd, feestdagen, NOS- en L1-nieuws, grafieken, diagrammen | TOPdesk (`N8N_ENABLE_TOPDESK_SEARCH`) |
 | Office-documenten (Word, PowerPoint, Excel) | De kennisbank en uploads via Tika (eigen Compose-bestand) |
 | | Mededeling, projecten (v0.8.9), SSO-only |
