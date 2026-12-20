@@ -38,6 +38,17 @@ Na de laatste knop volgen vier **controlevragen over werken met AI**: hoe de ass
 - De rondleiding werkt met het toetsenbord en een schermlezer, in licht en donker thema en op een telefoon.
 - De beheerder kiest of de rondleiding vanzelf start, alleen op verzoek of helemaal niet, en of de controlevragen meedoen. Teksten en vragen past hij aan in het beheerpaneel onder *Rondleiding*.
 
+### Rondleidingen voor het startscherm en de apps
+
+*Status: Ontwikkelversie.*
+
+In de ontwikkelversie krijgen ook het startscherm en de apps een eigen korte rondleiding. Die van het startscherm gaat langs het vraagveld, beginnen met een document, de apps, verder waar je was en het accountmenu. Ze eindigt met de vraag **Welke rondleidingen wil je?**: de medewerker vinkt aan voor welke apps hij later ook een rondleiding wil.
+
+- De Vertaler, de Versimpelaar, Anonimiseren, Transcriptie en het Beleidskompas hebben elk een rondleiding van drie tot vijf stappen. Die start de eerste keer dat de app opent, behalve als de medewerker de app uitvinkte. Via de handleiding is ze altijd opnieuw te starten.
+- De chat-rondleiding gaat nu ook langs de promptbibliotheek, het geheugen en de bladwijzers, als die aan staan.
+- Met **Zet in het invoerveld** bij een voorbeeldvraag in *Wat is er nieuw* loopt de rondleiding gewoon door. Er wordt niets verstuurd.
+- De teksten van alle schermen past de beheerder aan op de pagina *Rondleiding* van het beheerpaneel. De instelling of rondleidingen vanzelf starten geldt voor alle rondleidingen.
+
 Technische uitleg: [rondleiding](https://github.com/GovChat-NL/GovChat-NL/blob/main/docs/rondleiding.md).
 
 ## Meer leren over AI

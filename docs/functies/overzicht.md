@@ -22,7 +22,7 @@ Bij elke functie staat hoe ver ze is.
 
 Staat er *optioneel* bij, dan staat de functie standaard uit en zet de beheerder haar aan.
 
-Deze pagina is bijgewerkt op 18 december 2026; de huidige versie is 26.12.0. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
+Deze pagina is bijgewerkt op 20 december 2026; de huidige versie is 26.12.0. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
 
 ## In de chat
 
@@ -93,6 +93,7 @@ Zie [Handleiding en rondleiding](./handleiding-en-rondleiding).
 | --- | --- | --- |
 | Handleiding | Een ingebouwde handleiding lezen, doorzoeken en er vragen over stellen | Beschikbaar, optioneel |
 | Rondleiding | Als nieuwe gebruiker langs de knoppen geleid worden, met controlevragen over werken met AI | Beschikbaar |
+| Rondleidingen voor startscherm en apps | Een korte rondleiding op het startscherm en in de apps met een eigen scherm | Ontwikkelversie |
 | Meer leren over AI | Links naar leeraanbod over AI na de rondleiding en in de handleiding | Beschikbaar |
 | Wat is er nieuw | Na een update de nieuwe functies zien, met voorbeeldvragen om te proberen | Beschikbaar |
 | Vernieuwd startscherm | Begroeting, accountmenu en blokken met nieuwe functies en hulpmiddelen | Beschikbaar |
