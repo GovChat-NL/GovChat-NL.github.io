@@ -46,6 +46,10 @@ Hoeveel dat is, hangt af van het aantal gebruikers, de gekozen modellen en hoe i
 
 Elke organisatie blijft zelf verantwoordelijk voor de eigen naleving van de AVG. De Provincie Limburg deelt haar [DPIA](../implementaties/provincie-limburg) voor de huidige versie met LibreChat en n8n als voorbeeld; die vervangt geen eigen beoordeling.
 
+## En de Archiefwet?
+
+Een gesprek met de assistent kan informatie bevatten die onder de Archiefwet valt. GovChat-NL bewaart gesprekken maar een instelbare tijd en is dus geen archief. In de ontwikkelversie bewaart een medewerker een gesprek, casus of transcriptie met één knop voor het eigen documentmanagementsysteem, met metagegevens volgens de standaard van het Nationaal Archief. Het beheerpaneel legt vast wat er na de bewaartermijn is vernietigd. Welke informatie bewaard moet blijven, blijft een afweging van de organisatie zelf. Zie [gegevens en bewaartermijnen](./beheer#de-archiefwet).
+
 ## En de AI-verordening?
 
 De AI-verordening vraagt onder meer dat medewerkers die met AI werken daar voldoende van weten. GovChat-NL helpt daarbij met een ingebouwde handleiding die de organisatie zelf aanpast; zie [AI-geletterdheid](../ai-geletterdheid). Dat maakt een organisatie niet vanzelf conform de verordening. Voor welke taken medewerkers de assistent mogen gebruiken, en wat daarvoor nodig is, blijft een eigen afweging.
