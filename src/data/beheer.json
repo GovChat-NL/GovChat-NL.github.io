@@ -484,6 +484,45 @@
       "onderdeel": "Anonimiseren"
     },
     {
+      "naam": "ANONIMISEREN_CHAT_MASK_ALWAYS_ON",
+      "standaard": "",
+      "ingebouwd": "false",
+      "uitleg": "Altijd aan: elk bericht gaat met placeholders naar het taalmodel en de gebruiker kan de schakelaar niet uitzetten. Dan telt DEFAULT_ON niet.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Anonimiseren",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Anonimiseren"
+    },
+    {
+      "naam": "ANONIMISEREN_CHAT_MASK_DEFAULT_ON",
+      "standaard": "",
+      "ingebouwd": "true",
+      "uitleg": "De schakelaar staat bij gebruikers standaard aan (ze kunnen hem zelf uitzetten).",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Anonimiseren",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Anonimiseren"
+    },
+    {
+      "naam": "ANONIMISEREN_CHAT_MASK_ENABLED",
+      "standaard": "",
+      "ingebouwd": "false",
+      "uitleg": "Schakelaar \"Persoonsgegevens verbergen\" in de chat (docs/persoonsgegevens-verbergen.md). De browser vervangt namen en nummers door placeholders voordat een bericht naar het taalmodel gaat. Werkt los van ANONIMISEREN_ENABLED, maar gebruikt dezelfde detectieservice, soorten gegevens en lijst met namen die leesbaar blijven.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Anonimiseren",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Anonimiseren"
+    },
+    {
       "naam": "ANONIMISEREN_CONCURRENCY",
       "standaard": "",
       "ingebouwd": "2",
@@ -2538,6 +2577,71 @@
       "onderdeel": "Toegang tot apps"
     },
     {
+      "naam": "GOVCHAT_ARCHIEF_ARCHIEFVORMER",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Archief en Archiefwet (docs/archief.md). Komt in de MDTO-metagegevens van een pakket voor het archief en in de verantwoording van vernietiging. GovChat Admin gaat voor. naam van de organisatie zoals in het DMS",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Archief en bewaartermijnen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_ARCHIEF_ARCHIEFVORMER_ID",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Archief en Archiefwet (docs/archief.md). Komt in de MDTO-metagegevens van een pakket voor het archief en in de verantwoording van vernietiging. GovChat Admin gaat voor. TOOI-adres of OIN van de organisatie (optioneel)",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Archief en bewaartermijnen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_ARCHIEF_CATEGORIE",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Archief en Archiefwet (docs/archief.md). Komt in de MDTO-metagegevens van een pakket voor het archief en in de verantwoording van vernietiging. GovChat Admin gaat voor. categorie uit die lijst voor de werkgegevens in GovChat-NL",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Archief en bewaartermijnen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_ARCHIEF_KNOP",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Archief en Archiefwet (docs/archief.md). Komt in de MDTO-metagegevens van een pakket voor het archief en in de verantwoording van vernietiging. GovChat Admin gaat voor. true: knop \"Bewaren voor het archief\" boven een gesprek (standaard true)",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Archief en bewaartermijnen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_ARCHIEF_SELECTIELIJST",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Archief en Archiefwet (docs/archief.md). Komt in de MDTO-metagegevens van een pakket voor het archief en in de verantwoording van vernietiging. GovChat Admin gaat voor. naam en versie van de selectielijst of het selectiebesluit",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Archief en bewaartermijnen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
       "naam": "GOVCHAT_BACKUP_DIR",
       "standaard": "",
       "ingebouwd": "",
@@ -2597,7 +2701,7 @@
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
-      "scherm": "",
+      "scherm": "Archief en bewaartermijnen",
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Bewaarbeleid"
@@ -2805,7 +2909,7 @@
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
-      "scherm": "",
+      "scherm": "Archief en bewaartermijnen",
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Bewaarbeleid"
@@ -3806,7 +3910,7 @@
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
-      "scherm": "",
+      "scherm": "Archief en bewaartermijnen",
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Bewaarbeleid"
@@ -4313,7 +4417,7 @@
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
-      "scherm": "",
+      "scherm": "Archief en bewaartermijnen",
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Documentverwerking"
@@ -4917,6 +5021,32 @@
       "onderdeel": "Taalmodellen (LiteLLM)"
     },
     {
+      "naam": "LITELLM_FALLBACK_RETRIES",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Nieuwe pogingen bij het gevraagde model voordat LiteLLM uitwijkt (0-5). Leeg = 2.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_FALLBACKS",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Uitwijkmodel (docs/uitwijkmodel.md): welk model LiteLLM gebruikt als een model niet reageert of een limiet bereikt. Leeg = nooit uitwijken; er gaat dan nooit ongemerkt een verzoek naar een ander model. Vorm: model=uitwijkmodel, meer modellen gescheiden door puntkomma's, meer uitwijkmodellen door komma's. Voorbeeld: LITELLM_FALLBACKS='govchat-default=govchat-uitwijk; gpt-5.4=govchat-uitwijk' Een keuze in GovChat Admin → Assistent en modellen → Uitwijkmodel gaat voor. Let op privacy en contracten: kies bij voorkeur dezelfde aanbieder en regio.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
       "naam": "LITELLM_LOG_LEVEL",
       "standaard": "WARNING",
       "ingebouwd": "",
@@ -5090,6 +5220,58 @@
       "standaard": "litellmadmin",
       "ingebouwd": "",
       "uitleg": "",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_UITWIJK_API_BASE",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Optioneel: het voorbeeldmodel govchat-uitwijk in litellm/config.yaml (zet daar het blok aan). Bijvoorbeeld azure/<deployment> in dezelfde regio.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_UITWIJK_API_KEY",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Optioneel: het voorbeeldmodel govchat-uitwijk in litellm/config.yaml (zet daar het blok aan). Bijvoorbeeld azure/<deployment> in dezelfde regio.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": true,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_UITWIJK_API_VERSION",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Optioneel: het voorbeeldmodel govchat-uitwijk in litellm/config.yaml (zet daar het blok aan). Bijvoorbeeld azure/<deployment> in dezelfde regio.",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Taalmodellen (LiteLLM)"
+    },
+    {
+      "naam": "LITELLM_UITWIJK_MODEL",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Optioneel: het voorbeeldmodel govchat-uitwijk in litellm/config.yaml (zet daar het blok aan). Bijvoorbeeld azure/<deployment> in dezelfde regio.",
       "optioneel": false,
       "groep": "",
       "bestand": ".env.example",
@@ -8850,7 +9032,7 @@
         "pagina": "orchestrator-editor",
         "naam": "Assistent en modellen",
         "groep": "Assistent",
-        "wat": "De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, de hulpmiddelen in de chat en welke workflows bewust uit blijven.",
+        "wat": "De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, het uitwijkmodel voor als een model niet reageert of een limiet bereikt, de hulpmiddelen in de chat en welke workflows bewust uit blijven.",
         "documenten": [
           "docs/orchestrator-display-name.md",
           "docs/orchestrator-model-choice.md",
@@ -8865,7 +9047,8 @@
           "docs/ruimtelijke-plannen.md",
           "docs/knmi.md",
           "docs/erfgoed.md",
-          "docs/ted-aanbestedingen.md"
+          "docs/ted-aanbestedingen.md",
+          "docs/uitwijkmodel.md"
         ],
         "bestanden": [
           "orchestrator-config.json",
@@ -8873,7 +9056,8 @@
           "private/orchestrator-models.json",
           "private/orchestrator-prompt.json",
           "private/n8n-disabled-workflows.json",
-          "private/document-ocr.json"
+          "private/document-ocr.json",
+          "private/model-fallbacks.json"
         ],
         "omgevingsvariabelen": [
           "N8N_ORCHESTRATOR_DISPLAY_NAME",
@@ -8928,7 +9112,9 @@
           "ERFGOED_ADDRESS_LOOKUP",
           "N8N_ORCHESTRATOR_ENABLE_TED",
           "TED_MAX_RESULTS",
-          "TED_DEFAULT_COUNTRY"
+          "TED_DEFAULT_COUNTRY",
+          "LITELLM_FALLBACKS",
+          "LITELLM_FALLBACK_RETRIES"
         ],
         "alleenEnv": [
           {
@@ -9302,7 +9488,7 @@
         "pagina": "anonimiseren-editor",
         "naam": "Anonimiseren",
         "groep": "Toepassingen",
-        "wat": "De app aanzetten, welke gegevens worden voorgesteld om te lakken, tekstherkenning, de vorm van de gelakte PDF en de bewaartermijn.",
+        "wat": "De app aanzetten, persoonsgegevens verbergen in de chat, welke gegevens worden voorgesteld om te lakken, tekstherkenning, de vorm van de gelakte PDF en de bewaartermijn.",
         "documenten": [
           "docs/anonimiseren.md"
         ],
@@ -9311,6 +9497,9 @@
         ],
         "omgevingsvariabelen": [
           "ANONIMISEREN_ENABLED",
+          "ANONIMISEREN_CHAT_MASK_ENABLED",
+          "ANONIMISEREN_CHAT_MASK_DEFAULT_ON",
+          "ANONIMISEREN_CHAT_MASK_ALWAYS_ON",
           "ANONIMISEREN_DETECT_KINDS",
           "ANONIMISEREN_KEEP_TERMS",
           "ANONIMISEREN_OCR_ENABLED",
@@ -9631,6 +9820,33 @@
         "bestanden": [],
         "omgevingsvariabelen": [],
         "alleenLezen": "Geen instelling maar een handeling. Verzoeken en uitkomsten staan tijdelijk in ${GOVCHAT_DATA_ROOT}/privacy en worden na een uur opgeruimd; elke export en verwijdering komt in het wijzigingslogboek."
+      },
+      {
+        "pagina": "archief",
+        "naam": "Archief en bewaartermijnen",
+        "groep": "Toegang en controle",
+        "wat": "De bewaartermijnen van gesprekken, uploads, prompts en gemaakte afbeeldingen, de gegevens voor de MDTO-metagegevens van een pakket voor het archief (archiefvormer, selectielijst en categorie), de knop Bewaren voor het archief, en de verantwoording van vernietiging per opruimronde, te downloaden als CSV of JSON.",
+        "documenten": [
+          "docs/archief.md",
+          "docs/compliance/archiefwet.md",
+          "docs/retention-policy.md"
+        ],
+        "bestanden": [
+          "private/archief-settings.json"
+        ],
+        "omgevingsvariabelen": [
+          "GOVCHAT_CHAT_RETENTION_HOURS",
+          "GOVCHAT_UPLOAD_RETENTION_DAYS",
+          "GOVCHAT_PROMPT_RETENTION_DAYS",
+          "GOVCHAT_GENERATED_IMAGE_RETENTION_DAYS",
+          "GOVCHAT_ARCHIEF_KNOP",
+          "GOVCHAT_ARCHIEF_ARCHIEFVORMER",
+          "GOVCHAT_ARCHIEF_ARCHIEFVORMER_ID",
+          "GOVCHAT_ARCHIEF_SELECTIELIJST",
+          "GOVCHAT_ARCHIEF_CATEGORIE"
+        ],
+        "terug": "Serverwaarde gebruiken (één keuze) of Alles terug naar de serverinstellingen",
+        "direct": "Bewaartermijnen bij de volgende opruimronde (standaard binnen een uur); de gegevens voor het archief en de knop direct."
       },
       {
         "pagina": "audit",
