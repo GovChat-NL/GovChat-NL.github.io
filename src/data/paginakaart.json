@@ -165,6 +165,13 @@
         "services/anonimiseren/**"
       ]
     },
+    "docs/apps/alt-teksten.md": {
+      "bronnen": [
+        "docs/alt-teksten.md",
+        "overlay/src/apps/alt-teksten/**",
+        "services/admin-overlay/admin/lib/alt-teksten*.js"
+      ]
+    },
     "docs/apps/beleidskompas.md": {
       "bronnen": [
         "docs/beleidskompas.md",
@@ -444,14 +451,15 @@
       ]
     },
     {
-      "patroon": "static/img/functies/{versimpelaar,vertaler,transcriptie-*,anonimiseren-*}.png",
+      "patroon": "static/img/functies/{versimpelaar,vertaler,transcriptie-*,anonimiseren-*,alt-teksten-*}.png",
       "versie": "main",
       "maken": "De app met een verzonnen voorbeeldtekst of voorbeeldbestand.",
       "bronnen": [
         "overlay/src/apps/versimpelaar/**",
         "overlay/src/apps/vertaler/**",
         "overlay/src/apps/transcriptie/**",
-        "overlay/src/apps/anonimiseren/**"
+        "overlay/src/apps/anonimiseren/**",
+        "overlay/src/apps/alt-teksten/**"
       ]
     },
     {
