@@ -18,6 +18,8 @@ Gebruikers kiezen tussen drie modellen: **Luna** (snel en zuinig), **Terra** (ge
 
 ![De modelkiezer met Luna, Terra en Sol](/img/functies/modelkeuze.png)
 
+De beheerder kan daar een vierde keuze aan toevoegen: **Auto**. Dan kiest GovChat-NL per vraag zelf het model dat past, licht voor een korte vraag en zwaarder voor schrijfwerk of een analyse. Binnen een gesprek stapt Auto alleen over naar een zwaarder model, niet terug. Zelf een model kiezen blijft mogelijk. Auto staat standaard uit.
+
 Welk model je kiest en waar je live vergelijkingen vindt: [modellen kiezen](./modellen-kiezen). Technische uitleg: [modelkeuze](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md).
 
 ## Grafieken en kerncijfers
