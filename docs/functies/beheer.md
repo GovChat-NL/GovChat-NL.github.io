@@ -49,8 +49,8 @@ Elke pagina heeft dezelfde zijbalk:
 | Kennis en bronnen | Beleidskompas | Stappen, documenten, versies en publicatie |
 | Toepassingen | Functionaliteiten | Een app of hulpmiddel met één schakelaar helemaal aan of uit |
 | Toepassingen | Transcriptie, Vertaler, Anonimiseren, Alt-teksten, Office-documenten | De instellingen per app, zoals bewaartermijnen, talen en sjablonen |
-| Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel. In de ontwikkelversie ook de kwaliteit van apps, de responstijd per model, een budgetmeter en hoeveel aanroepen van de hulpmiddelen van de assistent slaagden of mislukten, met de foutcodes |
-| Inzicht | Foutmeldingen | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft. In de ontwikkelversie ook hoe vaak elke soort fout voorkwam, per foutcode en onderdeel |
+| Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel. In de ontwikkelversie ook de kwaliteit van apps, de responstijd per model en een budgetmeter |
+| Inzicht | Foutmeldingen | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft |
 | Toegang en controle | Toegang tot apps | Per app welke groepen of gebruikers hem mogen gebruiken |
 | Toegang en controle | Beheerders en rollen | Welke groepen welke beheerrol krijgen |
 | Toegang en controle | AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen |
@@ -66,7 +66,7 @@ Het paneel is alleen bereikbaar voor beheerders en staat los van de chat. Een be
 
 *Status: Ontwikkelversie.*
 
-Naast het overzicht heeft elke beheerder een eigen **dashboard**. Je kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik of Kosten) of stelt zelf samen welke blokken je ziet, in welke volgorde en hoe groot. Een indeling kun je opslaan als standaard voor iedereen, en desgewenst vastzetten. Er zijn ook blokken voor fouten per soort en voor de geslaagde en mislukte aanroepen van de hulpmiddelen van de assistent. Het dashboard gebruikt de cijfers die het paneel al heeft; het telt alleen aantallen en foutcodes, nooit vragen of antwoorden.
+Naast het overzicht heeft elke beheerder een eigen **dashboard**. Je kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik of Kosten) of stelt zelf samen welke blokken je ziet, in welke volgorde en hoe groot. Een indeling kun je opslaan als standaard voor iedereen, en desgewenst vastzetten. Het dashboard gebruikt de cijfers die het paneel al heeft; er komen geen nieuwe gegevens bij.
 
 ![Het dashboard met de voorinstelling Overzicht (verzonnen gegevens)](/img/beheer/mijn-dashboard.png)
 
