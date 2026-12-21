@@ -33,6 +33,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | OpenBesluitvorming | Raads- en Statenstukken van gemeenten, provincies en waterschappen doorzoeken, en cijfers over die stukken opvragen | Beschikbaar | [Koppelingen](./koppelingen#openbesluitvorming) |
 | Wet- en regelgeving | De geldende tekst van een wet of regeling opzoeken, met link naar wetten.overheid.nl | Beschikbaar, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
 | Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?* | Beschikbaar, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
+| Lokale regelgeving | De geldende tekst van een verordening of beleidsregel van een gemeente, provincie of waterschap opzoeken, met link naar lokaleregelgeving.overheid.nl | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#lokale-regelgeving) |
 | CBS StatLine | Officiële cijfers opzoeken en doorgeven aan een grafiek of Excel | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#cbs-statline) |
 | Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#pdok) |
