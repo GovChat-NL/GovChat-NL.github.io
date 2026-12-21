@@ -22,7 +22,7 @@ Bij elke functie staat hoe ver ze is.
 
 Staat er *optioneel* bij, dan staat de functie standaard uit en zet de beheerder haar aan.
 
-Deze pagina is bijgewerkt op 20 december 2026; de huidige versie is 26.12.0. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
+Deze pagina is bijgewerkt op 21 december 2026; de huidige versie is 26.12.0. Alles in één tabel staat op [Alle tools en apps](./alle-tools-en-apps), en in beeld op [Zo ziet het eruit](./zo-ziet-het-eruit). De [roadmap](../visie/roadmap) laat zien wat er daarna komt. Op de roadmap heet wat hier *Beschikbaar* is *Gereed* of *Lopend*; *Ontwikkelversie* en *In review* vallen daar onder *In ontwikkeling*.
 
 ## In de chat
 
@@ -74,6 +74,7 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | TOPdesk | Kennisitems bevragen | Beschikbaar, optioneel |
 | Wet- en regelgeving | De geldende tekst van wetten en regelingen opzoeken | Beschikbaar, optioneel |
 | Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan | Beschikbaar, optioneel |
+| Lokale regelgeving | Verordeningen en beleidsregels van gemeenten, provincies en waterschappen opzoeken | Ontwikkelversie, optioneel |
 | CBS StatLine | Officiële cijfers opzoeken | Ontwikkelversie, optioneel |
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel |
 | Officiële bekendmakingen | Zoeken in onder meer Gemeenteblad en Staatscourant | Ontwikkelversie, optioneel |

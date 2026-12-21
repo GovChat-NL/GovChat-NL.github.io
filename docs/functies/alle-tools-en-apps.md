@@ -10,7 +10,7 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 20 december 2026; de huidige versie is 26.12.0.
+Deze pagina is bijgewerkt op 21 december 2026; de huidige versie is 26.12.0.
 
 ## Tools in de chat
 
@@ -33,6 +33,7 @@ Een tool is een hulpmiddel dat de assistent zelf inzet als een vraag daarom vraa
 | OpenBesluitvorming | Raads- en Statenstukken van gemeenten, provincies en waterschappen doorzoeken, en cijfers over die stukken opvragen | Beschikbaar | [Koppelingen](./koppelingen#openbesluitvorming) |
 | Wet- en regelgeving | De geldende tekst van een wet of regeling opzoeken, met link naar wetten.overheid.nl | Beschikbaar, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
 | Wettenindex | Artikelen vinden zonder te weten in welke wet ze staan, bijvoorbeeld *Binnen welke termijn moet iemand bezwaar maken?* | Beschikbaar, optioneel | [Koppelingen](./koppelingen#wet--en-regelgeving) |
+| Lokale regelgeving | De geldende tekst van een verordening of beleidsregel van een gemeente, provincie of waterschap opzoeken, met link naar lokaleregelgeving.overheid.nl | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#lokale-regelgeving) |
 | CBS StatLine | Officiële cijfers opzoeken en doorgeven aan een grafiek of Excel | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#cbs-statline) |
 | Officiële bekendmakingen | Zoeken in onder meer het Gemeenteblad en de Staatscourant | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#officiële-bekendmakingen) |
 | PDOK | Adressen en gebieden opzoeken | Ontwikkelversie, optioneel | [Koppelingen](./koppelingen#pdok) |
@@ -130,3 +131,4 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | Dashboard en maandrapport | Een eigen dashboard met 22 blokken in vier onderwerpen (algemeen, cybersecurity, gebruik en kosten), vier voorinstellingen en een standaardindeling voor iedereen. Het maandrapport zet gebruik, kosten, kwaliteit en beveiliging van één maand bij elkaar en sla je op als PDF | Ontwikkelversie |
 | Voorbeeldkaart bij gedeelde links | Een link naar de chat toont in Teams of mail een kaart met het logo, de naam en de kleur van de organisatie | Ontwikkelversie |
 | Configuratie controleren | Met `make controleer-config` vóór het starten zien welke waarden in `.env` ontbreken, nog op de voorbeeldwaarde staan of een ongeldig formaat hebben, zonder dat waarden worden getoond | Ontwikkelversie |
+| Demo zonder sleutels | Met `make demo` de chat binnen tien minuten op een laptop zien werken, met een nepmodel en zonder sleutels of modelaanbieder. Zie [Probeer het](../handleidingen/probeer-het) | Ontwikkelversie |
