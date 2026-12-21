@@ -85,6 +85,9 @@ De assistent kan bronnen van de organisatie en van de overheid raadplegen. Lees 
 | KNMI | Gemeten weer- en klimaatgegevens, ook als grafiek of Excel | Ontwikkelversie, optioneel |
 | Erfgoed | Rijksmonumenten en beschermde gezichten op een adres | Ontwikkelversie, optioneel |
 | TED | Europese aanbestedingen zoeken | Ontwikkelversie, optioneel |
+| Register van Overheidsorganisaties | Overheidsorganisaties en hun adressen opzoeken | Ontwikkelversie, optioneel |
+| Algoritmeregister | Geregistreerde algoritmes van overheden opzoeken | Ontwikkelversie, optioneel |
+| Voertuiggegevens (RDW) | Openbare gegevens bij een kenteken opzoeken | Ontwikkelversie, optioneel |
 
 ## Handleiding en rondleiding
 
@@ -124,6 +127,7 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Instellingen importeren | Instellingen van een andere server overnemen, met reservekopie | Beschikbaar |
 | Installeren op Kubernetes | GovChat-NL met een Helm-chart op een Kubernetes-cluster volgens de Haven-standaard installeren | Beschikbaar |
 | Waardering van antwoorden | Zien hoe gebruikers antwoorden waarderen, zonder gespreksinhoud | Beschikbaar |
+| Feedback voorstellen | De chat stelt een duim omlaag met toelichting voor als een antwoord niet goed ging; verzenden alleen na een klik | Ontwikkelversie |
 | Gebruik en kosten | Per maand gebruikers, gesprekken, gebruik per app en kosten per model, met CSV-export | Beschikbaar |
 | Monitoring | Meetgegevens voor de eigen monitoring (Prometheus) | Beschikbaar |
 | Gebruik en kwaliteit van apps | Taken, mislukte taken en duur per app, responstijd per model, uploads, en een budgetmeter | Ontwikkelversie |

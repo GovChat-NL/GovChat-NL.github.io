@@ -14,6 +14,8 @@ Alle verzoeken naar taalmodellen lopen via LiteLLM, een tussenlaag die veel aanb
 
 Gebruikers zien in de chat drie keuzes: **Luna**, **Terra** en **Sol** (zie [een model kiezen](./in-de-chat#een-model-kiezen)). De beheerder bepaalt in het beheerpaneel welk model achter elke naam zit. Je kunt dus bijvoorbeeld een snel en goedkoop model achter Luna zetten en een zwaarder model achter Sol.
 
+Weten gebruikers niet welk model bij hun vraag past, dan kan de beheerder de keuze **Auto** aanzetten. GovChat-NL kiest dan per vraag: een licht model voor een korte vraag, een zwaarder model voor schrijfwerk, lange teksten, bijlagen en analyses. Dat gaat met vaste regels op kenmerken van het gesprek, zoals de lengte en bepaalde woorden, en dus zonder extra taalmodel. Auto kiest alleen uit de modellen die de beheerder toestaat en staat standaard uit.
+
 De standaardinstellingen in de repository gaan uit van modellen via Azure OpenAI. Een ander model, ook een open model dat je zelf draait, sluit je aan via de configuratie van LiteLLM. Test zo'n model wel eerst met je eigen vragen, want niet elk model gaat even goed om met de hulpmiddelen van de assistent.
 
 ## Als een model niet reageert

@@ -90,7 +90,7 @@ Meer: [statuspagina.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/s
 
 ### Assistent en modellen
 
-De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, het uitwijkmodel voor als een model niet reageert of een limiet bereikt, de hulpmiddelen in de chat en welke workflows bewust uit blijven.
+De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol, en Auto die per vraag kiest), de masterprompt, de limieten voor afbeeldingen, het uitwijkmodel voor als een model niet reageert of een limiet bereikt, de hulpmiddelen in de chat en welke workflows bewust uit blijven.
 
 ![Het scherm Assistent en modellen in GovChat Admin](/img/beheer/orchestrator-editor.png)
 
@@ -99,6 +99,11 @@ De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de mast
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_DISPLAY_NAME` | leeg (ingebouwde standaard) |
 | GovChat Admin → Assistent en modellen | `GOVCHAT_MODEL_CHOICE_ENABLED` | `true` |
 | GovChat Admin → Assistent en modellen | `GOVCHAT_MODEL_DEFAULT` | `luna` |
+| GovChat Admin → Assistent en modellen | `GOVCHAT_MODEL_AUTO_ENABLED` | `false` |
+| GovChat Admin → Assistent en modellen | `GOVCHAT_MODEL_AUTO_DEFAULT` | `false` |
+| GovChat Admin → Assistent en modellen | `GOVCHAT_MODEL_AUTO_MODELS` | `luna,terra,sol` |
+| GovChat Admin → Assistent en modellen | `GOVCHAT_MODEL_AUTO_LABEL` | leeg (ingebouwde standaard) |
+| GovChat Admin → Assistent en modellen | `GOVCHAT_MODEL_AUTO_DESCRIPTION` | leeg (ingebouwde standaard) |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_MODEL_LUNA` | `gpt-5.4` |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_MODEL_TERRA` | `govchat-terra` |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_MODEL_SOL` | `govchat-sol` |
@@ -115,6 +120,9 @@ De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de mast
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_DIAGRAM` | `true` |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_WETTEN` | `false` |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_WETTEN_INDEX` | `false` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_OVERHEIDSORGANISATIES` | `false` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_ALGORITMEREGISTER` | `false` |
+| GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_RDW` | `false` |
 | GovChat Admin → Assistent en modellen | `N8N_DISABLED_WORKFLOWS` | leeg (ingebouwde standaard) |
 | GovChat Admin → Assistent en modellen | `N8N_ORCHESTRATOR_ENABLE_BEKENDMAKINGEN` | `false` |
 | GovChat Admin → Assistent en modellen | `N8N_BEKENDMAKINGEN_OWN_ORGANISATIONS` | leeg (ingebouwde standaard) |
@@ -165,7 +173,7 @@ De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de mast
 
 **Alleen in `.env`:** `KVK_API_KEY`, `RUIMTELIJKE_PLANNEN_API_KEY`, `KNMI_API_KEY`, `RECHTSPRAAK_API_BASE_URL`, `KVK_OPEN_DATA_BASE_URL`, `KVK_API_BASE_URL`, `RUIMTELIJKE_PLANNEN_API_BASE_URL`, `KNMI_EDR_BASE_URL`, `KNMI_EDR_COLLECTION`, `ERFGOED_API_BASE_URL`, `TED_API_BASE_URL`, `KOPPELINGEN_GEOCODER_URL`. Sleutels en bronadressen van de externe koppelingen zijn geheim of omgevingsspecifiek. Het paneel toont alleen of een sleutel is ingesteld en kan de verbinding testen.
 
-**Bewaard in** `orchestrator-config.json`, `private/orchestrator-name.json`, `private/orchestrator-models.json`, `private/orchestrator-prompt.json`, `private/n8n-disabled-workflows.json`, `private/document-ocr.json`, `private/model-fallbacks.json` in de datamap. **Terug naar `.env`:** Override verwijderen (modelkeuze en masterprompt), Naamoverride verwijderen (naam). **Werkt:** Vanaf het volgende verzoek; herlaad de chatpagina.
+**Bewaard in** `orchestrator-config.json`, `private/orchestrator-name.json`, `private/orchestrator-models.json`, `private/orchestrator-auto.json`, `private/orchestrator-prompt.json`, `private/n8n-disabled-workflows.json`, `private/document-ocr.json`, `private/model-fallbacks.json` in de datamap. **Terug naar `.env`:** Override verwijderen (modelkeuze en masterprompt), Naamoverride verwijderen (naam). **Werkt:** Vanaf het volgende verzoek; herlaad de chatpagina.
 
 Meer: [orchestrator-display-name.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-display-name.md), [orchestrator-model-choice.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md), [orchestrator-prompt-management.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-prompt-management.md), [orchestrator-utility-tools.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-utility-tools.md), [officiele-bekendmakingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/officiele-bekendmakingen.md), [lokale-regelgeving.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/lokale-regelgeving.md), [workflows-gericht-laden.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/workflows-gericht-laden.md), [tekstherkenning.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/tekstherkenning.md), [externe-koppelingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/externe-koppelingen.md), [rechtspraak.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/rechtspraak.md), [kvk-handelsregister.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/kvk-handelsregister.md), [ruimtelijke-plannen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/ruimtelijke-plannen.md), [knmi.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/knmi.md), [erfgoed.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/erfgoed.md), [ted-aanbestedingen.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/ted-aanbestedingen.md), [uitwijkmodel.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/uitwijkmodel.md).
 
@@ -496,12 +504,14 @@ Hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per week e
 | GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_INSIGHTS_ENABLED` | leeg (ingebouwde standaard) |
 | GovChat Admin → Waardering | `GOVCHAT_INSIGHTS_MIN_GROUP` | leeg (ingebouwde standaard) |
 | GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_INSIGHTS_WEEKS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_SUGGESTIONS_ENABLED` | leeg (ingebouwde standaard) |
+| GovChat Admin → Waardering | `GOVCHAT_FEEDBACK_SUGGESTIONS_MAX` | leeg (ingebouwde standaard) |
 
 **Alleen in `.env`:** `GOVCHAT_INSIGHTS_MONGO_URI`. Het adres bevat het wachtwoord van het leesaccount voor de gesprekkendatabase. Dat hoort niet in de datamap; de migratie 20261217-inzicht-leesaccount vult het.
 
 **Bewaard in** `private/insights-settings.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
 
-Meer: [inzicht-waardering.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-waardering.md).
+Meer: [inzicht-waardering.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-waardering.md), [feedbacksuggesties.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/feedbacksuggesties.md).
 
 ### Gebruik
 

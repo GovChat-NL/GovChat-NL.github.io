@@ -18,6 +18,8 @@ Gebruikers kiezen tussen drie modellen: **Luna** (snel en zuinig), **Terra** (ge
 
 ![De modelkiezer met Luna, Terra en Sol](/img/functies/modelkeuze.png)
 
+De beheerder kan daar een vierde keuze aan toevoegen: **Auto**. Dan kiest GovChat-NL per vraag zelf het model dat past, licht voor een korte vraag en zwaarder voor schrijfwerk of een analyse. Binnen een gesprek stapt Auto alleen over naar een zwaarder model, niet terug. Onder het antwoord staat welk model Auto koos. Zelf een model kiezen blijft mogelijk. Auto staat standaard uit.
+
 Welk model je kiest en waar je live vergelijkingen vindt: [modellen kiezen](./modellen-kiezen). Technische uitleg: [modelkeuze](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/orchestrator-model-choice.md).
 
 ## Grafieken en kerncijfers
@@ -131,6 +133,23 @@ In de ontwikkelversie staat bovenaan een gesprek de knop **Bewaar voor archief**
 De assistent kan in één bericht meerdere hulpmiddelen na elkaar gebruiken, waarbij de uitkomst van het ene de invoer is van het volgende. Een gebruiker vraagt bijvoorbeeld om cijfers uit een bron, een grafiek daarvan en een Word-document met de uitkomst. De beheerder stelt in hoeveel stappen de assistent per bericht mag zetten.
 
 Daarbij hoort een tweede verbetering, die in de ontwikkelversie zit: een hulpmiddel dat cijfers ophaalt, bewaart de volledige tabel tijdelijk op de server. De grafiek of de werkmap leest de cijfers daar rechtstreeks uit, zodat het taalmodel ze niet hoeft over te typen.
+
+## Feedback voorstellen als een antwoord niet goed ging
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+Een duim omlaag kost één klik, maar een toelichting schrijft bijna niemand. Soms blijkt uit het gesprek al dat een antwoord niet goed was: de gebruiker verbetert de assistent (*nee, ik bedoelde…*), stelt dezelfde vraag opnieuw of reageert geïrriteerd. Of de assistent zegt zelf dat hij het niet weet. Dan verschijnt onder dat antwoord een rustige kaart met een voorgestelde duim omlaag, een reden en een korte toelichting. De gebruiker kan de tekst aanpassen, verzenden of wegklikken.
+
+![Een voorgestelde feedback onder een antwoord dat niet aansloot](/img/functies/feedbacksuggestie.png)
+
+- Er wordt niets verzonden zonder klik op *Feedback verzenden*.
+- De herkenning gebruikt eenvoudige regels in de browser, zonder taalmodel. De voorgestelde toelichting bevat geen tekst uit het gesprek.
+- Hooguit één kaart per gesprek (instelbaar), en na wegklikken geen nieuwe.
+- De verzonden feedback is een gewone waardering en telt mee onder **Inzicht → Waardering** in het beheerpaneel.
+
+De beheerder zet het aan onderaan **Inzicht → Waardering** of met `GOVCHAT_FEEDBACK_SUGGESTIONS_ENABLED`.
+
+Technische uitleg: [feedback voorstellen](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/feedbacksuggesties.md).
 
 ## Wat de assistent bewust niet doet
 
