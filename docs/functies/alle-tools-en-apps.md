@@ -10,7 +10,7 @@ Deze pagina zet alles op een rij wat GovChat-NL kan: de hulpmiddelen die de assi
 
 De statussen betekenen hetzelfde als in het [overzicht van functies](./overzicht#wat-betekenen-de-statussen): **Beschikbaar** zit in de huidige versie, **Ontwikkelversie** komt met de volgende release, **In review** wordt nog nagekeken. *Optioneel* betekent dat de beheerder het eerst aanzet.
 
-Deze pagina is bijgewerkt op 20 december 2026; de huidige versie is 26.12.0.
+Deze pagina is bijgewerkt op 21 december 2026; de huidige versie is 26.12.0.
 
 ## Tools in de chat
 
