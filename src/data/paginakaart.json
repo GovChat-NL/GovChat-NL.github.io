@@ -530,6 +530,22 @@
         "scripts/demo.sh",
         "tests/e2e/demo.js"
       ]
+    },
+    {
+      "patroon": "static/img/home/beheer/*.png",
+      "versie": "dev",
+      "maken": "Kopieer docs/img/{dashboard,dashboard-wereldbol,dashboard-aanvallen,gebruik-apps,gebruik-hulpmiddelen}.png uit de hoofdrepository; die zijn gemaakt met verzonnen gegevens. beveiliging-kaart.png is docs/img/beveiliging-kaart.png, bijgesneden tot de kaart. Ze staan in de carrousel van het beheerpaneel op de homepage.",
+      "bronnen": [
+        "docs/img/dashboard.png",
+        "docs/img/dashboard-wereldbol.png",
+        "docs/img/dashboard-aanvallen.png",
+        "docs/img/beveiliging-kaart.png",
+        "docs/img/gebruik-apps.png",
+        "docs/img/gebruik-hulpmiddelen.png",
+        "services/admin-overlay/admin/views/mijn-dashboard.html",
+        "services/admin-overlay/admin/views/beveiliging.html",
+        "services/admin-overlay/admin/views/gebruik.html"
+      ]
     }
   ],
   "buiten_de_website": [

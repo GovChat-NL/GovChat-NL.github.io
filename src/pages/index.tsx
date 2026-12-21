@@ -1,4 +1,4 @@
-import type {ReactNode} from 'react';
+import {useState, type KeyboardEvent, type ReactNode} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
@@ -449,6 +449,273 @@ function ShowcaseSection() {
 }
 
 /* -----------------------------------------------------------------------
+   Het beheerpaneel — carrousel van schermen
+   ----------------------------------------------------------------------- */
+
+type AdminSlide = {
+  id: string;
+  label: string;
+  title: string;
+  description: string;
+  image: string;
+  alt: string;
+  link: string;
+  status: string;
+  fit?: 'cover' | 'contain';
+  dark?: boolean;
+};
+
+const adminSlides: AdminSlide[] = [
+  {
+    id: 'dashboard',
+    label: 'Dashboard',
+    title: 'Een dashboard dat je zelf samenstelt',
+    description:
+      'Kerncijfers over gebruik, kosten, fouten en beveiliging op één scherm, met wat aandacht vraagt bovenaan. Kies een voorinstelling of stel zelf de blokken samen.',
+    image: '/img/home/beheer/dashboard.png',
+    alt: 'Het dashboard met een tijdlijn, kerncijfers en punten die aandacht vragen (verzonnen gegevens)',
+    link: '/docs/functies/beheer#dashboard-en-maandrapport',
+    status: 'Ontwikkelversie',
+  },
+  {
+    id: 'wereldbol',
+    label: 'Wereldbol',
+    title: 'Zien waar verbindingen vandaan komen',
+    description:
+      'Een wereldbol met de plaatsen van aanmeldingen en bezoek, en lijnen naar Nederland. Alleen plaatsen, nooit adressen. De kaart is optioneel.',
+    image: '/img/home/beheer/dashboard-wereldbol.png',
+    alt: 'Een wereldbol met plaatsen van mislukte en gelukte aanmeldingen, in het donkere thema (verzonnen gegevens)',
+    link: '/docs/functies/beheer#dashboard-en-maandrapport',
+    status: 'Ontwikkelversie',
+    fit: 'contain',
+    dark: true,
+  },
+  {
+    id: 'aanvallen',
+    label: 'Mogelijke aanvallen',
+    title: 'Mogelijke aanvallen in gewone taal',
+    description:
+      'Het paneel herkent patronen zoals wachtwoorden raden of een onmogelijke reis, legt uit wat er aan de hand kan zijn en wat je kunt doen. Het blokkeert zelf niets; de beheerder beslist.',
+    image: '/img/home/beheer/dashboard-aanvallen.png',
+    alt: 'Het blok Mogelijke aanvallen met een ernstige melding en drie waarschuwingen (verzonnen gegevens)',
+    link: '/docs/beheer/beheerpaneel#beveiliging',
+    status: 'Ontwikkelversie',
+  },
+  {
+    id: 'kaart',
+    label: 'Kaart',
+    title: 'Aanmeldingen en bezoek op de kaart',
+    description:
+      'Op de pagina Beveiliging staat een kaart van Nederland, Europa of de wereld, met lagen voor mislukte en gelukte aanmeldingen. IP-adressen worden niet bewaard.',
+    image: '/img/home/beheer/beveiliging-kaart.png',
+    alt: 'Een wereldkaart met plaatsen van mislukte aanmeldingen op het beheerpaneel en in de chat (verzonnen gegevens)',
+    link: '/docs/beheer/beheerpaneel#beveiliging',
+    status: 'Ontwikkelversie',
+    fit: 'contain',
+  },
+  {
+    id: 'gebruik-apps',
+    label: 'Gebruik van apps',
+    title: 'Hoeveel de apps gebruikt worden',
+    description:
+      'Per app het aantal taken, hoeveel er mislukten en hoe lang een taak duurt. Alleen totalen: geen vragen, antwoorden of namen.',
+    image: '/img/home/beheer/gebruik-apps.png',
+    alt: 'Een tabel met taken, mislukte taken en duur per app (verzonnen gegevens)',
+    link: '/docs/beheer/beheerpaneel#gebruik',
+    status: 'Ontwikkelversie',
+    fit: 'contain',
+  },
+  {
+    id: 'gebruik-hulpmiddelen',
+    label: 'Hulpmiddelen',
+    title: 'Welke hulpmiddelen de assistent gebruikt',
+    description:
+      'Per hulpmiddel hoeveel aanroepen slaagden of mislukten, met de foutcodes. Zo zie je snel of een bron vaak niet bereikbaar is.',
+    image: '/img/home/beheer/gebruik-hulpmiddelen.png',
+    alt: 'Een tabel met aanroepen, geslaagd, mislukt en foutcodes per hulpmiddel (verzonnen gegevens)',
+    link: '/docs/beheer/beheerpaneel#gebruik',
+    status: 'Ontwikkelversie',
+    fit: 'contain',
+  },
+  {
+    id: 'inrichting',
+    label: 'Inrichting',
+    title: 'Zien wat nog op de standaard staat',
+    description:
+      'Het overzicht laat per onderdeel zien of het al is ingesteld, met een link naar de pagina waar je het regelt. Zo loop je voor de livegang na wat nog moet.',
+    image: '/img/beheer/dashboard.png',
+    alt: 'Het overzicht van het beheerpaneel met het blok Inrichting',
+    link: '/docs/functies/beheer#het-beheerpaneel',
+    status: 'Beschikbaar',
+  },
+  {
+    id: 'assistent',
+    label: 'Assistent en modellen',
+    title: 'De assistent en de modellen instellen',
+    description:
+      'Kies de naam van de assistent, welk taalmodel achter Luna, Terra en Sol zit, de vaste instructie en de limieten. Zonder op de server te werken.',
+    image: '/img/beheer/orchestrator-editor.png',
+    alt: 'De pagina Assistent en modellen met de naam in de chat en de modelkeuze',
+    link: '/docs/beheer/beheerpaneel#assistent-en-modellen',
+    status: 'Beschikbaar',
+  },
+  {
+    id: 'functionaliteiten',
+    label: 'Functionaliteiten',
+    title: 'Een functie aan of uit met één schakelaar',
+    description:
+      'Zet een app of hulpmiddel van de assistent in één keer helemaal aan of uit, en regel per app welke groepen hem mogen gebruiken.',
+    image: '/img/beheer/functionaliteiten.png',
+    alt: 'De pagina Functionaliteiten met een schakelaar per app en hulpmiddel',
+    link: '/docs/beheer/beheerpaneel#functionaliteiten',
+    status: 'Beschikbaar',
+  },
+];
+
+function AdminSection() {
+  const {ref, isInView} = useInView({threshold: 0.05});
+  const [active, setActive] = useState(0);
+  const slide = adminSlides[active];
+  const count = adminSlides.length;
+  const go = (index: number) => setActive((index + count) % count);
+  const focusTab = (index: number) => {
+    const next = (index + count) % count;
+    setActive(next);
+    document.getElementById(`beheer-tab-${adminSlides[next].id}`)?.focus();
+  };
+  const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+    if (event.key === 'ArrowRight') {
+      event.preventDefault();
+      focusTab(active + 1);
+    } else if (event.key === 'ArrowLeft') {
+      event.preventDefault();
+      focusTab(active - 1);
+    } else if (event.key === 'Home') {
+      event.preventDefault();
+      focusTab(0);
+    } else if (event.key === 'End') {
+      event.preventDefault();
+      focusTab(count - 1);
+    }
+  };
+  return (
+    <section className={styles.adminSection} ref={ref}>
+      <div className="container">
+        <div
+          className={clsx(
+            styles.whySectionHeader,
+            styles.fadeInUp,
+            isInView && styles.visible,
+          )}>
+          <Heading as="h2" className={styles.sectionTitle}>
+            Het beheerpaneel
+          </Heading>
+          <p className={clsx(styles.sectionSubtitle, styles.adminSubtitle)}>
+            Een functioneel beheerder stelt GovChat-NL in zonder op de server
+            te werken: de assistent, de apps, de teksten, de bronnen en wie wat
+            mag. Blader door de schermen.
+          </p>
+        </div>
+        <div
+          className={clsx(
+            styles.adminCarousel,
+            styles.fadeInUp,
+            isInView && styles.visible,
+          )}
+          style={{transitionDelay: '150ms'}}>
+          <div
+            className={styles.adminTabs}
+            role="tablist"
+            aria-label="Schermen van het beheerpaneel"
+            onKeyDown={onKeyDown}>
+            {adminSlides.map((item, index) => (
+              <button
+                key={item.id}
+                type="button"
+                role="tab"
+                id={`beheer-tab-${item.id}`}
+                aria-selected={index === active}
+                aria-controls="beheer-paneel"
+                tabIndex={index === active ? 0 : -1}
+                className={clsx(
+                  styles.adminTab,
+                  index === active && styles.adminTabActive,
+                )}
+                onClick={() => setActive(index)}>
+                {item.label}
+              </button>
+            ))}
+          </div>
+          <div
+            className={styles.adminPanel}
+            role="tabpanel"
+            id="beheer-paneel"
+            aria-labelledby={`beheer-tab-${slide.id}`}>
+            <div
+              className={clsx(
+                styles.adminFrame,
+                slide.dark && styles.adminFrameDark,
+              )}>
+              <div className={styles.adminFrameBar} aria-hidden="true">
+                <span />
+                <span />
+                <span />
+              </div>
+              <img
+                key={slide.id}
+                src={useBaseUrl(slide.image)}
+                alt={slide.alt}
+                className={clsx(
+                  styles.adminImage,
+                  slide.fit === 'contain' && styles.adminImageContain,
+                )}
+                loading="lazy"
+              />
+            </div>
+            <div className={styles.adminText}>
+              <span className={styles.showcaseStatus}>{slide.status}</span>
+              <Heading as="h3" className={styles.adminTitle}>
+                {slide.title}
+              </Heading>
+              <p className={styles.adminDescription}>{slide.description}</p>
+              <Link to={slide.link} className={styles.legoLink}>
+                Lees meer over dit scherm
+              </Link>
+              <div className={styles.adminNav}>
+                <button
+                  type="button"
+                  className={styles.adminNavButton}
+                  onClick={() => go(active - 1)}
+                  aria-label="Vorig scherm">
+                  ‹
+                </button>
+                <span className={styles.adminCount} aria-live="polite">
+                  {active + 1} van {count}
+                </span>
+                <button
+                  type="button"
+                  className={styles.adminNavButton}
+                  onClick={() => go(active + 1)}
+                  aria-label="Volgend scherm">
+                  ›
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p className={styles.showcaseMore}>
+          <Link to="/docs/functies/beheer">Alles over beheer</Link>
+          {' · '}
+          <Link to="/docs/beheer/beheerpaneel">
+            Het beheerpaneel, scherm voor scherm
+          </Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* -----------------------------------------------------------------------
    Section 5 — Het LEGO-concept
    ----------------------------------------------------------------------- */
 
@@ -542,6 +809,7 @@ export default function Home(): ReactNode {
       <main>
         <WhySection />
         <ShowcaseSection />
+        <AdminSection />
         <LegoConceptSection />
       </main>
     </Layout>
