@@ -2889,6 +2889,32 @@
       "onderdeel": "Overig"
     },
     {
+      "naam": "GOVCHAT_FEEDBACK_SUGGESTIONS_ENABLED",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Feedback voorstellen in de chat als een antwoord niet goed ging. Zie docs/feedbacksuggesties.md. false: de chat stelt geen feedback voor",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Waardering",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_FEEDBACK_SUGGESTIONS_MAX",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Feedback voorstellen in de chat als een antwoord niet goed ging. Zie docs/feedbacksuggesties.md. 1 (1 tot en met 5): hooguit zoveel voorstellen per gesprek",
+      "optioneel": false,
+      "groep": "",
+      "bestand": ".env.example",
+      "scherm": "Waardering",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Overig"
+    },
+    {
       "naam": "GOVCHAT_FUNCTIONALITEITEN",
       "standaard": "",
       "ingebouwd": "",
@@ -3446,6 +3472,71 @@
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Overig"
+    },
+    {
+      "naam": "GOVCHAT_MODEL_AUTO_DEFAULT",
+      "standaard": "false",
+      "ingebouwd": "",
+      "uitleg": "Auto in de modelkiezer: GovChat kiest per vraag het lichtste model dat past (standaard uit). AUTO_DEFAULT maakt Auto de standaardkeuze voor nieuwe gesprekken. AUTO_MODELS: de modellen waaruit Auto mag kiezen (luna, terra, sol, met komma's). GovChat Admin → Assistent en modellen → Auto gaat voor. Zie docs/orchestrator-model-choice.md.",
+      "optioneel": false,
+      "groep": "Logboeken en geheugen van de containers (docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen)",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Assistent"
+    },
+    {
+      "naam": "GOVCHAT_MODEL_AUTO_DESCRIPTION",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Auto in de modelkiezer: GovChat kiest per vraag het lichtste model dat past (standaard uit). AUTO_DEFAULT maakt Auto de standaardkeuze voor nieuwe gesprekken. AUTO_MODELS: de modellen waaruit Auto mag kiezen (luna, terra, sol, met komma's). GovChat Admin → Assistent en modellen → Auto gaat voor. Zie docs/orchestrator-model-choice.md.",
+      "optioneel": false,
+      "groep": "Logboeken en geheugen van de containers (docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen)",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Assistent"
+    },
+    {
+      "naam": "GOVCHAT_MODEL_AUTO_ENABLED",
+      "standaard": "false",
+      "ingebouwd": "",
+      "uitleg": "Auto in de modelkiezer: GovChat kiest per vraag het lichtste model dat past (standaard uit). AUTO_DEFAULT maakt Auto de standaardkeuze voor nieuwe gesprekken. AUTO_MODELS: de modellen waaruit Auto mag kiezen (luna, terra, sol, met komma's). GovChat Admin → Assistent en modellen → Auto gaat voor. Zie docs/orchestrator-model-choice.md.",
+      "optioneel": false,
+      "groep": "Logboeken en geheugen van de containers (docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen)",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Assistent"
+    },
+    {
+      "naam": "GOVCHAT_MODEL_AUTO_LABEL",
+      "standaard": "",
+      "ingebouwd": "",
+      "uitleg": "Auto in de modelkiezer: GovChat kiest per vraag het lichtste model dat past (standaard uit). AUTO_DEFAULT maakt Auto de standaardkeuze voor nieuwe gesprekken. AUTO_MODELS: de modellen waaruit Auto mag kiezen (luna, terra, sol, met komma's). GovChat Admin → Assistent en modellen → Auto gaat voor. Zie docs/orchestrator-model-choice.md.",
+      "optioneel": false,
+      "groep": "Logboeken en geheugen van de containers (docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen)",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Assistent"
+    },
+    {
+      "naam": "GOVCHAT_MODEL_AUTO_MODELS",
+      "standaard": "luna,terra,sol",
+      "ingebouwd": "",
+      "uitleg": "Auto in de modelkiezer: GovChat kiest per vraag het lichtste model dat past (standaard uit). AUTO_DEFAULT maakt Auto de standaardkeuze voor nieuwe gesprekken. AUTO_MODELS: de modellen waaruit Auto mag kiezen (luna, terra, sol, met komma's). GovChat Admin → Assistent en modellen → Auto gaat voor. Zie docs/orchestrator-model-choice.md.",
+      "optioneel": false,
+      "groep": "Logboeken en geheugen van de containers (docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen)",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Assistent"
     },
     {
       "naam": "GOVCHAT_MODEL_CHOICE_ENABLED",
@@ -6126,6 +6217,19 @@
       "onderdeel": "Assistent"
     },
     {
+      "naam": "N8N_ORCHESTRATOR_ENABLE_ALGORITMEREGISTER",
+      "standaard": "false",
+      "ingebouwd": "",
+      "uitleg": "Registraties zoeken in het Algoritmeregister van de overheid (zie docs/algoritmeregister.md). Openbare lees-API zonder sleutel; alleen de zoekterm en de filters gaan naar algoritmes.overheid.nl. Staat standaard uit. GovChat Admin → Orchestrator → Utility-tools gaat voor deze waarde.",
+      "optioneel": false,
+      "groep": "Logboeken en geheugen van de containers (docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen)",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Assistent"
+    },
+    {
       "naam": "N8N_ORCHESTRATOR_ENABLE_BEKENDMAKINGEN",
       "standaard": "false",
       "ingebouwd": "",
@@ -6295,6 +6399,19 @@
       "onderdeel": "Assistent"
     },
     {
+      "naam": "N8N_ORCHESTRATOR_ENABLE_OVERHEIDSORGANISATIES",
+      "standaard": "false",
+      "ingebouwd": "",
+      "uitleg": "Overheidsorganisaties opzoeken in het Register van Overheidsorganisaties (zie docs/overheidsorganisaties.md). Openbare bron zonder sleutel; alleen de zoekterm gaat naar zoekservice.overheid.nl en bij een filter op provincie de provinciecode naar api.pdok.nl. Staat standaard uit. GovChat Admin → Orchestrator → Utility-tools gaat voor deze waarde.",
+      "optioneel": false,
+      "groep": "Logboeken en geheugen van de containers (docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen)",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Assistent"
+    },
+    {
       "naam": "N8N_ORCHESTRATOR_ENABLE_PDOK",
       "standaard": "false",
       "ingebouwd": "",
@@ -6303,6 +6420,19 @@
       "groep": "Logboeken en geheugen van de containers (docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen)",
       "bestand": ".env.example",
       "scherm": "",
+      "geheim": false,
+      "alleenEnvReden": "",
+      "onderdeel": "Assistent"
+    },
+    {
+      "naam": "N8N_ORCHESTRATOR_ENABLE_RDW",
+      "standaard": "false",
+      "ingebouwd": "",
+      "uitleg": "Openbare voertuiggegevens bij een kenteken opzoeken bij RDW Open Data (zie docs/rdw-voertuiggegevens.md). Geen sleutel nodig; alleen het kenteken gaat naar opendata.rdw.nl. Staat standaard uit. GovChat Admin → Orchestrator → Utility-tools gaat voor deze waarde.",
+      "optioneel": false,
+      "groep": "Logboeken en geheugen van de containers (docs/deployment-configuration.md#gezondheid-logboeken-en-geheugen)",
+      "bestand": ".env.example",
+      "scherm": "Assistent en modellen",
       "geheim": false,
       "alleenEnvReden": "",
       "onderdeel": "Assistent"
@@ -9071,7 +9201,7 @@
         "pagina": "orchestrator-editor",
         "naam": "Assistent en modellen",
         "groep": "Assistent",
-        "wat": "De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol), de masterprompt, de limieten voor afbeeldingen, het uitwijkmodel voor als een model niet reageert of een limiet bereikt, de hulpmiddelen in de chat en welke workflows bewust uit blijven.",
+        "wat": "De naam van de assistent in de chat, de modelkeuze (Luna, Terra en Sol, en Auto die per vraag kiest), de masterprompt, de limieten voor afbeeldingen, het uitwijkmodel voor als een model niet reageert of een limiet bereikt, de hulpmiddelen in de chat en welke workflows bewust uit blijven.",
         "documenten": [
           "docs/orchestrator-display-name.md",
           "docs/orchestrator-model-choice.md",
@@ -9094,6 +9224,7 @@
           "orchestrator-config.json",
           "private/orchestrator-name.json",
           "private/orchestrator-models.json",
+          "private/orchestrator-auto.json",
           "private/orchestrator-prompt.json",
           "private/n8n-disabled-workflows.json",
           "private/document-ocr.json",
@@ -9103,6 +9234,11 @@
           "N8N_ORCHESTRATOR_DISPLAY_NAME",
           "GOVCHAT_MODEL_CHOICE_ENABLED",
           "GOVCHAT_MODEL_DEFAULT",
+          "GOVCHAT_MODEL_AUTO_ENABLED",
+          "GOVCHAT_MODEL_AUTO_DEFAULT",
+          "GOVCHAT_MODEL_AUTO_MODELS",
+          "GOVCHAT_MODEL_AUTO_LABEL",
+          "GOVCHAT_MODEL_AUTO_DESCRIPTION",
           "N8N_ORCHESTRATOR_MODEL_LUNA",
           "N8N_ORCHESTRATOR_MODEL_TERRA",
           "N8N_ORCHESTRATOR_MODEL_SOL",
@@ -9119,6 +9255,9 @@
           "N8N_ORCHESTRATOR_ENABLE_DIAGRAM",
           "N8N_ORCHESTRATOR_ENABLE_WETTEN",
           "N8N_ORCHESTRATOR_ENABLE_WETTEN_INDEX",
+          "N8N_ORCHESTRATOR_ENABLE_OVERHEIDSORGANISATIES",
+          "N8N_ORCHESTRATOR_ENABLE_ALGORITMEREGISTER",
+          "N8N_ORCHESTRATOR_ENABLE_RDW",
           "N8N_DISABLED_WORKFLOWS",
           "N8N_ORCHESTRATOR_ENABLE_BEKENDMAKINGEN",
           "N8N_BEKENDMAKINGEN_OWN_ORGANISATIONS",
@@ -9646,7 +9785,8 @@
         "groep": "Inzicht",
         "wat": "Hoe vaak gebruikers een antwoord met duim omhoog of omlaag waarderen, per week en per model, app en hulpmiddel, met een markering bij elke wijziging aan de assistent. Alleen tellingen, zonder gespreksinhoud.",
         "documenten": [
-          "docs/inzicht-waardering.md"
+          "docs/inzicht-waardering.md",
+          "docs/feedbacksuggesties.md"
         ],
         "bestanden": [
           "private/insights-settings.json"
@@ -9654,7 +9794,9 @@
         "omgevingsvariabelen": [
           "GOVCHAT_FEEDBACK_INSIGHTS_ENABLED",
           "GOVCHAT_INSIGHTS_MIN_GROUP",
-          "GOVCHAT_FEEDBACK_INSIGHTS_WEEKS"
+          "GOVCHAT_FEEDBACK_INSIGHTS_WEEKS",
+          "GOVCHAT_FEEDBACK_SUGGESTIONS_ENABLED",
+          "GOVCHAT_FEEDBACK_SUGGESTIONS_MAX"
         ],
         "alleenEnv": [
           {
