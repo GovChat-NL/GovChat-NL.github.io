@@ -49,8 +49,8 @@ Elke pagina heeft dezelfde zijbalk:
 | Kennis en bronnen | Beleidskompas | Stappen, documenten, versies en publicatie |
 | Toepassingen | Functionaliteiten | Een app of hulpmiddel met één schakelaar helemaal aan of uit |
 | Toepassingen | Transcriptie, Vertaler, Anonimiseren, Alt-teksten, Office-documenten | De instellingen per app, zoals bewaartermijnen, talen en sjablonen |
-| Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel. In de ontwikkelversie ook de kwaliteit van apps, de responstijd per model en een budgetmeter |
-| Inzicht | Foutmeldingen | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft |
+| Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel. In de ontwikkelversie ook de kwaliteit van apps, de responstijd per model, een budgetmeter en hoeveel aanroepen van de hulpmiddelen van de assistent slaagden of mislukten, met de foutcodes |
+| Inzicht | Foutmeldingen | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft. In de ontwikkelversie ook hoe vaak elke soort fout voorkwam, per foutcode en onderdeel |
 | Toegang en controle | Toegang tot apps | Per app welke groepen of gebruikers hem mogen gebruiken |
 | Toegang en controle | Beheerders en rollen | Welke groepen welke beheerrol krijgen |
 | Toegang en controle | AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen |
@@ -58,7 +58,7 @@ Elke pagina heeft dezelfde zijbalk:
 | Toegang en controle | Wijzigingslogboek | Aanmeldingen en elke wijziging in het paneel |
 | Toegang en controle | Beveiliging (ontwikkelversie) | Mislukte aanmeldingen, actieve sessies, een controle van de instellingen en toegestane netwerken |
 | Toegang en controle | Signalering (ontwikkelversie) | Meldingen per mail of webhook, het logboek naar een SIEM en de leeftijd van sleutels |
-| Toegang en controle | Dashboard en maandrapport (ontwikkelversie) | Een eigen dashboard met blokken over beveiliging, gebruik en kosten, vier voorinstellingen, en een maandrapport dat je als PDF opslaat |
+| Toegang en controle | Dashboard en maandrapport (ontwikkelversie) | Een eigen dashboard met blokken over beveiliging, gebruik en kosten, mogelijke aanvallen en een wereldbol van verbindingen, vier voorinstellingen, en een maandrapport dat je als PDF opslaat |
 
 Het paneel is alleen bereikbaar voor beheerders en staat los van de chat. Een beheerder meldt zich aan met één beheerderswachtwoord, of met het eigen account van de organisatie, met vier rollen: volledig beheer, teksten en mededelingen, apps en toegang, en alleen lezen. Een beheerder ziet dan alleen de pagina's die bij zijn rol horen.
 
@@ -66,7 +66,11 @@ Het paneel is alleen bereikbaar voor beheerders en staat los van de chat. Een be
 
 *Status: Ontwikkelversie.*
 
-Naast het overzicht heeft elke beheerder een eigen **dashboard**. Je kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik of Kosten) of stelt zelf samen welke blokken je ziet, in welke volgorde en hoe groot. Een indeling kun je opslaan als standaard voor iedereen, en desgewenst vastzetten. Het dashboard gebruikt de cijfers die het paneel al heeft; er komen geen nieuwe gegevens bij.
+Naast het overzicht heeft elke beheerder een eigen **dashboard**. Je kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik of Kosten) of stelt zelf samen welke blokken je ziet, in welke volgorde en hoe groot. Een indeling kun je opslaan als standaard voor iedereen, en desgewenst vastzetten. Er zijn ook blokken voor fouten per soort en voor de geslaagde en mislukte aanroepen van de hulpmiddelen van de assistent. Het dashboard gebruikt de cijfers die het paneel al heeft; het telt alleen aantallen en foutcodes, nooit vragen of antwoorden.
+
+Het dashboard heeft een licht en een donker thema en een stand om het schermvullend te presenteren. Met de periodekiezer kies je snel *Vandaag*, *Laatste 7 dagen*, *Vorige maand* of een eigen periode, en op de tijdlijn sleep je een periode bij elkaar. De blokken vergelijken die periode met de periode ervoor.
+
+Het blok **Mogelijke aanvallen** herkent patronen zoals wachtwoord raden, een geslaagde aanmelding na raden, wachtwoorden proberen vanaf veel adressen, een onmogelijke reis en pieken in mislukte aanmeldingen. Bij elke vondst staat waarom het paneel hem herkent en wat je kunt doen. Het paneel blokkeert zelf niets, en het zegt eerlijk wat het niet kan zien, zoals verkeer via een VPN. Een **wereldbol** toont uit welke plaatsen verbindingen en mislukte pogingen komen: alleen plaatsen, nooit adressen.
 
 ![Het dashboard met de voorinstelling Overzicht (verzonnen gegevens)](/img/beheer/mijn-dashboard.png)
 
