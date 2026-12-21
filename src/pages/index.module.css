@@ -590,3 +590,173 @@
   color: #e3ebf7;
   background: #24365a;
 }
+
+/* -----------------------------------------------------------------------
+   Het beheerpaneel — carrousel
+   ----------------------------------------------------------------------- */
+
+.adminSection {
+  padding: 5rem 0;
+  background: var(--ifm-color-emphasis-100);
+}
+
+.adminSubtitle {
+  max-width: 680px;
+}
+
+.adminCarousel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.adminTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.adminTab {
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.adminTab:hover {
+  border-color: var(--ifm-color-primary);
+}
+
+.adminTab:focus-visible,
+.adminNavButton:focus-visible {
+  outline: 3px solid var(--ifm-color-primary-lighter);
+  outline-offset: 2px;
+}
+
+.adminTabActive {
+  background: var(--ifm-color-primary);
+  border-color: var(--ifm-color-primary);
+  color: #fff;
+}
+
+.adminPanel {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.adminFrame {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-color);
+  box-shadow: 0 12px 40px rgba(21, 66, 115, 0.14);
+}
+
+.adminFrameBar {
+  display: flex;
+  gap: 6px;
+  padding: 10px 12px;
+  background: var(--ifm-color-emphasis-200);
+}
+
+.adminFrameBar span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--ifm-color-emphasis-400);
+}
+
+.adminImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.adminText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.adminTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0;
+}
+
+.adminDescription {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--ifm-color-emphasis-700);
+  margin: 0;
+}
+
+.adminNav {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.adminNavButton {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  background: var(--ifm-background-color);
+  color: var(--ifm-font-color-base);
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.adminNavButton:hover {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+}
+
+.adminCount {
+  font-size: 0.9rem;
+  color: var(--ifm-color-emphasis-700);
+  min-width: 4.5rem;
+  text-align: center;
+}
+
+@media (max-width: 996px) {
+  .adminSection {
+    padding: 3.5rem 0;
+  }
+
+  .adminPanel {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adminTab {
+    transition: none;
+  }
+}
+
+.adminFrameDark {
+  background: #0f172a;
+}
+
+.adminImageContain {
+  object-fit: contain;
+  object-position: center;
+}
