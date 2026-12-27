@@ -46,7 +46,7 @@ Meer: [beheerpaneel.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/b
 
 ### Dashboard
 
-Een eigen dashboard met blokken over beveiliging, gebruik en kosten. Elke beheerder kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik, Kosten) of stelt zelf blokken, volgorde en grootte samen. Een beheerder kan een indeling opslaan als standaard voor iedereen en die vastzetten. Vanaf hier open je ook het maandrapport, dat je als PDF opslaat.
+Een eigen dashboard met blokken over beveiliging, gebruik en kosten, in een licht of donker thema, met een periodekiezer, een tijdlijn, een wereldbol van verbindingen en mogelijke aanvallen met uitleg en advies. Elke beheerder kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik, Kosten) of stelt zelf blokken, volgorde en grootte samen. Een beheerder kan een indeling opslaan als standaard voor iedereen en die vastzetten. Vanaf hier open je ook het maandrapport, dat je als PDF opslaat.
 
 ![Het scherm Dashboard in GovChat Admin](/img/beheer/mijn-dashboard.png)
 
@@ -403,6 +403,35 @@ Talen, standaardtaal en -toon, woorden die niet vertaald worden, limieten en bew
 
 Meer: [vertaler.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/vertaler.md).
 
+### Vergelijken
+
+De app aanzetten, de koppen van de was-wordt-tabel, de toelichting door AI, limieten en bewaartermijn.
+
+![Het scherm Vergelijken in GovChat Admin](/img/beheer/vergelijken-editor.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_ENABLED` | leeg, ingebouwd: `false` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_ORCHESTRATOR_HINT` | leeg, ingebouwd: `true` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_LABEL_OLD` | leeg, ingebouwd: `Was` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_LABEL_NEW` | leeg, ingebouwd: `Wordt` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_AI_ENABLED` | leeg, ingebouwd: `true` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_AI_DEFAULT` | leeg, ingebouwd: `false` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_MODEL` | leeg, ingebouwd: `govchat-default` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_MAX_EXPLAIN_ROWS` | leeg, ingebouwd: `200` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_CONCURRENCY` | leeg, ingebouwd: `2` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_TIMEOUT_MS` | leeg, ingebouwd: `120000` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_MAX_CHARS` | leeg, ingebouwd: `200000` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_MAX_UPLOAD_BYTES` | leeg, ingebouwd: `10485760` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_RETENTION_DAYS` | leeg, ingebouwd: `30` |
+| GovChat Admin → Vergelijken | `VERGELIJKEN_HISTORY_LIMIT` | leeg, ingebouwd: `25` |
+
+**Alleen in `.env`:** `VERGELIJKEN_LITELLM_URL`, `VERGELIJKEN_LITELLM_API_KEY`, `VERGELIJKEN_EXTRACTOR_URL`. Adressen en sleutels staan nooit in het paneel.
+
+**Bewaard in** `private/vergelijken-settings.json` in de datamap. **Terug naar `.env`:** Alles terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
+
+Meer: [vergelijken.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/vergelijken.md).
+
 ### Anonimiseren
 
 De app aanzetten, persoonsgegevens verbergen in de chat, welke gegevens worden voorgesteld om te lakken, tekstherkenning, de vorm van de gelakte PDF en de bewaartermijn.
@@ -530,7 +559,7 @@ Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per a
 
 **Alleen in `.env`:** `GOVCHAT_INSIGHTS_MONGO_URI`, `GOVCHAT_USAGE_LITELLM_KEY`. Het adres van de gesprekkendatabase en de leessleutel voor LiteLLM zijn geheimen; die horen niet in de datamap. De migraties 20261217-inzicht-leesaccount en 20261218-gebruik-kostensleutel vullen ze.
 
-**Bewaard in** `private/insights-settings.json`, `private/app-usage.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
+**Bewaard in** `private/insights-settings.json`, `private/app-usage.json`, `private/tool-calls.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
 
 Meer: [inzicht-gebruik.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-gebruik.md).
 

@@ -60,6 +60,7 @@ Een app is een eigen pagina naast de chat, voor één taak. Lees meer op [Apps](
 | [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen | Beschikbaar |
 | [Anonimiseren](../apps/anonimiseren) | Een PDF, Word-document, e-mail of scan lakken, bijvoorbeeld voor een Woo-verzoek | Beschikbaar, optioneel |
 | [Alt-teksten](../apps/alt-teksten) | Alt-teksten bij afbeeldingen, een Word-document of een PDF laten voorstellen en beoordelen | Beschikbaar, optioneel |
+| [Vergelijken](../apps/vergelijken) | Twee versies van een verordening, beleidsnota of contract vergelijken in een was-wordt-tabel | Beschikbaar in de ontwikkelversie, optioneel |
 | [Beleidskompas](../apps/beleidskompas) | Stap voor stap een beleidsafweging maken | Beschikbaar; stap 1 is uitgewerkt, de andere stappen zijn in ontwikkeling |
 | Afbeeldingen maken | Een illustratie laten maken | Beschikbaar, optioneel |
 
