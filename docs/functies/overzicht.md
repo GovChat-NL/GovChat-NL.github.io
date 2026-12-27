@@ -131,6 +131,7 @@ Beheerders stellen GovChat-NL in via omgevingsvariabelen en via het beheerpaneel
 | Gebruik en kosten | Per maand gebruikers, gesprekken, gebruik per app en kosten per model, met CSV-export | Beschikbaar |
 | Monitoring | Meetgegevens voor de eigen monitoring (Prometheus) | Beschikbaar |
 | Gebruik en kwaliteit van apps | Taken, mislukte taken en duur per app, responstijd per model, uploads, en een budgetmeter | Ontwikkelversie |
+| Limieten per gebruiker en groep | Een maximum aantal vragen en afbeeldingen per dag en per maand, per gebruiker, per groep en per model | Ontwikkelversie |
 | Beveiliging | Mislukte aanmeldingen, actieve sessies, een controle van de beveiligingsinstellingen en toegestane netwerken voor het beheerpaneel | Ontwikkelversie |
 | Signalering | Meldingen per mail of webhook bij bijvoorbeeld veel mislukte aanmeldingen of een kostenpiek, het logboek naar een SIEM, en de leeftijd van sleutels | Ontwikkelversie |
 | Dashboard en maandrapport | Kies zelf welke cijfers over beveiliging, gebruik en kosten je ziet, en bewaar of deel een maandoverzicht als PDF | Ontwikkelversie |

@@ -46,7 +46,7 @@ Meer: [beheerpaneel.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/b
 
 ### Dashboard
 
-Een eigen dashboard met blokken over beveiliging, gebruik en kosten. Elke beheerder kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik, Kosten) of stelt zelf blokken, volgorde en grootte samen. Een beheerder kan een indeling opslaan als standaard voor iedereen en die vastzetten. Vanaf hier open je ook het maandrapport, dat je als PDF opslaat.
+Een eigen dashboard met blokken over beveiliging, gebruik en kosten, in een licht of donker thema, met een periodekiezer, een tijdlijn, een wereldbol van verbindingen en mogelijke aanvallen met uitleg en advies. Elke beheerder kiest een voorinstelling (Overzicht, Cybersecurity, Gebruik, Kosten) of stelt zelf blokken, volgorde en grootte samen. Een beheerder kan een indeling opslaan als standaard voor iedereen en die vastzetten. Vanaf hier open je ook het maandrapport, dat je als PDF opslaat.
 
 ![Het scherm Dashboard in GovChat Admin](/img/beheer/mijn-dashboard.png)
 
@@ -530,7 +530,7 @@ Per maand het aantal actieve gebruikers, gesprekken en vragen, het gebruik per a
 
 **Alleen in `.env`:** `GOVCHAT_INSIGHTS_MONGO_URI`, `GOVCHAT_USAGE_LITELLM_KEY`. Het adres van de gesprekkendatabase en de leessleutel voor LiteLLM zijn geheimen; die horen niet in de datamap. De migraties 20261217-inzicht-leesaccount en 20261218-gebruik-kostensleutel vullen ze.
 
-**Bewaard in** `private/insights-settings.json`, `private/app-usage.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
+**Bewaard in** `private/insights-settings.json`, `private/app-usage.json`, `private/tool-calls.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
 
 Meer: [inzicht-gebruik.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/inzicht-gebruik.md).
 
@@ -616,6 +616,29 @@ Per app welke groepen of losse gebruikers hem mogen gebruiken.
 **Bewaard in** `private/app-access.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
 
 Meer: [toegang-tot-apps.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/toegang-tot-apps.md).
+
+### Limieten
+
+Hoeveel vragen en afbeeldingen een gebruiker per dag en per maand mag gebruiken, ook per model: als standaard voor iedereen, per groep of rol uit het inlogtoken (per persoon en voor de groep samen) en als uitzondering per e-mailadres. De pagina toont het gebruik van deze maand per groep, zonder personen.
+
+![Het scherm Limieten in GovChat Admin](/img/beheer/limieten.png)
+
+| Via het beheerpaneel | Via code (omgevingsvariabele) | Standaard in `.env.example` |
+| --- | --- | --- |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_ENABLED` | leeg, ingebouwd: `false` |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_USER_DAILY` | leeg (ingebouwde standaard) |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_USER_MONTHLY` | leeg (ingebouwde standaard) |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_IMAGES_DAILY` | leeg (ingebouwde standaard) |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_IMAGES_MONTHLY` | leeg (ingebouwde standaard) |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_MODELS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_GROUPS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_USERS` | leeg (ingebouwde standaard) |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_WARN_PERCENT` | leeg, ingebouwd: `80` |
+| GovChat Admin → Limieten | `GOVCHAT_LIMITS_MESSAGE` | leeg (ingebouwde standaard) |
+
+**Bewaard in** `private/usage-limits.json`, `private/usage-limit-counters.json` in de datamap. **Terug naar `.env`:** Terug naar de serverinstellingen. **Werkt:** Direct na opslaan.
+
+Meer: [limieten.md](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/limieten.md).
 
 ### Beheerders en rollen
 

@@ -129,6 +129,7 @@
         "docs/wijzigingslogboek.md",
         "docs/inzicht-*.md",
         "docs/instellingen-vergelijken.md",
+        "docs/limieten.md",
         "docs/beheerders-en-rollen.md",
         "services/admin-overlay/admin/views/**",
         "docs/archief.md",
