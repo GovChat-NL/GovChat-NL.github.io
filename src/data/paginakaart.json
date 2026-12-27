@@ -63,6 +63,7 @@
         "docs/referentiecodes.md",
         "docs/speech-to-text-language.md",
         "docs/feedbacksuggesties.md",
+        "docs/feedback-en-ideeen.md",
         "overlay/src/shared/chart*.js",
         "overlay/src/shared/diagram*.js",
         "overlay/src/shared/feedback*.js",
@@ -453,6 +454,15 @@
       "bronnen": [
         "overlay/src/apps/start/**",
         "overlay/src/shared/tour*.js"
+      ]
+    },
+    {
+      "patroon": "static/img/functies/feedback-en-ideeen.png",
+      "versie": "dev",
+      "maken": "De browsercontrole van Feedback en ideeën in de hoofdrepository: node tests/overlay/feedback-form-browser.cjs --shots <map>, met verzonnen teksten; neem 2-formulier.png.",
+      "bronnen": [
+        "overlay/src/shared/feedback-form.js",
+        "overlay/src/shared/feedback-form.css"
       ]
     },
     {

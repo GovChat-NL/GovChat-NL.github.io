@@ -134,6 +134,23 @@ De assistent kan in één bericht meerdere hulpmiddelen na elkaar gebruiken, waa
 
 Daarbij hoort een tweede verbetering, die in de ontwikkelversie zit: een hulpmiddel dat cijfers ophaalt, bewaart de volledige tabel tijdelijk op de server. De grafiek of de werkmap leest de cijfers daar rechtstreeks uit, zodat het taalmodel ze niet hoeft over te typen.
 
+## Feedback en ideeën
+
+*Status: Ontwikkelversie. Staat standaard uit.*
+
+Met een duim omhoog of omlaag zegt een gebruiker iets over één antwoord. Wat hij mist, wat niet werkt of welke app zijn werk makkelijker zou maken, past daar niet in. Met **Feedback en ideeën** stuurt hij dat in een kort formulier naar de beheerders. Het formulier opent met een knop in de kopregel van de chat, of met de regel *Mis je een app? Deel je idee* in het appmenu.
+
+![Het formulier Feedback en ideeën in de chat](/img/functies/feedback-en-ideeen.png)
+
+- De gebruiker kiest een soort: een idee voor een app of functie, er werkt iets niet goed, een compliment of iets anders.
+- Naam en e-mailadres gaan alleen mee als de gebruiker aanvinkt dat beheerders contact mogen opnemen. Het gesprek wordt niet meegestuurd.
+- Beheerders lezen de berichten onder **Inzicht → Feedback en ideeën**, zetten er een status en een notitie bij en downloaden de lijst als CSV.
+- Berichten verlopen na een instelbare bewaartermijn en tellen mee bij AVG-verzoeken. Ze gaan niet naar een taalmodel.
+
+De beheerder zet het aan onderaan **Inzicht → Feedback en ideeën** of met `GOVCHAT_FEEDBACK_FORM_ENABLED`.
+
+Technische uitleg: [feedback en ideeën](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/feedback-en-ideeen.md).
+
 ## Feedback voorstellen als een antwoord niet goed ging
 
 *Status: Ontwikkelversie. Staat standaard uit.*
