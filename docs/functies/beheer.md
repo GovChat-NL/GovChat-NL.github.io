@@ -48,7 +48,7 @@ Elke pagina heeft dezelfde zijbalk:
 | Kennis en bronnen | Ingesthistorie | Wat er 's nachts aan bronnen is verwerkt |
 | Kennis en bronnen | Beleidskompas | Stappen, documenten, versies en publicatie |
 | Toepassingen | Functionaliteiten | Een app of hulpmiddel met één schakelaar helemaal aan of uit |
-| Toepassingen | Transcriptie, Vertaler, Anonimiseren, Alt-teksten, Office-documenten | De instellingen per app, zoals bewaartermijnen, talen en sjablonen |
+| Toepassingen | Transcriptie, Vertaler, Anonimiseren, Alt-teksten, Vergelijken, Office-documenten | De instellingen per app, zoals bewaartermijnen, talen en sjablonen |
 | Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel. In de ontwikkelversie ook de kwaliteit van apps, de responstijd per model, een budgetmeter en hoeveel aanroepen van de hulpmiddelen van de assistent slaagden of mislukten, met de foutcodes |
 | Inzicht | Foutmeldingen | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft. In de ontwikkelversie ook hoe vaak elke soort fout voorkwam, per foutcode en onderdeel |
 | Toegang en controle | Toegang tot apps | Per app welke groepen of gebruikers hem mogen gebruiken |
@@ -136,6 +136,7 @@ Elke app bewaart het werk standaard alleen voor de gebruiker zelf, en verwijdert
 | Vertaler | 30 dagen, hooguit 50 vertalingen per gebruiker |
 | Anonimiseren | 14 dagen |
 | Alt-teksten | 7 dagen |
+| Vergelijken | 30 dagen |
 
 In de ontwikkelversie stelt de beheerder ook de termijnen van de chat zelf in, onder **Archief en bewaartermijnen**: gesprekken (standaard 30 dagen), uploads (30 dagen), opgeslagen prompts (2 jaar) en gemaakte afbeeldingen (30 dagen). Een waarde in het paneel gaat voor de waarde in `.env`.
 

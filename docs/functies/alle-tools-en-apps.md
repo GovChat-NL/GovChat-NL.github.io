@@ -92,6 +92,7 @@ Een app heeft een eigen scherm voor één taak en opent via het [appmenu](./zo-z
 | [Vertaler](../apps/vertaler) | Een tekst of document vertalen, met controle op getallen en vaste woorden | Beschikbaar |
 | [Anonimiseren](../apps/anonimiseren) | Een PDF, Word-document, e-mail of scan lakken voor openbaarmaking, bijvoorbeeld bij een Woo-verzoek | Beschikbaar, optioneel |
 | [Alt-teksten](../apps/alt-teksten) | Alt-teksten laten voorstellen bij afbeeldingen, een Word-document of een PDF, en ze na beoordeling terugzetten | Beschikbaar, optioneel |
+| [Vergelijken](../apps/vergelijken) | Twee versies van een document naast elkaar, met een was-wordt-tabel om te kopiëren of als Word-bestand te downloaden | Beschikbaar in de ontwikkelversie, optioneel |
 | [Versimpelaar voor agents](../apps/versimpelaar#de-versimpelaar-in-andere-chats-en-agents) | De Versimpelaar gebruiken vanuit agents en andere chatprogramma's via MCP | Beschikbaar, optioneel |
 
 ## Rondom de chat en de apps
