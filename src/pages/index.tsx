@@ -449,6 +449,179 @@ function ShowcaseSection() {
 }
 
 /* -----------------------------------------------------------------------
+   Bronnen die de assistent raadpleegt
+   ----------------------------------------------------------------------- */
+
+type SourceItem = {
+  name: string;
+  what: string;
+  question: string;
+  anchor: string;
+};
+
+const sources: SourceItem[] = [
+  {
+    name: 'Kennisbank',
+    what: 'Documenten van de eigen organisatie',
+    question: 'Wat staat er in ons woonbeleid over starterswoningen?',
+    anchor: 'kennisbank',
+  },
+  {
+    name: 'TOPdesk',
+    what: 'Kennisitems van de servicedesk',
+    question: 'Hoe meld ik een kapotte laptop?',
+    anchor: 'topdesk',
+  },
+  {
+    name: 'OpenBesluitvorming',
+    what: 'Raads- en Statenstukken',
+    question: 'Welke moties over woningbouw zijn er in 2025 ingediend?',
+    anchor: 'openbesluitvorming',
+  },
+  {
+    name: 'Wet- en regelgeving',
+    what: 'Geldende wetten en regelingen',
+    question: 'Wat zegt artikel 5.1 van de Woo?',
+    anchor: 'wet--en-regelgeving',
+  },
+  {
+    name: 'Lokale regelgeving',
+    what: 'Verordeningen en beleidsregels',
+    question: 'Wat zegt onze subsidieverordening over voorschotten?',
+    anchor: 'lokale-regelgeving',
+  },
+  {
+    name: 'CBS StatLine',
+    what: 'Officiële cijfers van het CBS',
+    question: 'Hoeveel inwoners hadden Maastricht en Venlo in de laatste vijf jaar?',
+    anchor: 'cbs-statline',
+  },
+  {
+    name: 'PDOK',
+    what: 'Adressen, wijken en percelen',
+    question: 'In welke wijk en buurt ligt Limburglaan 10 in Maastricht?',
+    anchor: 'pdok',
+  },
+  {
+    name: 'Officiële bekendmakingen',
+    what: 'Besluiten, vergunningen en Kamerstukken',
+    question: 'Welke omgevingsvergunningen rond het Vrijthof zijn dit jaar bekendgemaakt?',
+    anchor: 'officiële-bekendmakingen',
+  },
+  {
+    name: 'Omgevingsloket (DSO)',
+    what: 'Omgevingsvisies en omgevingsplannen',
+    question: 'Welke omgevingsdocumenten gelden op Limburglaan 10 in Maastricht?',
+    anchor: 'omgevingsloket-dso',
+  },
+  {
+    name: 'Rechtspraak',
+    what: 'Uitspraken van de hoogste bestuursrechters',
+    question: 'Hoe oordeelde de Raad van State over windturbines?',
+    anchor: 'rechtspraak',
+  },
+  {
+    name: 'KVK Handelsregister',
+    what: 'Rechtsvorm en activiteiten van bedrijven',
+    question: 'Is de onderneming met KVK-nummer 17085815 nog actief?',
+    anchor: 'kvk-handelsregister',
+  },
+  {
+    name: 'Ruimtelijke plannen',
+    what: 'Bestemmingsplan op een adres',
+    question: 'Welk bestemmingsplan geldt op Markt 1 in Sittard?',
+    anchor: 'ruimtelijke-plannen',
+  },
+  {
+    name: 'KNMI',
+    what: 'Gemeten weer en klimaatgemiddelden',
+    question: 'Hoeveel neerslag viel er in juli 2024 in Maastricht?',
+    anchor: 'knmi',
+  },
+  {
+    name: 'Erfgoed',
+    what: 'Rijksmonumenten en beschermde gezichten',
+    question: 'Is Vrijthof 47 in Maastricht een rijksmonument?',
+    anchor: 'erfgoed',
+  },
+  {
+    name: 'Europese aanbestedingen (TED)',
+    what: 'Aanbestedingen boven de Europese drempels',
+    question: 'Welke provincies hebben laadpalen aanbesteed?',
+    anchor: 'europese-aanbestedingen-ted',
+  },
+  {
+    name: 'Register van Overheidsorganisaties',
+    what: 'Adressen van overheidsorganisaties',
+    question: 'Wat is het postadres van de RDW?',
+    anchor: 'register-van-overheidsorganisaties',
+  },
+  {
+    name: 'Algoritmeregister',
+    what: 'Geregistreerde algoritmes van overheden',
+    question: 'Welke algoritmes heeft de provincie Limburg geregistreerd?',
+    anchor: 'algoritmeregister',
+  },
+  {
+    name: 'Voertuiggegevens (RDW)',
+    what: 'Openbare gegevens bij een kenteken',
+    question: 'Welke emissieklasse heeft kenteken QQ-555-Q?',
+    anchor: 'voertuiggegevens-rdw',
+  },
+];
+
+function SourcesSection() {
+  const {ref, isInView} = useInView({threshold: 0.05});
+  return (
+    <section className={styles.sourcesSection} ref={ref}>
+      <div className="container">
+        <div
+          className={clsx(
+            styles.whySectionHeader,
+            styles.fadeInUp,
+            isInView && styles.visible,
+          )}>
+          <Heading as="h2" className={styles.sectionTitle}>
+            Bronnen die de assistent raadpleegt
+          </Heading>
+          <p className={styles.sectionSubtitle}>
+            De assistent zoekt het op in de bron en noemt die in het antwoord.
+            Twee bronnen van de eigen organisatie en zestien openbare bronnen
+            van de overheid en de EU. De beheerder kiest welke aan staan.
+          </p>
+        </div>
+        <ul
+          className={clsx(
+            styles.sourcesGrid,
+            styles.fadeInUp,
+            isInView && styles.visible,
+          )}
+          style={{transitionDelay: '150ms'}}>
+          {sources.map((source) => (
+            <li key={source.anchor}>
+              <Link
+                className={styles.sourceCard}
+                to={`/docs/functies/koppelingen#${source.anchor}`}>
+                <span className={styles.sourceName}>{source.name}</span>
+                <span className={styles.sourceWhat}>{source.what}</span>
+                <span className={styles.sourceQuestion}>
+                  “{source.question}”
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className={styles.showcaseMore}>
+          <Link to="/docs/functies/koppelingen#overzicht">
+            Per bron: wat kan en wat niet
+          </Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* -----------------------------------------------------------------------
    Het beheerpaneel — carrousel van schermen
    ----------------------------------------------------------------------- */
 
@@ -809,6 +982,7 @@ export default function Home(): ReactNode {
       <main>
         <WhySection />
         <ShowcaseSection />
+        <SourcesSection />
         <AdminSection />
         <LegoConceptSection />
       </main>
