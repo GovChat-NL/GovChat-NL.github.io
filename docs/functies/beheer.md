@@ -52,6 +52,7 @@ Elke pagina heeft dezelfde zijbalk:
 | Inzicht | Waardering en Gebruik | Hoe gebruikers antwoorden waarderen, en het gebruik per maand, app en hulpmiddel. In de ontwikkelversie ook de kwaliteit van apps, de responstijd per model, een budgetmeter en hoeveel aanroepen van de hulpmiddelen van de assistent slaagden of mislukten, met de foutcodes |
 | Inzicht | Foutmeldingen | Een fout opzoeken met de referentiecode die een gebruiker doorgeeft. In de ontwikkelversie ook hoe vaak elke soort fout voorkwam, per foutcode en onderdeel |
 | Toegang en controle | Toegang tot apps | Per app welke groepen of gebruikers hem mogen gebruiken |
+| Toegang en controle | Limieten | In de ontwikkelversie: hoeveel vragen en afbeeldingen een gebruiker of groep per dag en per maand mag gebruiken, ook per model. Groepen komen uit het inlogtoken, bijvoorbeeld van Microsoft Entra ID |
 | Toegang en controle | Beheerders en rollen | Welke groepen welke beheerrol krijgen |
 | Toegang en controle | AVG-verzoeken | Alle gegevens van één medewerker exporteren of verwijderen |
 | Toegang en controle | Archief en bewaartermijnen (ontwikkelversie) | Hoe lang gesprekken, uploads, prompts en afbeeldingen blijven staan, de gegevens die mee gaan naar het archief, en de verantwoording van wat is vernietigd |
