@@ -43,6 +43,7 @@ Zet profielen in `.env` met `COMPOSE_PROFILES=admin-overlay`, of geef ze mee met
 | `docker-compose.tika-upload.yml` | Uploads in de chat via Tika verwerken | [uploads via Tika](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/tika-upload-processing.md) |
 | `docker-compose.anonimiseren.yml` | De detectieservice van Anonimiseren | [anonimiseren](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/anonimiseren.md) |
 | `docker-compose.librechat-v0.8.9.yml` | LibreChat v0.8.9 met projecten | [projecten](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/librechat-v0.8.9-projects.md) |
+| `docker-compose.librechat-v0.9.0.yml` | LibreChat v0.9.0, met projecten die je kunt delen en een prullenbak voor bestanden | [LibreChat v0.9.0](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/librechat-v0.9.0.md) |
 | `docker-compose.projects-rag.yml` | Zoeken in projectbestanden (na de Tika-overlay) | [projecten in productie](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/projects-rag-production-runbook.md) |
 | `docker-compose.topdesk-company-graph.yml` | Autorisatie voor TOPdesk-kennisitems via Microsoft Graph | [TOPdesk-autorisatie](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/topdesk-company-graph-security.md) |
 | `docker-compose.mcp-registry-file.yml` | Een lokaal register van MCP-servers | [intern beleid en MCP](https://github.com/GovChat-NL/GovChat-NL/blob/dev/docs/internal-company-deployment.md) |
@@ -76,7 +77,7 @@ Een functionaliteit hoort na installatie uit te staan, zodat de organisatie haar
 | Versimpelaar, Vertaler, Transcriptie (met het profiel `admin-overlay`) | Anonimiseren (`ANONIMISEREN_ENABLED`), Alt-teksten (`ALT_TEKSTEN_ENABLED`) |
 | Hulpmiddelen: rekenmachine, tijd, feestdagen, NOS- en L1-nieuws, grafieken, diagrammen | TOPdesk (`N8N_ENABLE_TOPDESK_SEARCH`) |
 | Office-documenten (Word, PowerPoint, Excel) | De kennisbank en uploads via Tika (eigen Compose-bestand) |
-| | Mededeling, projecten (v0.8.9), SSO-only |
+| | Mededeling, projecten (v0.8.9 of v0.9.0), SSO-only |
 
 Dat Versimpelaar, Vertaler, Transcriptie en de nieuwshulpmiddelen nog aan staan, is een overblijfsel van vóór deze afspraak. Zet ze uit tot ze bij jou getoetst zijn. Alle schakelaars staan in [omgevingsvariabelen](./omgevingsvariabelen).
 
